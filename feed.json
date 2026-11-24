@@ -1,6 +1,256 @@
 {
-  "updatedAt": "2026-11-23T23:53:53.670479+00:00",
+  "updatedAt": "2026-11-24T09:54:20.921221+00:00",
   "videos": [
+    {
+      "id": "8Ckd5YMTaTI",
+      "sourceTitle": "YouTube Method for Fast Multiplication!  35 × 75 Trick #shorts #maths #mathstricks #education",
+      "channel": "Al Barkat Learning Hub ",
+      "topic": "Math",
+      "title": "YouTube Method for Fast Multiplication",
+      "desc": "A short video demonstrating a fast multiplication trick.",
+      "durationSeconds": 16,
+      "publishedAt": "2026-10-13T16:00:21Z"
+    },
+    {
+      "id": "--Ij99BxYN8",
+      "sourceTitle": "How Soap Works | The Science Explained (3D Animation) #shorts #educationalshorts #scienceexplained",
+      "channel": "Miracles of Chemistry",
+      "topic": "Science",
+      "title": "How Soap Works Explained",
+      "desc": "A 3D animation explaining the science behind how soap works.",
+      "durationSeconds": 45,
+      "publishedAt": "2026-11-22T14:00:14Z"
+    },
+    {
+      "id": "NzwJunQFXuM",
+      "sourceTitle": "Mixing oil and water | Chemistry explained in 3D animation #shorts #educationalshorts",
+      "channel": "Miracles of Chemistry",
+      "topic": "Science",
+      "title": "Mixing Oil and Water Explained",
+      "desc": "A 3D animation explaining the chemistry of mixing oil and water.",
+      "durationSeconds": 45,
+      "publishedAt": "2026-11-21T14:00:25Z"
+    },
+    {
+      "id": "Y4q1B2Nr-nU",
+      "sourceTitle": "Why is the sky blue? #shorts #science #viralshorts  #physics #education #explained #facts #space #2d",
+      "channel": "CurioToon",
+      "topic": "Science",
+      "title": "Why is the Sky Blue?",
+      "desc": "A short video explaining why the sky appears blue.",
+      "durationSeconds": 32,
+      "publishedAt": "2026-11-19T00:30:33Z"
+    },
+    {
+      "id": "jQ-3y_Y93qk",
+      "sourceTitle": "How Nature Inspired Science | Amazing Science Facts #shorts #education #physics",
+      "channel": "Sri Chaitanya Academy NEET",
+      "topic": "Science",
+      "title": "How Nature Inspired Science",
+      "desc": "A short video sharing amazing science facts inspired by nature.",
+      "durationSeconds": 21,
+      "publishedAt": "2025-08-27T06:30:21Z"
+    },
+    {
+      "id": "9dMFxnpEkKc",
+      "sourceTitle": "Newton's Apple - Science Short",
+      "channel": "Sick Science!",
+      "topic": "Science",
+      "title": "Newton's Apple - Science Short",
+      "desc": "A brief video about Newton's apple and its scientific significance.",
+      "durationSeconds": 11,
+      "publishedAt": "2023-03-15T19:00:05Z"
+    },
+    {
+      "id": "6PaLnLxCAmQ",
+      "sourceTitle": "The Strongest Material in the universe? #sciencefacts #facts #science #shorts",
+      "channel": "Scienceverse",
+      "topic": "Science",
+      "title": "The Strongest Material in the Universe?",
+      "desc": "A short video discussing the strongest material known in science.",
+      "durationSeconds": 31,
+      "publishedAt": "2024-10-05T12:02:21Z"
+    },
+    {
+      "id": "1-6UeMqT6xE",
+      "sourceTitle": "Physics Science Facts You Won't Believe!  #shorts #sigmarule #physicsfacts #trending #shortsviral",
+      "channel": "Physics In Life",
+      "topic": "Science",
+      "title": "Physics Science Facts You Won't Believe",
+      "desc": "A short video presenting surprising physics facts.",
+      "durationSeconds": 39,
+      "publishedAt": "2026-10-01T16:00:40Z"
+    },
+    {
+      "id": "Tr2OkeZOP_w",
+      "sourceTitle": "Secrets of Einstein's Brain 🧠",
+      "channel": "Mr Scientific",
+      "topic": "Science",
+      "title": "Secrets of Einstein's Brain",
+      "desc": "A short video exploring interesting facts about Einstein's brain.",
+      "durationSeconds": 42,
+      "publishedAt": "2025-09-13T13:00:53Z"
+    },
+    {
+      "id": "EC_wGGqxZCM",
+      "sourceTitle": "The two greatest mysteries in science #michiokaku",
+      "channel": "The Science Fact",
+      "topic": "Science",
+      "title": "The Two Greatest Mysteries in Science",
+      "desc": "A short video discussing two major scientific mysteries.",
+      "durationSeconds": 38,
+      "publishedAt": "2023-11-16T15:40:02Z"
+    },
+    {
+      "id": "wOh_UFk9fmo",
+      "sourceTitle": "This Fact Will Blow Your Mind #space #science #facts",
+      "channel": "AstroKobi",
+      "topic": "Science",
+      "title": "This Fact Will Blow Your Mind",
+      "desc": "A short video sharing an astonishing fact about space or science.",
+      "durationSeconds": 44,
+      "publishedAt": "2023-02-12T12:59:20Z"
+    },
+    {
+      "id": "7nNoAaeZQoI",
+      "sourceTitle": "The SCARIEST Fact About SPACE #space #spacefacts #universe",
+      "channel": "AstroKobi",
+      "topic": "Science",
+      "title": "The Scariest Fact About Space",
+      "desc": "A short video revealing a frightening fact about space.",
+      "durationSeconds": 44,
+      "publishedAt": "2022-09-22T14:00:04Z"
+    },
+    {
+      "id": "6MUIGCEBoEA",
+      "sourceTitle": "The magic of Electric Current  🤯#physics #science #facts #short",
+      "channel": "Tuning Science",
+      "topic": "Science",
+      "title": "The Magic of Electric Current",
+      "desc": "A short video explaining interesting facts about electric current.",
+      "durationSeconds": 17,
+      "publishedAt": "2026-11-03T12:00:01Z"
+    },
+    {
+      "id": "S5SIcZY26aI",
+      "sourceTitle": "Ejection Seat Engineering Explained!",
+      "channel": "BrainHook ",
+      "topic": "Technology",
+      "title": "Ejection Seat Engineering Explained",
+      "desc": "A short video explaining the engineering behind ejection seats.",
+      "durationSeconds": 18,
+      "publishedAt": "2025-10-17T15:24:02Z"
+    },
+    {
+      "id": "KdnOs4h9lyA",
+      "sourceTitle": "How Does LiFi Work pureliFi #shorts #short #technology #lifi #lifi_learning #internet",
+      "channel": "Li Fi Tech News",
+      "topic": "Technology",
+      "title": "How Does LiFi Work?",
+      "desc": "A short video explaining the technology behind LiFi.",
+      "durationSeconds": 60,
+      "publishedAt": "2023-05-25T07:24:34Z"
+    },
+    {
+      "id": "X6Ov5bo16wc",
+      "sourceTitle": "How microchips are made",
+      "channel": "Discoverling",
+      "topic": "Technology",
+      "title": "How Microchips Are Made",
+      "desc": "A short video explaining the process of microchip manufacturing.",
+      "durationSeconds": 56,
+      "publishedAt": "2024-11-03T00:08:23Z"
+    },
+    {
+      "id": "vqxPo7YbG8c",
+      "sourceTitle": "What is AI Technology ? / Short Definition of AI Technology #aitechnology #shorts",
+      "channel": "Learn Basic",
+      "topic": "Technology",
+      "title": "What is AI Technology?",
+      "desc": "A short video providing a definition of AI technology.",
+      "durationSeconds": 28,
+      "publishedAt": "2025-08-31T11:13:08Z"
+    },
+    {
+      "id": "BPsPSMMkDAw",
+      "sourceTitle": "Atomic-Scale Chipmaking: ASML + Apple’s Future of Tech",
+      "channel": "MindBendingBoggler",
+      "topic": "Technology",
+      "title": "Atomic-Scale Chipmaking: ASML and Apple's Future",
+      "desc": "A short video discussing advanced chipmaking technology.",
+      "durationSeconds": 90,
+      "publishedAt": "2025-09-11T16:06:11Z"
+    },
+    {
+      "id": "DOgT8yzX9uk",
+      "sourceTitle": "What is 5G Technology ? Short Definition of 5G Technology with Example #5gtechnology #shorts",
+      "channel": "DigiHelp IT Services LLP",
+      "topic": "Technology",
+      "title": "What is 5G Technology?",
+      "desc": "A short video defining 5G technology with examples.",
+      "durationSeconds": 21,
+      "publishedAt": "2025-09-09T06:52:37Z"
+    },
+    {
+      "id": "rBmcemHrqB4",
+      "sourceTitle": "USB Colors Actually Matter!",
+      "channel": "Linus Tech Tips",
+      "topic": "Technology",
+      "title": "USB Colors Actually Matter",
+      "desc": "A short video explaining the significance of USB connector colors.",
+      "durationSeconds": 55,
+      "publishedAt": "2026-11-11T16:13:16Z"
+    },
+    {
+      "id": "T7DDKM49dTM",
+      "sourceTitle": "How Does a Tesla Supercharger Fill a Car So Fast? #shorts",
+      "channel": "UnderByte Studio",
+      "topic": "Technology",
+      "title": "How Does a Tesla Supercharger Work So Fast?",
+      "desc": "A short video explaining the fast charging technology of Tesla Superchargers.",
+      "durationSeconds": 27,
+      "publishedAt": "2026-11-22T22:00:39Z"
+    },
+    {
+      "id": "CMc_2VIgyYw",
+      "sourceTitle": "How Does a Hard Drive Work?  #short #hdd #techtok #computertechnic #techexplained",
+      "channel": "GESYA TECH EXPLAINED",
+      "topic": "Technology",
+      "title": "How Does a Hard Drive Work?",
+      "desc": "A short video explaining the functioning of hard drives.",
+      "durationSeconds": 12,
+      "publishedAt": "2026-11-24T07:10:50Z"
+    },
+    {
+      "id": "qJHUh9h-Q84",
+      "sourceTitle": "The Best Chess Opening For Beginners?",
+      "channel": "Chess.com",
+      "topic": "Chess",
+      "title": "The Best Chess Opening For Beginners?",
+      "desc": "A short video discussing the best chess opening for beginners.",
+      "durationSeconds": 60,
+      "publishedAt": "2023-01-18T19:07:19Z"
+    },
+    {
+      "id": "QQ69f80QxHA",
+      "sourceTitle": "IMPORTANT Chess Tip",
+      "channel": "GothamChess",
+      "topic": "Chess",
+      "title": "Important Chess Tip",
+      "desc": "A short video sharing an important tip for playing chess.",
+      "durationSeconds": 41,
+      "publishedAt": "2022-12-22T23:30:04Z"
+    },
+    {
+      "id": "1zw7V1o9K98",
+      "sourceTitle": "Magnus Carlsen EXPLAINS the BEST CHESS OPENING",
+      "channel": "Chess.com",
+      "topic": "Chess",
+      "title": "Magnus Carlsen Explains the Best Chess Opening",
+      "desc": "A short video where Magnus Carlsen explains the best chess opening.",
+      "durationSeconds": 59,
+      "publishedAt": "2025-08-13T17:24:00Z"
+    },
     {
       "id": "bPjVHVvpleU",
       "sourceTitle": "Gulf, Bay, Strait & Canal Explained! 🌍 | Class 8 Geography #6 #shorts @sstunlocked",
@@ -750,256 +1000,6 @@
       "desc": "A concise explanation of VTEC engine technology.",
       "durationSeconds": 57,
       "publishedAt": "2022-10-21T14:00:09Z"
-    },
-    {
-      "id": "xFwiMZIttLQ",
-      "sourceTitle": "8 year old GENIUS doing a math question #shorts #homeschool #educational #kids",
-      "channel": "JonAyves TV",
-      "topic": "Other",
-      "title": "8 year old genius solving a math question",
-      "desc": "A short video showing a young child solving a math problem.",
-      "durationSeconds": 24,
-      "publishedAt": "2023-04-09T02:00:22Z"
-    },
-    {
-      "id": "Lp5-oslZoaw",
-      "sourceTitle": "Periods 🩸🩸education for boy 🙌🏻🙌🏻.    #periods  #education #shorts #viral #fyp #girl",
-      "channel": "The GenZ Monk ",
-      "topic": "Other",
-      "title": "Periods education for boys",
-      "desc": "A short educational video about menstrual education aimed at boys.",
-      "durationSeconds": 108,
-      "publishedAt": "2026-11-14T21:12:31Z"
-    },
-    {
-      "id": "V0ALvVPHz-8",
-      "sourceTitle": "5 Foods for Your Arteries — Meet the Tiny Cleanup Crew 🛠️ #Shorts #HeartHealth #Artery #Cholesterol",
-      "channel": "BeHealthy",
-      "topic": "Other",
-      "title": "5 foods beneficial for arteries",
-      "desc": "A short video discussing five foods that may help artery health.",
-      "durationSeconds": 31,
-      "publishedAt": "2026-10-10T08:30:13Z"
-    },
-    {
-      "id": "ImiNtCWjIw4",
-      "sourceTitle": "5 Amazing Human Body Facts You Didnt Know About",
-      "channel": "Mr Global Rankss",
-      "topic": "Other",
-      "title": "5 amazing human body facts",
-      "desc": "A short video presenting interesting facts about the human body.",
-      "durationSeconds": 46,
-      "publishedAt": "2026-11-22T05:45:26Z"
-    },
-    {
-      "id": "uJ-5PD_su2M",
-      "sourceTitle": "Calculus Explained In 30 Seconds",
-      "channel": "CleereLearn",
-      "topic": "Other",
-      "title": "Calculus explained in 30 seconds",
-      "desc": "A brief explanation of calculus concepts in half a minute.",
-      "durationSeconds": 45,
-      "publishedAt": "2024-10-29T15:35:28Z"
-    },
-    {
-      "id": "O86CweicQ6k",
-      "sourceTitle": "How to Make Multiplication Easy and Fun 😉 #math #multiplication #mathtrick",
-      "channel": "NikiMath",
-      "topic": "Other",
-      "title": "Making multiplication easy and fun",
-      "desc": "A short video demonstrating tricks to simplify multiplication.",
-      "durationSeconds": 14,
-      "publishedAt": "2023-03-17T08:00:17Z"
-    },
-    {
-      "id": "ZdC2vjJnyhM",
-      "sourceTitle": "Top 5 Wild Geography Facts🤯",
-      "channel": "Glore",
-      "topic": "Other",
-      "title": "Top 5 wild geography facts",
-      "desc": "A short video sharing surprising facts about geography.",
-      "durationSeconds": 40,
-      "publishedAt": "2025-01-29T20:26:44Z"
-    },
-    {
-      "id": "t1DECN9zS_8",
-      "sourceTitle": "Why Do Time Zones Look So Strange 🌍 How They Work 🕒",
-      "channel": "GeoGlobeTales",
-      "topic": "Other",
-      "title": "Why time zones look strange and how they work",
-      "desc": "A short explanation of the peculiar shapes of time zones and their function.",
-      "durationSeconds": 61,
-      "publishedAt": "2024-07-03T15:43:48Z"
-    },
-    {
-      "id": "DjhZuN0woDY",
-      "sourceTitle": "All Maps are Lying to You 😱 The Real Size of Counties 🗺️",
-      "channel": "GeoGlobeTales",
-      "topic": "Other",
-      "title": "All maps are lying to you: real size of countries",
-      "desc": "A short video revealing inaccuracies in map representations of country sizes.",
-      "durationSeconds": 61,
-      "publishedAt": "2024-05-01T15:38:50Z"
-    },
-    {
-      "id": "LpHnv94VaRs",
-      "sourceTitle": "Decoding Psychology: Projection vs. Displacement vs. Projective Identification | Huberman & Dr.Conti",
-      "channel": "Brain Storm",
-      "topic": "Other",
-      "title": "Decoding psychology: projection, displacement, projective identification",
-      "desc": "A brief explanation of psychological defense mechanisms.",
-      "durationSeconds": 58,
-      "publishedAt": "2023-12-03T00:30:13Z"
-    },
-    {
-      "id": "VFhdACHi8kg",
-      "sourceTitle": "Holograms: The Future of Communication | Mind-Blowing Technology Explained! #short",
-      "channel": "Do U Know?",
-      "topic": "Other",
-      "title": "Holograms: future of communication explained",
-      "desc": "A short video explaining hologram technology and its communication potential.",
-      "durationSeconds": 72,
-      "publishedAt": "2025-01-12T15:15:04Z"
-    },
-    {
-      "id": "mWpRp_mVDYY",
-      "sourceTitle": "Bluetooth explained in under a minute",
-      "channel": "The Benmore Brief",
-      "topic": "Other",
-      "title": "Bluetooth explained in under a minute",
-      "desc": "A concise explanation of how Bluetooth technology works.",
-      "durationSeconds": 56,
-      "publishedAt": "2026-11-20T15:49:23Z"
-    },
-    {
-      "id": "GqeRnxSuLFI",
-      "sourceTitle": "Supply and Demand Explained in One Minute",
-      "channel": "One Minute Economics",
-      "topic": "Other",
-      "title": "Supply and demand explained in one minute",
-      "desc": "A brief overview of the economic principle of supply and demand.",
-      "durationSeconds": 54,
-      "publishedAt": "2016-01-23T06:42:26Z"
-    },
-    {
-      "id": "HQ-Kg_xgdhE",
-      "sourceTitle": "What is inflation? Economics explained",
-      "channel": "The Guardian",
-      "topic": "Other",
-      "title": "What is inflation? Economics explained",
-      "desc": "A short video explaining the concept of inflation in economics.",
-      "durationSeconds": 112,
-      "publishedAt": "2015-12-15T11:02:36Z"
-    },
-    {
-      "id": "feZSqm7cZtQ",
-      "sourceTitle": "What is Economy for Kids? How Money Works! Economics Made Simple 🌍💰",
-      "channel": "Kids_Finance_English",
-      "topic": "Other",
-      "title": "What is economy for kids? How money works",
-      "desc": "A simple explanation of economic concepts aimed at children.",
-      "durationSeconds": 117,
-      "publishedAt": "2025-03-19T06:08:46Z"
-    },
-    {
-      "id": "cLD9Ld97AlY",
-      "sourceTitle": "What is Philosophy?",
-      "channel": "THE WHAT IS PROJECT",
-      "topic": "Other",
-      "title": "What is philosophy?",
-      "desc": "A short video introducing the concept of philosophy.",
-      "durationSeconds": 58,
-      "publishedAt": "2023-04-09T09:24:14Z"
-    },
-    {
-      "id": "asery3UeBj4",
-      "sourceTitle": "Ayn Rand - Her Philosophy in Two Minutes",
-      "channel": "Ayn Rand Institute",
-      "topic": "Other",
-      "title": "Ayn Rand's philosophy in two minutes",
-      "desc": "A brief overview of Ayn Rand's philosophical ideas.",
-      "durationSeconds": 117,
-      "publishedAt": "2015-09-21T19:51:22Z"
-    },
-    {
-      "id": "VbGkiw59M-8",
-      "sourceTitle": "Top 3 Socrates Quotes That Will Change Your Worldview 🤯",
-      "channel": "Betterment Bazaar",
-      "topic": "Other",
-      "title": "Top 3 Socrates quotes that will change your worldview",
-      "desc": "A short video presenting influential quotes by Socrates.",
-      "durationSeconds": 23,
-      "publishedAt": "2023-07-21T06:04:22Z"
-    },
-    {
-      "id": "Zj0MSG82dfs",
-      "sourceTitle": "Greek Mythology Explained In 60 Seconds! | Mythical Madness",
-      "channel": "Mythical Madness",
-      "topic": "Other",
-      "title": "Greek mythology explained in 60 seconds",
-      "desc": "A concise explanation of Greek mythology.",
-      "durationSeconds": 60,
-      "publishedAt": "2023-05-16T23:30:07Z"
-    },
-    {
-      "id": "WtK76XM-RLw",
-      "sourceTitle": "Norse Mythology Explained in 60 Seconds! | Odin, Thor, Loki & Viking Legends",
-      "channel": "In Short",
-      "topic": "Other",
-      "title": "Norse mythology explained in 60 seconds",
-      "desc": "A brief overview of Norse mythology and its main figures.",
-      "durationSeconds": 72,
-      "publishedAt": "2025-10-12T10:01:09Z"
-    },
-    {
-      "id": "DJSxAllIVUk",
-      "sourceTitle": "The Story of Medusa | Greek Mythology Explained",
-      "channel": "Eras & Tales Unfolded",
-      "topic": "Other",
-      "title": "The story of Medusa in Greek mythology",
-      "desc": "A short video explaining the myth of Medusa.",
-      "durationSeconds": 58,
-      "publishedAt": "2023-11-06T21:30:00Z"
-    },
-    {
-      "id": "2eqa0_ZiXrM",
-      "sourceTitle": "Top 5 STRONGEST Greek Gods | Greek Mythology | Yours Mythically",
-      "channel": "Yours Mythically",
-      "topic": "Other",
-      "title": "Top 5 strongest Greek gods",
-      "desc": "A short video listing the most powerful gods in Greek mythology.",
-      "durationSeconds": 59,
-      "publishedAt": "2022-10-25T17:30:00Z"
-    },
-    {
-      "id": "D1gpGKow4D4",
-      "sourceTitle": "Baseball's Best Hitter Ferried Wounded Crews Into Pearl Harbor #ww2 #history #shorts",
-      "channel": "Military History Talks",
-      "topic": "Other",
-      "title": "Baseball's best hitter ferried wounded crews into Pearl Harbor",
-      "desc": "A brief historical fact linking baseball and WWII.",
-      "durationSeconds": 7,
-      "publishedAt": "2026-11-06T06:05:09Z"
-    },
-    {
-      "id": "bNTcH8I9b14",
-      "sourceTitle": "The history of baseball",
-      "channel": "Sporty Facts",
-      "topic": "Other",
-      "title": "The history of baseball",
-      "desc": "A short video summarizing the history of baseball.",
-      "durationSeconds": 53,
-      "publishedAt": "2023-03-22T22:26:50Z"
-    },
-    {
-      "id": "WMXGoc5n2uM",
-      "sourceTitle": "Chess Tips for Beginners By R Praggnanandhaa | Raj Shamani #Shorts",
-      "channel": "Raj Shamani",
-      "topic": "Other",
-      "title": "Chess tips for beginners by R Praggnanandhaa",
-      "desc": "A short video offering beginner chess advice from a grandmaster.",
-      "durationSeconds": 44,
-      "publishedAt": "2025-08-11T14:30:33Z"
     }
   ]
 }
