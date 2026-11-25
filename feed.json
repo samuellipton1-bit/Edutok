@@ -1,6 +1,256 @@
 {
-  "updatedAt": "2026-11-24T22:26:53.565205+00:00",
+  "updatedAt": "2026-11-25T08:34:02.850631+00:00",
   "videos": [
+    {
+      "id": "2eqa0_ZiXrM",
+      "sourceTitle": "Top 5 STRONGEST Greek Gods | Greek Mythology | Yours Mythically",
+      "channel": "Yours Mythically",
+      "topic": "Mythology",
+      "title": "Top 5 Strongest Greek Gods",
+      "desc": "A short video presenting the top five strongest gods in Greek mythology.",
+      "durationSeconds": 59,
+      "publishedAt": "2022-10-25T17:30:00Z"
+    },
+    {
+      "id": "DJSxAllIVUk",
+      "sourceTitle": "The Story of Medusa | Greek Mythology Explained",
+      "channel": "Eras & Tales Unfolded",
+      "topic": "Mythology",
+      "title": "The Story of Medusa | Greek Mythology Explained",
+      "desc": "A brief explanation of the Medusa myth from Greek mythology.",
+      "durationSeconds": 58,
+      "publishedAt": "2023-11-06T21:30:00Z"
+    },
+    {
+      "id": "Zj0MSG82dfs",
+      "sourceTitle": "Greek Mythology Explained In 60 Seconds! | Mythical Madness",
+      "channel": "Mythical Madness",
+      "topic": "Mythology",
+      "title": "Greek Mythology Explained In 60 Seconds",
+      "desc": "A concise overview of Greek mythology in one minute.",
+      "durationSeconds": 60,
+      "publishedAt": "2023-05-16T23:30:07Z"
+    },
+    {
+      "id": "WtK76XM-RLw",
+      "sourceTitle": "Norse Mythology Explained in 60 Seconds! | Odin, Thor, Loki & Viking Legends",
+      "channel": "In Short",
+      "topic": "Mythology",
+      "title": "Norse Mythology Explained in 60 Seconds",
+      "desc": "A short explanation of Norse mythology including Odin, Thor, and Loki.",
+      "durationSeconds": 72,
+      "publishedAt": "2025-10-12T10:01:09Z"
+    },
+    {
+      "id": "W3E1zSiq5CE",
+      "sourceTitle": "Norse Mythology Explained In 60 Seconds! | Mythical Madness",
+      "channel": "Mythical Madness",
+      "topic": "Mythology",
+      "title": "Norse Mythology Explained In 60 Seconds",
+      "desc": "Another brief video explaining key elements of Norse mythology.",
+      "durationSeconds": 59,
+      "publishedAt": "2023-05-17T07:30:05Z"
+    },
+    {
+      "id": "lP-zv-hqyqw",
+      "sourceTitle": "Who was the pure wife of Ravan? Hindu Mythology Explained",
+      "channel": "The Sacred Thread",
+      "topic": "Mythology",
+      "title": "Who Was the Pure Wife of Ravan? Hindu Mythology Explained",
+      "desc": "A short explanation about the pure wife of Ravan in Hindu mythology.",
+      "durationSeconds": 14,
+      "publishedAt": "2026-04-17T03:30:29Z"
+    },
+    {
+      "id": "QVvgyNlPKyU",
+      "sourceTitle": "The Tale of Puloma and the Demon – Birth of Sage Chyavan | Ancient Hindu Mythology | Puloma story",
+      "channel": "Granth Gatha",
+      "topic": "Mythology",
+      "title": "The Tale of Puloma and the Demon – Birth of Sage Chyavan",
+      "desc": "A brief story from ancient Hindu mythology about Puloma and Sage Chyavan.",
+      "durationSeconds": 71,
+      "publishedAt": "2025-08-15T04:30:15Z"
+    },
+    {
+      "id": "xZhRYYSehdc",
+      "sourceTitle": "Draupadi and Krishna in Mahabharat | Hindu Mythology Explained",
+      "channel": "The Sacred Thread",
+      "topic": "Mythology",
+      "title": "Draupadi and Krishna in Mahabharat | Hindu Mythology Explained",
+      "desc": "A short video explaining the roles of Draupadi and Krishna in the Mahabharat.",
+      "durationSeconds": 25,
+      "publishedAt": "2026-03-29T09:35:00Z"
+    },
+    {
+      "id": "g42-4erKuec",
+      "sourceTitle": "How Were Humans Created According to Chinese Mythology? 😯 #nuwa #story #mythology #chineseculture",
+      "channel": "Explore with Mia",
+      "topic": "Mythology",
+      "title": "How Were Humans Created According to Chinese Mythology?",
+      "desc": "A brief explanation of human creation in Chinese mythology focusing on Nuwa.",
+      "durationSeconds": 48,
+      "publishedAt": "2024-03-04T04:18:36Z"
+    },
+    {
+      "id": "GiwlvXfrhLo",
+      "sourceTitle": "Sita Ram & Lakshman Return: The True Diwali Mythology Story",
+      "channel": "The Sacred Thread",
+      "topic": "Mythology",
+      "title": "Sita Ram & Lakshman Return: The True Diwali Mythology Story",
+      "desc": "A short video telling the mythology story behind Diwali involving Sita, Ram, and Lakshman.",
+      "durationSeconds": 19,
+      "publishedAt": "2026-11-07T02:30:07Z"
+    },
+    {
+      "id": "PSGW_zWJkY0",
+      "sourceTitle": "What is a Myth?|  Myths Explained Simply | Low Stimulation Videos for Kids | Genre",
+      "channel": "ReadingPad",
+      "topic": "Mythology",
+      "title": "What is a Myth? Myths Explained Simply",
+      "desc": "A simple and concise explanation of myths suitable for kids.",
+      "durationSeconds": 81,
+      "publishedAt": "2024-12-15T00:00:16Z"
+    },
+    {
+      "id": "asery3UeBj4",
+      "sourceTitle": "Ayn Rand - Her Philosophy in Two Minutes",
+      "channel": "Ayn Rand Institute",
+      "topic": "Philosophy",
+      "title": "Ayn Rand - Her Philosophy in Two Minutes",
+      "desc": "A brief overview of Ayn Rand's philosophy presented in two minutes.",
+      "durationSeconds": 117,
+      "publishedAt": "2015-09-21T19:51:22Z"
+    },
+    {
+      "id": "cLD9Ld97AlY",
+      "sourceTitle": "What is Philosophy?",
+      "channel": "THE WHAT IS PROJECT",
+      "topic": "Philosophy",
+      "title": "What is Philosophy?",
+      "desc": "A short video introducing the concept of philosophy.",
+      "durationSeconds": 58,
+      "publishedAt": "2023-04-09T09:24:14Z"
+    },
+    {
+      "id": "VbGkiw59M-8",
+      "sourceTitle": "Top 3 Socrates Quotes That Will Change Your Worldview 🤯",
+      "channel": "Betterment Bazaar",
+      "topic": "Philosophy",
+      "title": "Top 3 Socrates Quotes That Will Change Your Worldview",
+      "desc": "A brief presentation of three impactful quotes by Socrates.",
+      "durationSeconds": 23,
+      "publishedAt": "2023-07-21T06:04:22Z"
+    },
+    {
+      "id": "0_8bmC2WAx8",
+      "sourceTitle": "\"Aristotle: The Philosopher of Everything\"",
+      "channel": "LiteratureLife",
+      "topic": "Philosophy",
+      "title": "Aristotle: The Philosopher of Everything",
+      "desc": "A short video about Aristotle and his philosophical contributions.",
+      "durationSeconds": 11,
+      "publishedAt": "2025-07-29T15:30:00Z"
+    },
+    {
+      "id": "9TqJrvtt9ws",
+      "sourceTitle": "Moral Philosophy | Ethics Defined",
+      "channel": "McCombs School of Business",
+      "topic": "Philosophy",
+      "title": "Moral Philosophy | Ethics Defined",
+      "desc": "A concise explanation defining moral philosophy and ethics.",
+      "durationSeconds": 103,
+      "publishedAt": "2018-12-18T13:43:46Z"
+    },
+    {
+      "id": "E-wuAWnrVu4",
+      "sourceTitle": "Every Philosopher's Philosophy In One Sentence",
+      "channel": "M3 Digital",
+      "topic": "Philosophy",
+      "title": "Every Philosopher's Philosophy In One Sentence",
+      "desc": "A short video summarizing the philosophy of various philosophers in one sentence.",
+      "durationSeconds": 79,
+      "publishedAt": "2025-02-22T13:34:18Z"
+    },
+    {
+      "id": "Um4s2urqVJY",
+      "sourceTitle": "Checkmate in 3 Moves | Easy Chess Trick to Win Fast | Fool’s Mate for Beginners",
+      "channel": "AT_CHESS",
+      "topic": "Chess",
+      "title": "Checkmate in 3 Moves | Easy Chess Trick to Win Fast",
+      "desc": "A short tutorial showing a quick checkmate in three moves for beginners.",
+      "durationSeconds": 9,
+      "publishedAt": "2025-10-15T10:24:46Z"
+    },
+    {
+      "id": "mMLNbsRbp2k",
+      "sourceTitle": "🔥Brilliant 6 chess moves! #shorts #chess #checkmate #tricks",
+      "channel": "CHESS INCISO",
+      "topic": "Chess",
+      "title": "Brilliant 6 Chess Moves!",
+      "desc": "A brief video demonstrating six brilliant chess moves.",
+      "durationSeconds": 25,
+      "publishedAt": "2026-09-08T09:30:09Z"
+    },
+    {
+      "id": "3GaFecb7ylA",
+      "sourceTitle": "How To Play Chess♟️  #shorts",
+      "channel": "Fact'By Harsh",
+      "topic": "Chess",
+      "title": "How To Play Chess",
+      "desc": "A short introduction on how to play chess.",
+      "durationSeconds": 83,
+      "publishedAt": "2026-06-27T11:45:39Z"
+    },
+    {
+      "id": "AXRLarjbSgM",
+      "sourceTitle": "Learn This EASY Chess Trap #chess #chesstraps #chessopening #chesstutorial #chesstricks",
+      "channel": "The Chess Guy",
+      "topic": "Chess",
+      "title": "Learn This Easy Chess Trap",
+      "desc": "A quick tutorial on an easy chess trap to use in openings.",
+      "durationSeconds": 29,
+      "publishedAt": "2025-10-20T20:46:35Z"
+    },
+    {
+      "id": "5pv3jesaxgI",
+      "sourceTitle": "3 Reasons You’re Bad At Chess",
+      "channel": "GothamChess",
+      "topic": "Chess",
+      "title": "3 Reasons You’re Bad At Chess",
+      "desc": "A short video explaining common reasons for poor chess performance.",
+      "durationSeconds": 44,
+      "publishedAt": "2023-11-25T12:00:10Z"
+    },
+    {
+      "id": "UrUnUtbFP54",
+      "sourceTitle": "How to Play Chess - Explained in A Minute #shorts",
+      "channel": "Chess Talk",
+      "topic": "Chess",
+      "title": "How to Play Chess - Explained in A Minute",
+      "desc": "A one-minute explanation on how to play chess.",
+      "durationSeconds": 58,
+      "publishedAt": "2022-07-20T13:52:20Z"
+    },
+    {
+      "id": "6Ly7c0uNuUw",
+      "sourceTitle": "The Top 3 First Moves In Chess",
+      "channel": "Chess.com",
+      "topic": "Chess",
+      "title": "The Top 3 First Moves In Chess",
+      "desc": "A short video discussing the top three opening moves in chess.",
+      "durationSeconds": 60,
+      "publishedAt": "2023-02-03T17:43:45Z"
+    },
+    {
+      "id": "ZQy313iv3Yw",
+      "sourceTitle": "How To Play Chess For Beginners #chess",
+      "channel": "Sahil Tickoo",
+      "topic": "Chess",
+      "title": "How To Play Chess For Beginners",
+      "desc": "A brief guide for beginners on how to play chess.",
+      "durationSeconds": 25,
+      "publishedAt": "2024-08-31T12:30:33Z"
+    },
     {
       "id": "V0ALvVPHz-8",
       "sourceTitle": "5 Foods for Your Arteries — Meet the Tiny Cleanup Crew 🛠️ #Shorts #HeartHealth #Artery #Cholesterol",
@@ -750,256 +1000,6 @@
       "desc": "A short video explaining the origins of Greek mythology.",
       "durationSeconds": 60,
       "publishedAt": "2024-10-03T10:52:25Z"
-    },
-    {
-      "id": "lJbGHoyGNk0",
-      "sourceTitle": "A Nice Explanation | Can you solve this? #maths  #squareroot  #shorts #education",
-      "channel": "Maths by Brijlal Sahu ",
-      "topic": "Math",
-      "title": "A Nice Explanation of a Math Problem",
-      "desc": "A short educational video explaining a math problem involving square roots.",
-      "durationSeconds": 28,
-      "publishedAt": "2026-11-23T02:30:03Z"
-    },
-    {
-      "id": "s82_HRqFScg",
-      "sourceTitle": "Viral Japanese Division Trick Explained! (264 ÷ 2) #maths #mathtricks #shorts",
-      "channel": "HTN Education G",
-      "topic": "Math",
-      "title": "Viral Japanese Division Trick Explained",
-      "desc": "A short video explaining a math trick for division.",
-      "durationSeconds": 15,
-      "publishedAt": "2026-11-20T10:50:15Z"
-    },
-    {
-      "id": "ePSHI8JpR2o",
-      "sourceTitle": "Butterfly method for Fraction operations #short #math #fractions #educational",
-      "channel": "Learn With Shakil",
-      "topic": "Math",
-      "title": "Butterfly Method for Fraction Operations",
-      "desc": "A short educational video demonstrating the butterfly method for fractions.",
-      "durationSeconds": 30,
-      "publishedAt": "2026-11-17T17:20:36Z"
-    },
-    {
-      "id": "auvTtlQ8zDQ",
-      "sourceTitle": "What is physics.#definition #education #science #shorts",
-      "channel": "Educo learn",
-      "topic": "Science",
-      "title": "What is Physics? Definition and Basics",
-      "desc": "A brief video defining physics and its basic concepts.",
-      "durationSeconds": 9,
-      "publishedAt": "2024-12-26T08:57:56Z"
-    },
-    {
-      "id": "A8Rq1YMydD8",
-      "sourceTitle": "How Does A Nuke Work!!?? #education #nuke #shorts",
-      "channel": "Everyday Explained",
-      "topic": "Science",
-      "title": "How Does a Nuclear Weapon Work?",
-      "desc": "A short educational video explaining the basics of nuclear weapons.",
-      "durationSeconds": 55,
-      "publishedAt": "2026-11-20T17:57:51Z"
-    },
-    {
-      "id": "q966TbakCV0",
-      "sourceTitle": "Insane Science Facts",
-      "channel": "The Infographics Show",
-      "topic": "Science",
-      "title": "Insane Science Facts",
-      "desc": "A short video presenting surprising science facts.",
-      "durationSeconds": 49,
-      "publishedAt": "2021-10-02T22:15:03Z"
-    },
-    {
-      "id": "UzKSA8jcFv4",
-      "sourceTitle": "Creepy Science Facts That Will Keep You Up At Night",
-      "channel": "The Infographics Show",
-      "topic": "Science",
-      "title": "Creepy Science Facts That Will Keep You Up At Night",
-      "desc": "A short video sharing unsettling science facts.",
-      "durationSeconds": 34,
-      "publishedAt": "2022-02-20T23:15:01Z"
-    },
-    {
-      "id": "-1F_J1FI6DM",
-      "sourceTitle": "Wormhole Theory Explained 😲| #facts #shorts",
-      "channel": "Scienceverse",
-      "topic": "Science",
-      "title": "Wormhole Theory Explained",
-      "desc": "A brief explanation of wormhole theory in physics.",
-      "durationSeconds": 52,
-      "publishedAt": "2025-08-25T12:01:38Z"
-    },
-    {
-      "id": "ORxKf1FN3ro",
-      "sourceTitle": "The real science of black holes",
-      "channel": "Veritasium",
-      "topic": "Science",
-      "title": "The Real Science of Black Holes",
-      "desc": "A short video explaining scientific facts about black holes.",
-      "durationSeconds": 58,
-      "publishedAt": "2024-10-16T15:05:39Z"
-    },
-    {
-      "id": "yej5ztTDacI",
-      "sourceTitle": "What is String Theory?",
-      "channel": "Science Explained",
-      "topic": "Science",
-      "title": "What is String Theory?",
-      "desc": "A concise explanation of string theory in physics.",
-      "durationSeconds": 47,
-      "publishedAt": "2023-11-11T21:11:34Z"
-    },
-    {
-      "id": "HVz6luFlsOg",
-      "sourceTitle": "History’s Timeline Doesn’t Make Sense?? #shorts #timeline #weird #history #interesting #ypr",
-      "channel": "Ryan Kelly Comedy",
-      "topic": "History",
-      "title": "History’s Timeline Doesn’t Make Sense?",
-      "desc": "A short video discussing unusual aspects of historical timelines.",
-      "durationSeconds": 46,
-      "publishedAt": "2025-01-28T22:00:18Z"
-    },
-    {
-      "id": "fcNziOxaboM",
-      "sourceTitle": "Hidden secrets about the Revolutionary War. #ninjasarebutterflies #podcast #history",
-      "channel": "Ninjas Are Butterflies ",
-      "topic": "History",
-      "title": "Hidden Secrets About the Revolutionary War",
-      "desc": "A brief video revealing lesser-known facts about the Revolutionary War.",
-      "durationSeconds": 59,
-      "publishedAt": "2024-07-26T00:05:07Z"
-    },
-    {
-      "id": "Xv-_c3WtY8M",
-      "sourceTitle": "Crazy Facts About Queen Cleopatra 🇪🇬 #history #shorts #cleopatra",
-      "channel": "History Hideout",
-      "topic": "History",
-      "title": "Crazy Facts About Queen Cleopatra",
-      "desc": "A short educational video sharing interesting facts about Cleopatra.",
-      "durationSeconds": 45,
-      "publishedAt": "2023-05-29T15:35:00Z"
-    },
-    {
-      "id": "cto-q_SwxsQ",
-      "sourceTitle": "Crazy History Facts You Won’t Learn Anywhere Else #shorts #history",
-      "channel": "History Bypass",
-      "topic": "History",
-      "title": "Crazy History Facts You Won’t Learn Anywhere Else",
-      "desc": "A video presenting unusual historical facts.",
-      "durationSeconds": 54,
-      "publishedAt": "2023-06-30T04:25:04Z"
-    },
-    {
-      "id": "s9FB4M3QodI",
-      "sourceTitle": "scary facts creep me out #shorts #history #viral",
-      "channel": "Histovar Lucis",
-      "topic": "History",
-      "title": "Scary Historical Facts",
-      "desc": "A short video sharing frightening historical facts.",
-      "durationSeconds": 30,
-      "publishedAt": "2024-05-30T16:11:42Z"
-    },
-    {
-      "id": "AV1OkEN3Cpw",
-      "sourceTitle": "Why the Statue of Liberty Has Chains #history #facts #newyork",
-      "channel": "Learning To Travel",
-      "topic": "History",
-      "title": "Why the Statue of Liberty Has Chains",
-      "desc": "A brief explanation of the symbolism behind the Statue of Liberty's chains.",
-      "durationSeconds": 21,
-      "publishedAt": "2025-03-24T19:00:12Z"
-    },
-    {
-      "id": "WWWcA9NOcIQ",
-      "sourceTitle": "Akbar’s Crazy Experiment On Kids | Keerthi History                            #india #facts #shorts",
-      "channel": "Keerthi",
-      "topic": "History",
-      "title": "Akbar’s Crazy Experiment On Kids",
-      "desc": "A short video about an unusual experiment by Emperor Akbar.",
-      "durationSeconds": 35,
-      "publishedAt": "2024-10-21T11:53:10Z"
-    },
-    {
-      "id": "Ny-Bmx_T5kg",
-      "sourceTitle": "The Oldest Wine In The World Would Groos You Out #shorts #history #facts",
-      "channel": "History Explorer",
-      "topic": "History",
-      "title": "The Oldest Wine In The World Would Gross You Out",
-      "desc": "A brief video about ancient wine and its surprising aspects.",
-      "durationSeconds": 8,
-      "publishedAt": "2026-08-30T01:16:19Z"
-    },
-    {
-      "id": "CE5LGezlr0E",
-      "sourceTitle": "The Invention Of Rum 🍹 #shorts #facts",
-      "channel": "Pure Logic",
-      "topic": "History",
-      "title": "The Invention Of Rum",
-      "desc": "A short video explaining the history of rum.",
-      "durationSeconds": 56,
-      "publishedAt": "2026-11-03T12:49:48Z"
-    },
-    {
-      "id": "pSH9DVii1iM",
-      "sourceTitle": "Solving for x in x³ - 11 = 53 #Shorts #algebra #math #maths #mathematics #education #learn #learning",
-      "channel": "markiedoesmath",
-      "topic": "Math",
-      "title": "Solving for x in x³ - 11 = 53",
-      "desc": "A short educational video demonstrating how to solve a cubic equation.",
-      "durationSeconds": 16,
-      "publishedAt": "2022-03-25T03:00:30Z"
-    },
-    {
-      "id": "6UZv64lI5hM",
-      "sourceTitle": "Basic Algebra | Basic Concept | #math #mathematics #mathstricks",
-      "channel": "Easy Maths By Ms. Maham",
-      "topic": "Math",
-      "title": "Basic Algebra Concepts",
-      "desc": "A brief video explaining basic algebra concepts.",
-      "durationSeconds": 17,
-      "publishedAt": "2024-03-08T17:08:20Z"
-    },
-    {
-      "id": "GnYwJogIyUM",
-      "sourceTitle": "How North Koreans Learn Math - Yeonmi Park",
-      "channel": "Blockzero",
-      "topic": "Math",
-      "title": "How North Koreans Learn Math",
-      "desc": "A short video discussing math education in North Korea.",
-      "durationSeconds": 16,
-      "publishedAt": "2025-07-02T14:12:51Z"
-    },
-    {
-      "id": "7G7UIQStEIk",
-      "sourceTitle": "How To Solve Math Percentage Word Problem?",
-      "channel": "Math Vibe",
-      "topic": "Math",
-      "title": "How To Solve Math Percentage Word Problems",
-      "desc": "A short educational video on solving percentage word problems.",
-      "durationSeconds": 29,
-      "publishedAt": "2023-01-16T01:22:19Z"
-    },
-    {
-      "id": "kcjZo9IWQ3c",
-      "sourceTitle": "How to Calculate Percentages FAST!⚡ Easy Math Trick You’ll Never Forget!  #maths #mathstricks",
-      "channel": "NikiMath",
-      "topic": "Math",
-      "title": "How to Calculate Percentages Fast",
-      "desc": "A quick math trick for calculating percentages.",
-      "durationSeconds": 11,
-      "publishedAt": "2025-09-16T21:05:23Z"
-    },
-    {
-      "id": "XZTFCJn4C1E",
-      "sourceTitle": "What Is Ice? | Ice Facts | Science Facts | Science Facts For Kids | States of Matter Facts",
-      "channel": "LearningMole",
-      "topic": "Science",
-      "title": "What Is Ice? Science Facts for Kids",
-      "desc": "A short video explaining ice and states of matter for children.",
-      "durationSeconds": 42,
-      "publishedAt": "2023-10-10T14:00:31Z"
     }
   ]
 }
