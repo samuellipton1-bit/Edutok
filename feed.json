@@ -1,6 +1,256 @@
 {
-  "updatedAt": "2026-11-25T21:42:16.365735+00:00",
+  "updatedAt": "2026-11-26T08:17:38.225613+00:00",
   "videos": [
+    {
+      "id": "mBD2flJE0oA",
+      "sourceTitle": "Asia Explained! South Asia vs Southeast Asia vs East Asia | Geography of Asia",
+      "channel": "ACE IAS ",
+      "topic": "Geography",
+      "title": "Asia Explained: South, Southeast, and East Asia",
+      "desc": "A short educational video explaining the geography of different regions of Asia.",
+      "durationSeconds": 119,
+      "publishedAt": "2026-11-25T14:30:13Z"
+    },
+    {
+      "id": "rY9uvNRjveQ",
+      "sourceTitle": "Daily Life during the Black Plague #history #animation",
+      "channel": "Historically",
+      "topic": "History",
+      "title": "Daily Life during the Black Plague",
+      "desc": "A short animated video about daily life during the Black Plague.",
+      "durationSeconds": 49,
+      "publishedAt": "2024-04-13T12:03:00Z"
+    },
+    {
+      "id": "F8-dtqVMH9Q",
+      "sourceTitle": "Shortest Wars in History😮",
+      "channel": "Glore",
+      "topic": "History",
+      "title": "Shortest Wars in History",
+      "desc": "A short educational video about some of the shortest wars in history.",
+      "durationSeconds": 40,
+      "publishedAt": "2025-03-26T19:59:01Z"
+    },
+    {
+      "id": "k9ObD8Aogsk",
+      "sourceTitle": "This Capital Used to Be Two Cities 🇭🇺🤯  #facts #history #animation #short  #geography #map #shorts",
+      "channel": "GeoFactGuy",
+      "topic": "Geography",
+      "title": "This Capital Used to Be Two Cities",
+      "desc": "A short animated video explaining a capital city that was once two separate cities.",
+      "durationSeconds": 82,
+      "publishedAt": "2026-10-10T21:07:26Z"
+    },
+    {
+      "id": "C7DRPv6eFa4",
+      "sourceTitle": "What are the Six Math Essentials #mathematics #maths",
+      "channel": "Math Scribbles",
+      "topic": "Math",
+      "title": "What are the Six Math Essentials",
+      "desc": "A short educational video outlining six essential concepts in mathematics.",
+      "durationSeconds": 72,
+      "publishedAt": "2026-11-15T23:44:32Z"
+    },
+    {
+      "id": "m0nDWwXhz9o",
+      "sourceTitle": "What do you think? #stoicism #existentialism #nihilism #absurdism #philosophy #anime",
+      "channel": "Dvayaswise",
+      "topic": "Philosophy",
+      "title": "What do you think? Stoicism, Existentialism, Nihilism, Absurdism",
+      "desc": "A brief video discussing various philosophical schools of thought.",
+      "durationSeconds": 8,
+      "publishedAt": "2024-12-01T06:28:19Z"
+    },
+    {
+      "id": "IMegHS0EvqQ",
+      "sourceTitle": "Medieval Philosophy EXPLAINED in 100 seconds",
+      "channel": "robertus",
+      "topic": "Philosophy",
+      "title": "Medieval Philosophy Explained in 100 Seconds",
+      "desc": "A concise explanation of medieval philosophy.",
+      "durationSeconds": 96,
+      "publishedAt": "2025-06-28T10:29:35Z"
+    },
+    {
+      "id": "0bzYwhvx804",
+      "sourceTitle": "Zeus 101 ⚡️ | Greeking Out: Minute Myths | @natgeokids",
+      "channel": "Nat Geo Kids",
+      "topic": "Mythology",
+      "title": "Zeus 101: Greek Mythology for Kids",
+      "desc": "A short educational video about Zeus from Greek mythology.",
+      "durationSeconds": 98,
+      "publishedAt": "2025-09-26T16:13:04Z"
+    },
+    {
+      "id": "seHP1Bz6NPk",
+      "sourceTitle": "Athena 101 🛡️ | Greeking Out: Minute Myths | @natgeokids",
+      "channel": "Nat Geo Kids",
+      "topic": "Mythology",
+      "title": "Athena 101: Greek Mythology for Kids",
+      "desc": "A short educational video about Athena from Greek mythology.",
+      "durationSeconds": 81,
+      "publishedAt": "2025-10-03T13:01:49Z"
+    },
+    {
+      "id": "MZu5zVv_WyM",
+      "sourceTitle": "Aphrodite 101 ❤️ | Greeking Out: Minute Myths | @natgeokids",
+      "channel": "Nat Geo Kids",
+      "topic": "Mythology",
+      "title": "Aphrodite 101: Greek Mythology for Kids",
+      "desc": "A short educational video about Aphrodite from Greek mythology.",
+      "durationSeconds": 79,
+      "publishedAt": "2025-11-28T14:00:39Z"
+    },
+    {
+      "id": "BD7rtEG8nYQ",
+      "sourceTitle": "Persephone 101 🌸 | Greeking Out: Minute Myths | @natgeokids",
+      "channel": "Nat Geo Kids",
+      "topic": "Mythology",
+      "title": "Persephone 101: Greek Mythology for Kids",
+      "desc": "A short educational video about Persephone from Greek mythology.",
+      "durationSeconds": 91,
+      "publishedAt": "2025-11-07T14:00:30Z"
+    },
+    {
+      "id": "VUD3hPimoxg",
+      "sourceTitle": "Heracles 101 💪 | Greeking Out: Minute Myths | @natgeokids",
+      "channel": "Nat Geo Kids",
+      "topic": "Mythology",
+      "title": "Heracles 101: Greek Mythology for Kids",
+      "desc": "A short educational video about Heracles from Greek mythology.",
+      "durationSeconds": 89,
+      "publishedAt": "2025-10-10T13:01:05Z"
+    },
+    {
+      "id": "GQlIlJxW538",
+      "sourceTitle": "Odysseus 101 🐴 | Greeking Out: Minute Myths | @natgeokids",
+      "channel": "Nat Geo Kids",
+      "topic": "Mythology",
+      "title": "Odysseus 101: Greek Mythology for Kids",
+      "desc": "A short educational video about Odysseus from Greek mythology.",
+      "durationSeconds": 79,
+      "publishedAt": "2025-11-21T14:00:22Z"
+    },
+    {
+      "id": "72wHo3KuIzo",
+      "sourceTitle": "Entire Egyptian Mythology Explained In 60 Seconds! | Mythical Madness",
+      "channel": "Mythical Madness",
+      "topic": "Mythology",
+      "title": "Entire Egyptian Mythology Explained in 60 Seconds",
+      "desc": "A brief overview of Egyptian mythology.",
+      "durationSeconds": 59,
+      "publishedAt": "2023-05-16T15:38:30Z"
+    },
+    {
+      "id": "Vfs1LlCWxUQ",
+      "sourceTitle": "The Creation of Greek Mythology",
+      "channel": "Epical Mythologies",
+      "topic": "Mythology",
+      "title": "The Creation of Greek Mythology",
+      "desc": "A short educational video about the origins of Greek mythology.",
+      "durationSeconds": 60,
+      "publishedAt": "2024-10-03T10:52:25Z"
+    },
+    {
+      "id": "sHcjQ7mAi3o",
+      "sourceTitle": "Miscellaneous Myths: Icarus",
+      "channel": "Overly Sarcastic Productions",
+      "topic": "Mythology",
+      "title": "Miscellaneous Myths: Icarus",
+      "desc": "A short educational video about the myth of Icarus.",
+      "durationSeconds": 100,
+      "publishedAt": "2016-07-02T01:47:03Z"
+    },
+    {
+      "id": "D1gpGKow4D4",
+      "sourceTitle": "Baseball's Best Hitter Ferried Wounded Crews Into Pearl Harbor #ww2 #history #shorts",
+      "channel": "Military History Talks",
+      "topic": "Baseball",
+      "title": "Baseball's Best Hitter Ferried Wounded Crews Into Pearl Harbor",
+      "desc": "A short historical video linking baseball and WWII events.",
+      "durationSeconds": 7,
+      "publishedAt": "2026-11-06T06:05:09Z"
+    },
+    {
+      "id": "fd9plA7o6fo",
+      "sourceTitle": "The Greatest Catch in Baseball History",
+      "channel": "Daily Dose Of History Facts",
+      "topic": "Baseball",
+      "title": "The Greatest Catch in Baseball History",
+      "desc": "A short video about a notable catch in baseball history.",
+      "durationSeconds": 10,
+      "publishedAt": "2026-11-14T09:00:34Z"
+    },
+    {
+      "id": "CFv5lzjWyIU",
+      "sourceTitle": "On a Pacific Atoll One Sailor Heard News That Changed Baseball #ww2 #history #shorts",
+      "channel": "Military History Talks",
+      "topic": "Baseball",
+      "title": "On a Pacific Atoll One Sailor Heard News That Changed Baseball",
+      "desc": "A short historical video about baseball news during WWII.",
+      "durationSeconds": 8,
+      "publishedAt": "2026-11-13T06:46:29Z"
+    },
+    {
+      "id": "y8nqZthQxts",
+      "sourceTitle": "The 60 Year Old Baseball Legend #shorts #shortsvideo #facts #history #trivia #mlbb #MLB",
+      "channel": "Cody Tucker",
+      "topic": "Baseball",
+      "title": "The 60 Year Old Baseball Legend",
+      "desc": "A short video about a legendary baseball player.",
+      "durationSeconds": 58,
+      "publishedAt": "2026-04-13T23:01:07Z"
+    },
+    {
+      "id": "RPrfR5w5l0A",
+      "sourceTitle": "⚾ Baseball’s Origin Story Is NOT What You Think🤯#shorts #baseball #usa #canada #youtubeshorts",
+      "channel": "What If think",
+      "topic": "Baseball",
+      "title": "Baseball’s Origin Story Is NOT What You Think",
+      "desc": "A short video challenging common beliefs about baseball's origins.",
+      "durationSeconds": 57,
+      "publishedAt": "2026-10-29T22:00:32Z"
+    },
+    {
+      "id": "Cu3OzYbRJgY",
+      "sourceTitle": "The LONGEST Game in Baseball History #shorts #shortsvideo #facts #history #trivia #mlbb #baseball",
+      "channel": "Cody Tucker",
+      "topic": "Baseball",
+      "title": "The LONGEST Game in Baseball History",
+      "desc": "A short video about the longest baseball game ever played.",
+      "durationSeconds": 77,
+      "publishedAt": "2026-02-10T00:00:15Z"
+    },
+    {
+      "id": "SRxecpfQ9VI",
+      "sourceTitle": "The MOST Clever Owner in Baseball History #shorts #shortsvideo #facts #history #trivia #interesting",
+      "channel": "Cody Tucker",
+      "topic": "Baseball",
+      "title": "The MOST Clever Owner in Baseball History",
+      "desc": "A short video about a notable baseball team owner.",
+      "durationSeconds": 41,
+      "publishedAt": "2026-03-09T23:00:39Z"
+    },
+    {
+      "id": "cr7vmkrpmnE",
+      "sourceTitle": "CRAZIEST PLAY in Baseball History 🤯",
+      "channel": "backwardks",
+      "topic": "Baseball",
+      "title": "Craziest Play in Baseball History",
+      "desc": "A short video showcasing an unusual baseball play.",
+      "durationSeconds": 13,
+      "publishedAt": "2025-03-20T20:03:00Z"
+    },
+    {
+      "id": "vxF_hF2ZwvY",
+      "sourceTitle": "The Entire History of Baseball",
+      "channel": "Mr Global Rankss",
+      "topic": "Baseball",
+      "title": "The Entire History of Baseball",
+      "desc": "A brief overview of baseball's history.",
+      "durationSeconds": 45,
+      "publishedAt": "2026-10-24T22:52:53Z"
+    },
     {
       "id": "1esqxO2pqrA",
       "sourceTitle": "Why Don't Birds Get Electrocuted on Power Lines? ⚡🐦 #Shorts",
@@ -750,256 +1000,6 @@
       "desc": "A short video explaining the concept of inflation.",
       "durationSeconds": 112,
       "publishedAt": "2015-12-15T11:02:36Z"
-    },
-    {
-      "id": "8Ckd5YMTaTI",
-      "sourceTitle": "YouTube Method for Fast Multiplication!  35 × 75 Trick #shorts #maths #mathstricks #education",
-      "channel": "Al Barkat Learning Hub ",
-      "topic": "Math",
-      "title": "YouTube Method for Fast Multiplication",
-      "desc": "A short video demonstrating a fast multiplication trick.",
-      "durationSeconds": 16,
-      "publishedAt": "2026-10-13T16:00:21Z"
-    },
-    {
-      "id": "--Ij99BxYN8",
-      "sourceTitle": "How Soap Works | The Science Explained (3D Animation) #shorts #educationalshorts #scienceexplained",
-      "channel": "Miracles of Chemistry",
-      "topic": "Science",
-      "title": "How Soap Works Explained",
-      "desc": "A 3D animation explaining the science behind how soap works.",
-      "durationSeconds": 45,
-      "publishedAt": "2026-11-22T14:00:14Z"
-    },
-    {
-      "id": "NzwJunQFXuM",
-      "sourceTitle": "Mixing oil and water | Chemistry explained in 3D animation #shorts #educationalshorts",
-      "channel": "Miracles of Chemistry",
-      "topic": "Science",
-      "title": "Mixing Oil and Water Explained",
-      "desc": "A 3D animation explaining the chemistry of mixing oil and water.",
-      "durationSeconds": 45,
-      "publishedAt": "2026-11-21T14:00:25Z"
-    },
-    {
-      "id": "Y4q1B2Nr-nU",
-      "sourceTitle": "Why is the sky blue? #shorts #science #viralshorts  #physics #education #explained #facts #space #2d",
-      "channel": "CurioToon",
-      "topic": "Science",
-      "title": "Why is the Sky Blue?",
-      "desc": "A short video explaining why the sky appears blue.",
-      "durationSeconds": 32,
-      "publishedAt": "2026-11-19T00:30:33Z"
-    },
-    {
-      "id": "jQ-3y_Y93qk",
-      "sourceTitle": "How Nature Inspired Science | Amazing Science Facts #shorts #education #physics",
-      "channel": "Sri Chaitanya Academy NEET",
-      "topic": "Science",
-      "title": "How Nature Inspired Science",
-      "desc": "A short video sharing amazing science facts inspired by nature.",
-      "durationSeconds": 21,
-      "publishedAt": "2025-08-27T06:30:21Z"
-    },
-    {
-      "id": "9dMFxnpEkKc",
-      "sourceTitle": "Newton's Apple - Science Short",
-      "channel": "Sick Science!",
-      "topic": "Science",
-      "title": "Newton's Apple - Science Short",
-      "desc": "A brief video about Newton's apple and its scientific significance.",
-      "durationSeconds": 11,
-      "publishedAt": "2023-03-15T19:00:05Z"
-    },
-    {
-      "id": "6PaLnLxCAmQ",
-      "sourceTitle": "The Strongest Material in the universe? #sciencefacts #facts #science #shorts",
-      "channel": "Scienceverse",
-      "topic": "Science",
-      "title": "The Strongest Material in the Universe?",
-      "desc": "A short video discussing the strongest material known in science.",
-      "durationSeconds": 31,
-      "publishedAt": "2024-10-05T12:02:21Z"
-    },
-    {
-      "id": "1-6UeMqT6xE",
-      "sourceTitle": "Physics Science Facts You Won't Believe!  #shorts #sigmarule #physicsfacts #trending #shortsviral",
-      "channel": "Physics In Life",
-      "topic": "Science",
-      "title": "Physics Science Facts You Won't Believe",
-      "desc": "A short video presenting surprising physics facts.",
-      "durationSeconds": 39,
-      "publishedAt": "2026-10-01T16:00:40Z"
-    },
-    {
-      "id": "Tr2OkeZOP_w",
-      "sourceTitle": "Secrets of Einstein's Brain 🧠",
-      "channel": "Mr Scientific",
-      "topic": "Science",
-      "title": "Secrets of Einstein's Brain",
-      "desc": "A short video exploring interesting facts about Einstein's brain.",
-      "durationSeconds": 42,
-      "publishedAt": "2025-09-13T13:00:53Z"
-    },
-    {
-      "id": "EC_wGGqxZCM",
-      "sourceTitle": "The two greatest mysteries in science #michiokaku",
-      "channel": "The Science Fact",
-      "topic": "Science",
-      "title": "The Two Greatest Mysteries in Science",
-      "desc": "A short video discussing two major scientific mysteries.",
-      "durationSeconds": 38,
-      "publishedAt": "2023-11-16T15:40:02Z"
-    },
-    {
-      "id": "wOh_UFk9fmo",
-      "sourceTitle": "This Fact Will Blow Your Mind #space #science #facts",
-      "channel": "AstroKobi",
-      "topic": "Science",
-      "title": "This Fact Will Blow Your Mind",
-      "desc": "A short video sharing an astonishing fact about space or science.",
-      "durationSeconds": 44,
-      "publishedAt": "2023-02-12T12:59:20Z"
-    },
-    {
-      "id": "7nNoAaeZQoI",
-      "sourceTitle": "The SCARIEST Fact About SPACE #space #spacefacts #universe",
-      "channel": "AstroKobi",
-      "topic": "Science",
-      "title": "The Scariest Fact About Space",
-      "desc": "A short video revealing a frightening fact about space.",
-      "durationSeconds": 44,
-      "publishedAt": "2022-09-22T14:00:04Z"
-    },
-    {
-      "id": "6MUIGCEBoEA",
-      "sourceTitle": "The magic of Electric Current  🤯#physics #science #facts #short",
-      "channel": "Tuning Science",
-      "topic": "Science",
-      "title": "The Magic of Electric Current",
-      "desc": "A short video explaining interesting facts about electric current.",
-      "durationSeconds": 17,
-      "publishedAt": "2026-11-03T12:00:01Z"
-    },
-    {
-      "id": "S5SIcZY26aI",
-      "sourceTitle": "Ejection Seat Engineering Explained!",
-      "channel": "BrainHook ",
-      "topic": "Technology",
-      "title": "Ejection Seat Engineering Explained",
-      "desc": "A short video explaining the engineering behind ejection seats.",
-      "durationSeconds": 18,
-      "publishedAt": "2025-10-17T15:24:02Z"
-    },
-    {
-      "id": "KdnOs4h9lyA",
-      "sourceTitle": "How Does LiFi Work pureliFi #shorts #short #technology #lifi #lifi_learning #internet",
-      "channel": "Li Fi Tech News",
-      "topic": "Technology",
-      "title": "How Does LiFi Work?",
-      "desc": "A short video explaining the technology behind LiFi.",
-      "durationSeconds": 60,
-      "publishedAt": "2023-05-25T07:24:34Z"
-    },
-    {
-      "id": "X6Ov5bo16wc",
-      "sourceTitle": "How microchips are made",
-      "channel": "Discoverling",
-      "topic": "Technology",
-      "title": "How Microchips Are Made",
-      "desc": "A short video explaining the process of microchip manufacturing.",
-      "durationSeconds": 56,
-      "publishedAt": "2024-11-03T00:08:23Z"
-    },
-    {
-      "id": "vqxPo7YbG8c",
-      "sourceTitle": "What is AI Technology ? / Short Definition of AI Technology #aitechnology #shorts",
-      "channel": "Learn Basic",
-      "topic": "Technology",
-      "title": "What is AI Technology?",
-      "desc": "A short video providing a definition of AI technology.",
-      "durationSeconds": 28,
-      "publishedAt": "2025-08-31T11:13:08Z"
-    },
-    {
-      "id": "BPsPSMMkDAw",
-      "sourceTitle": "Atomic-Scale Chipmaking: ASML + Apple’s Future of Tech",
-      "channel": "MindBendingBoggler",
-      "topic": "Technology",
-      "title": "Atomic-Scale Chipmaking: ASML and Apple's Future",
-      "desc": "A short video discussing advanced chipmaking technology.",
-      "durationSeconds": 90,
-      "publishedAt": "2025-09-11T16:06:11Z"
-    },
-    {
-      "id": "DOgT8yzX9uk",
-      "sourceTitle": "What is 5G Technology ? Short Definition of 5G Technology with Example #5gtechnology #shorts",
-      "channel": "DigiHelp IT Services LLP",
-      "topic": "Technology",
-      "title": "What is 5G Technology?",
-      "desc": "A short video defining 5G technology with examples.",
-      "durationSeconds": 21,
-      "publishedAt": "2025-09-09T06:52:37Z"
-    },
-    {
-      "id": "rBmcemHrqB4",
-      "sourceTitle": "USB Colors Actually Matter!",
-      "channel": "Linus Tech Tips",
-      "topic": "Technology",
-      "title": "USB Colors Actually Matter",
-      "desc": "A short video explaining the significance of USB connector colors.",
-      "durationSeconds": 55,
-      "publishedAt": "2026-11-11T16:13:16Z"
-    },
-    {
-      "id": "T7DDKM49dTM",
-      "sourceTitle": "How Does a Tesla Supercharger Fill a Car So Fast? #shorts",
-      "channel": "UnderByte Studio",
-      "topic": "Technology",
-      "title": "How Does a Tesla Supercharger Work So Fast?",
-      "desc": "A short video explaining the fast charging technology of Tesla Superchargers.",
-      "durationSeconds": 27,
-      "publishedAt": "2026-11-22T22:00:39Z"
-    },
-    {
-      "id": "CMc_2VIgyYw",
-      "sourceTitle": "How Does a Hard Drive Work?  #short #hdd #techtok #computertechnic #techexplained",
-      "channel": "GESYA TECH EXPLAINED",
-      "topic": "Technology",
-      "title": "How Does a Hard Drive Work?",
-      "desc": "A short video explaining the functioning of hard drives.",
-      "durationSeconds": 12,
-      "publishedAt": "2026-11-24T07:10:50Z"
-    },
-    {
-      "id": "qJHUh9h-Q84",
-      "sourceTitle": "The Best Chess Opening For Beginners?",
-      "channel": "Chess.com",
-      "topic": "Chess",
-      "title": "The Best Chess Opening For Beginners?",
-      "desc": "A short video discussing the best chess opening for beginners.",
-      "durationSeconds": 60,
-      "publishedAt": "2023-01-18T19:07:19Z"
-    },
-    {
-      "id": "QQ69f80QxHA",
-      "sourceTitle": "IMPORTANT Chess Tip",
-      "channel": "GothamChess",
-      "topic": "Chess",
-      "title": "Important Chess Tip",
-      "desc": "A short video sharing an important tip for playing chess.",
-      "durationSeconds": 41,
-      "publishedAt": "2022-12-22T23:30:04Z"
-    },
-    {
-      "id": "1zw7V1o9K98",
-      "sourceTitle": "Magnus Carlsen EXPLAINS the BEST CHESS OPENING",
-      "channel": "Chess.com",
-      "topic": "Chess",
-      "title": "Magnus Carlsen Explains the Best Chess Opening",
-      "desc": "A short video where Magnus Carlsen explains the best chess opening.",
-      "durationSeconds": 59,
-      "publishedAt": "2025-08-13T17:24:00Z"
     }
   ]
 }
