@@ -1,6 +1,256 @@
 {
-  "updatedAt": "2026-11-26T21:31:16.374357+00:00",
+  "updatedAt": "2026-11-27T08:33:13.494941+00:00",
   "videos": [
+    {
+      "id": "xFwiMZIttLQ",
+      "sourceTitle": "8 year old GENIUS doing a math question #shorts #homeschool #educational #kids",
+      "channel": "JonAyves TV",
+      "topic": "Other",
+      "title": "8 year old genius solving a math question",
+      "desc": "A short video showing a young child solving a math problem.",
+      "durationSeconds": 24,
+      "publishedAt": "2023-04-09T02:00:22Z"
+    },
+    {
+      "id": "bYKTyvPbxcw",
+      "sourceTitle": "The Water Cycle for Kids 💦☀️🌧️ | Fun Educational Animation #Shorts",
+      "channel": "Kids Paradise",
+      "topic": "Other",
+      "title": "The Water Cycle for Kids - Fun Educational Animation",
+      "desc": "An animated short explaining the water cycle for children.",
+      "durationSeconds": 11,
+      "publishedAt": "2026-09-26T05:45:02Z"
+    },
+    {
+      "id": "MxlocRERNSY",
+      "sourceTitle": "Jet Engine की 3D Engineering समझो! ✈️🛠️ #shorts #tech #education",
+      "channel": "Tech Vigyan ",
+      "topic": "Other",
+      "title": "Jet Engine 3D Engineering Explained",
+      "desc": "A short video explaining jet engine engineering in 3D.",
+      "durationSeconds": 117,
+      "publishedAt": "2026-11-27T07:15:18Z"
+    },
+    {
+      "id": "k1m1cFE6TgE",
+      "sourceTitle": "The Sun, the Moon and the Earth rotation #educational #shorts #rotation",
+      "channel": "The Xplanator",
+      "topic": "Other",
+      "title": "The Sun, Moon, and Earth Rotation Explained",
+      "desc": "A brief educational video about the rotation of the sun, moon, and earth.",
+      "durationSeconds": 27,
+      "publishedAt": "2022-10-15T17:43:21Z"
+    },
+    {
+      "id": "8Ckd5YMTaTI",
+      "sourceTitle": "YouTube Method for Fast Multiplication!  35 × 75 Trick #shorts #maths #mathstricks #education",
+      "channel": "Al Barkat Learning Hub ",
+      "topic": "Other",
+      "title": "YouTube Method for Fast Multiplication: 35 × 75 Trick",
+      "desc": "A quick math trick for multiplying numbers demonstrated.",
+      "durationSeconds": 16,
+      "publishedAt": "2026-10-13T16:00:21Z"
+    },
+    {
+      "id": "uJ-5PD_su2M",
+      "sourceTitle": "Calculus Explained In 30 Seconds",
+      "channel": "CleereLearn",
+      "topic": "Other",
+      "title": "Calculus Explained in 30 Seconds",
+      "desc": "A concise explanation of calculus concepts in half a minute.",
+      "durationSeconds": 45,
+      "publishedAt": "2024-10-29T15:35:28Z"
+    },
+    {
+      "id": "DBESxadc-nY",
+      "sourceTitle": "Easy Math Tricks📚✅ #mathtricks #math #study #school #knowledge #tricks",
+      "channel": "Mathsrick",
+      "topic": "Other",
+      "title": "Easy Math Tricks for Study and School",
+      "desc": "A short video demonstrating simple math tricks.",
+      "durationSeconds": 12,
+      "publishedAt": "2025-07-17T05:55:00Z"
+    },
+    {
+      "id": "kcjZo9IWQ3c",
+      "sourceTitle": "How to Calculate Percentages FAST!⚡ Easy Math Trick You’ll Never Forget!  #maths #mathstricks",
+      "channel": "NikiMath",
+      "topic": "Other",
+      "title": "How to Calculate Percentages Fast: Easy Math Trick",
+      "desc": "A brief tutorial on a fast method to calculate percentages.",
+      "durationSeconds": 11,
+      "publishedAt": "2025-09-16T21:05:23Z"
+    },
+    {
+      "id": "OZvmR59g2aI",
+      "sourceTitle": "Mathematical Symbols Explained | A Guide to Common Math Symbols and Their Uses #maths #symbols",
+      "channel": "English Grammar Here",
+      "topic": "Other",
+      "title": "Mathematical Symbols Explained: Common Uses",
+      "desc": "A short guide to common math symbols and their meanings.",
+      "durationSeconds": 8,
+      "publishedAt": "2024-10-10T03:48:31Z"
+    },
+    {
+      "id": "ZdC2vjJnyhM",
+      "sourceTitle": "Top 5 Wild Geography Facts🤯",
+      "channel": "Glore",
+      "topic": "Other",
+      "title": "Top 5 Wild Geography Facts",
+      "desc": "A quick video sharing interesting geography facts.",
+      "durationSeconds": 40,
+      "publishedAt": "2025-01-29T20:26:44Z"
+    },
+    {
+      "id": "pvfzsETlEjM",
+      "sourceTitle": "Earth's Secret 8th Continent 😱 (EXPLAINED)",
+      "channel": "Zack D. Films",
+      "topic": "Other",
+      "title": "Earth's Secret 8th Continent Explained",
+      "desc": "A short explanation about a possible eighth continent on Earth.",
+      "durationSeconds": 27,
+      "publishedAt": "2022-10-07T14:30:11Z"
+    },
+    {
+      "id": "j703QOlk6sc",
+      "sourceTitle": "What If Countries Took What They Wanted? 🤯🌎 Dream Maps & Alternate History",
+      "channel": "GeoMap Unveiled",
+      "topic": "Other",
+      "title": "What If Countries Took What They Wanted? Dream Maps & Alternate History",
+      "desc": "A brief video exploring alternate history maps and territorial changes.",
+      "durationSeconds": 35,
+      "publishedAt": "2025-01-31T22:00:35Z"
+    },
+    {
+      "id": "nr6aatMxNP0",
+      "sourceTitle": "Why Greenland's Geography is Fascinating",
+      "channel": "Uncovered ",
+      "topic": "Other",
+      "title": "Why Greenland's Geography is Fascinating",
+      "desc": "A short educational video about Greenland's unique geography.",
+      "durationSeconds": 27,
+      "publishedAt": "2023-07-12T10:30:23Z"
+    },
+    {
+      "id": "t1DECN9zS_8",
+      "sourceTitle": "Why Do Time Zones Look So Strange 🌍 How They Work 🕒",
+      "channel": "GeoGlobeTales",
+      "topic": "Other",
+      "title": "Why Do Time Zones Look So Strange and How They Work",
+      "desc": "An explanation of the unusual shapes of time zones and their function.",
+      "durationSeconds": 61,
+      "publishedAt": "2024-07-03T15:43:48Z"
+    },
+    {
+      "id": "QZIaCjlnefs",
+      "sourceTitle": "Mind-Blowing Facts About the U.S. 🇺🇸 You Never Knew 🤯",
+      "channel": "GeoGlobeTales",
+      "topic": "Other",
+      "title": "Mind-Blowing Facts About the U.S. You Never Knew",
+      "desc": "A short video sharing surprising facts about the United States.",
+      "durationSeconds": 61,
+      "publishedAt": "2024-09-02T00:09:40Z"
+    },
+    {
+      "id": "k2CVfZePCdI",
+      "sourceTitle": "These Countries Are Separated by Just ONE Other Country! 🌍🤯#geography #map",
+      "channel": "1min Globe",
+      "topic": "Other",
+      "title": "These Countries Are Separated by Just One Other Country",
+      "desc": "A brief geography video about countries separated by a single other country.",
+      "durationSeconds": 35,
+      "publishedAt": "2026-11-23T13:19:16Z"
+    },
+    {
+      "id": "tT-BzWbyqkw",
+      "sourceTitle": "Why Nobody Can Cross Darien Gap 🤔 What's Wrong here? 🤯",
+      "channel": "Geo All Day",
+      "topic": "Other",
+      "title": "Why Nobody Can Cross Darien Gap: What's Wrong Here?",
+      "desc": "A short video explaining the challenges of crossing the Darien Gap.",
+      "durationSeconds": 60,
+      "publishedAt": "2024-09-09T18:43:13Z"
+    },
+    {
+      "id": "fw8idW3S2XM",
+      "sourceTitle": "Countries wider than the moon 🌍🌒 #shorts #geography #facts",
+      "channel": "Geofacts19",
+      "topic": "Other",
+      "title": "Countries Wider Than the Moon",
+      "desc": "A brief geography video comparing country widths to the moon's diameter.",
+      "durationSeconds": 33,
+      "publishedAt": "2026-11-20T17:00:18Z"
+    },
+    {
+      "id": "D_qkJBWsROE",
+      "sourceTitle": "Top 5 Geography Facts You Never Knew 🌍 Part 2",
+      "channel": "Geo-Empire",
+      "topic": "Other",
+      "title": "Top 5 Geography Facts You Never Knew - Part 2",
+      "desc": "A continuation of interesting geography facts in a short format.",
+      "durationSeconds": 45,
+      "publishedAt": "2026-06-09T21:35:33Z"
+    },
+    {
+      "id": "x1SU-xq_0PM",
+      "sourceTitle": "Where’s the Real Center of Each Continent? 🤔 Geographic Centers Explained 🌍",
+      "channel": "Geo Bytes",
+      "topic": "Other",
+      "title": "Where’s the Real Center of Each Continent? Geographic Centers Explained",
+      "desc": "A short video explaining how geographic centers of continents are determined.",
+      "durationSeconds": 61,
+      "publishedAt": "2025-06-26T15:37:51Z"
+    },
+    {
+      "id": "unE1Yn9_ViM",
+      "sourceTitle": "Geography Facts You Need to Know✨ #countryballs",
+      "channel": "Mr Giggle",
+      "topic": "Other",
+      "title": "Geography Facts You Need to Know",
+      "desc": "A brief video sharing essential geography facts.",
+      "durationSeconds": 47,
+      "publishedAt": "2026-06-21T12:00:18Z"
+    },
+    {
+      "id": "tyXaGLBWVI4",
+      "sourceTitle": "12 famous Psychologists and their Theories in psychology!",
+      "channel": "PsychTalks ",
+      "topic": "Other",
+      "title": "12 Famous Psychologists and Their Theories",
+      "desc": "A quick overview of notable psychologists and their theories.",
+      "durationSeconds": 6,
+      "publishedAt": "2025-08-07T07:07:22Z"
+    },
+    {
+      "id": "7XoPJY-VM-A",
+      "sourceTitle": "Life Changing Tip From A Psychologist",
+      "channel": "Dr Julie",
+      "topic": "Other",
+      "title": "Life Changing Tip From A Psychologist",
+      "desc": "A short video sharing a useful psychological tip.",
+      "durationSeconds": 19,
+      "publishedAt": "2025-05-10T15:45:01Z"
+    },
+    {
+      "id": "0Sqw7ZvDCZg",
+      "sourceTitle": "Philosophical and psychological terms explained #philosophy #psychology #english #mindset #science",
+      "channel": "Dhex",
+      "topic": "Other",
+      "title": "Philosophical and Psychological Terms Explained",
+      "desc": "A brief explanation of terms from philosophy and psychology.",
+      "durationSeconds": 55,
+      "publishedAt": "2026-07-08T16:00:28Z"
+    },
+    {
+      "id": "wcWOHg_wCnI",
+      "sourceTitle": "What is psychology #definition #education #shorts #scienceeducation",
+      "channel": "Educo learn",
+      "topic": "Other",
+      "title": "What is Psychology? Definition and Basics",
+      "desc": "A short educational video defining psychology.",
+      "durationSeconds": 17,
+      "publishedAt": "2025-01-07T15:15:22Z"
+    },
     {
       "id": "DLjUUN4yEFc",
       "sourceTitle": "One Missing Wheel Changes Everything! 😳 Physics Explained #smsir #shorts",
@@ -750,256 +1000,6 @@
       "desc": "Explains how to approach and solve percentage word problems.",
       "durationSeconds": 29,
       "publishedAt": "2023-01-16T01:22:19Z"
-    },
-    {
-      "id": "2eqa0_ZiXrM",
-      "sourceTitle": "Top 5 STRONGEST Greek Gods | Greek Mythology | Yours Mythically",
-      "channel": "Yours Mythically",
-      "topic": "Mythology",
-      "title": "Top 5 Strongest Greek Gods",
-      "desc": "A short video presenting the top five strongest gods in Greek mythology.",
-      "durationSeconds": 59,
-      "publishedAt": "2022-10-25T17:30:00Z"
-    },
-    {
-      "id": "DJSxAllIVUk",
-      "sourceTitle": "The Story of Medusa | Greek Mythology Explained",
-      "channel": "Eras & Tales Unfolded",
-      "topic": "Mythology",
-      "title": "The Story of Medusa | Greek Mythology Explained",
-      "desc": "A brief explanation of the Medusa myth from Greek mythology.",
-      "durationSeconds": 58,
-      "publishedAt": "2023-11-06T21:30:00Z"
-    },
-    {
-      "id": "Zj0MSG82dfs",
-      "sourceTitle": "Greek Mythology Explained In 60 Seconds! | Mythical Madness",
-      "channel": "Mythical Madness",
-      "topic": "Mythology",
-      "title": "Greek Mythology Explained In 60 Seconds",
-      "desc": "A concise overview of Greek mythology in one minute.",
-      "durationSeconds": 60,
-      "publishedAt": "2023-05-16T23:30:07Z"
-    },
-    {
-      "id": "WtK76XM-RLw",
-      "sourceTitle": "Norse Mythology Explained in 60 Seconds! | Odin, Thor, Loki & Viking Legends",
-      "channel": "In Short",
-      "topic": "Mythology",
-      "title": "Norse Mythology Explained in 60 Seconds",
-      "desc": "A short explanation of Norse mythology including Odin, Thor, and Loki.",
-      "durationSeconds": 72,
-      "publishedAt": "2025-10-12T10:01:09Z"
-    },
-    {
-      "id": "W3E1zSiq5CE",
-      "sourceTitle": "Norse Mythology Explained In 60 Seconds! | Mythical Madness",
-      "channel": "Mythical Madness",
-      "topic": "Mythology",
-      "title": "Norse Mythology Explained In 60 Seconds",
-      "desc": "Another brief video explaining key elements of Norse mythology.",
-      "durationSeconds": 59,
-      "publishedAt": "2023-05-17T07:30:05Z"
-    },
-    {
-      "id": "lP-zv-hqyqw",
-      "sourceTitle": "Who was the pure wife of Ravan? Hindu Mythology Explained",
-      "channel": "The Sacred Thread",
-      "topic": "Mythology",
-      "title": "Who Was the Pure Wife of Ravan? Hindu Mythology Explained",
-      "desc": "A short explanation about the pure wife of Ravan in Hindu mythology.",
-      "durationSeconds": 14,
-      "publishedAt": "2026-04-17T03:30:29Z"
-    },
-    {
-      "id": "QVvgyNlPKyU",
-      "sourceTitle": "The Tale of Puloma and the Demon – Birth of Sage Chyavan | Ancient Hindu Mythology | Puloma story",
-      "channel": "Granth Gatha",
-      "topic": "Mythology",
-      "title": "The Tale of Puloma and the Demon – Birth of Sage Chyavan",
-      "desc": "A brief story from ancient Hindu mythology about Puloma and Sage Chyavan.",
-      "durationSeconds": 71,
-      "publishedAt": "2025-08-15T04:30:15Z"
-    },
-    {
-      "id": "xZhRYYSehdc",
-      "sourceTitle": "Draupadi and Krishna in Mahabharat | Hindu Mythology Explained",
-      "channel": "The Sacred Thread",
-      "topic": "Mythology",
-      "title": "Draupadi and Krishna in Mahabharat | Hindu Mythology Explained",
-      "desc": "A short video explaining the roles of Draupadi and Krishna in the Mahabharat.",
-      "durationSeconds": 25,
-      "publishedAt": "2026-03-29T09:35:00Z"
-    },
-    {
-      "id": "g42-4erKuec",
-      "sourceTitle": "How Were Humans Created According to Chinese Mythology? 😯 #nuwa #story #mythology #chineseculture",
-      "channel": "Explore with Mia",
-      "topic": "Mythology",
-      "title": "How Were Humans Created According to Chinese Mythology?",
-      "desc": "A brief explanation of human creation in Chinese mythology focusing on Nuwa.",
-      "durationSeconds": 48,
-      "publishedAt": "2024-03-04T04:18:36Z"
-    },
-    {
-      "id": "GiwlvXfrhLo",
-      "sourceTitle": "Sita Ram & Lakshman Return: The True Diwali Mythology Story",
-      "channel": "The Sacred Thread",
-      "topic": "Mythology",
-      "title": "Sita Ram & Lakshman Return: The True Diwali Mythology Story",
-      "desc": "A short video telling the mythology story behind Diwali involving Sita, Ram, and Lakshman.",
-      "durationSeconds": 19,
-      "publishedAt": "2026-11-07T02:30:07Z"
-    },
-    {
-      "id": "PSGW_zWJkY0",
-      "sourceTitle": "What is a Myth?|  Myths Explained Simply | Low Stimulation Videos for Kids | Genre",
-      "channel": "ReadingPad",
-      "topic": "Mythology",
-      "title": "What is a Myth? Myths Explained Simply",
-      "desc": "A simple and concise explanation of myths suitable for kids.",
-      "durationSeconds": 81,
-      "publishedAt": "2024-12-15T00:00:16Z"
-    },
-    {
-      "id": "asery3UeBj4",
-      "sourceTitle": "Ayn Rand - Her Philosophy in Two Minutes",
-      "channel": "Ayn Rand Institute",
-      "topic": "Philosophy",
-      "title": "Ayn Rand - Her Philosophy in Two Minutes",
-      "desc": "A brief overview of Ayn Rand's philosophy presented in two minutes.",
-      "durationSeconds": 117,
-      "publishedAt": "2015-09-21T19:51:22Z"
-    },
-    {
-      "id": "cLD9Ld97AlY",
-      "sourceTitle": "What is Philosophy?",
-      "channel": "THE WHAT IS PROJECT",
-      "topic": "Philosophy",
-      "title": "What is Philosophy?",
-      "desc": "A short video introducing the concept of philosophy.",
-      "durationSeconds": 58,
-      "publishedAt": "2023-04-09T09:24:14Z"
-    },
-    {
-      "id": "VbGkiw59M-8",
-      "sourceTitle": "Top 3 Socrates Quotes That Will Change Your Worldview 🤯",
-      "channel": "Betterment Bazaar",
-      "topic": "Philosophy",
-      "title": "Top 3 Socrates Quotes That Will Change Your Worldview",
-      "desc": "A brief presentation of three impactful quotes by Socrates.",
-      "durationSeconds": 23,
-      "publishedAt": "2023-07-21T06:04:22Z"
-    },
-    {
-      "id": "0_8bmC2WAx8",
-      "sourceTitle": "\"Aristotle: The Philosopher of Everything\"",
-      "channel": "LiteratureLife",
-      "topic": "Philosophy",
-      "title": "Aristotle: The Philosopher of Everything",
-      "desc": "A short video about Aristotle and his philosophical contributions.",
-      "durationSeconds": 11,
-      "publishedAt": "2025-07-29T15:30:00Z"
-    },
-    {
-      "id": "9TqJrvtt9ws",
-      "sourceTitle": "Moral Philosophy | Ethics Defined",
-      "channel": "McCombs School of Business",
-      "topic": "Philosophy",
-      "title": "Moral Philosophy | Ethics Defined",
-      "desc": "A concise explanation defining moral philosophy and ethics.",
-      "durationSeconds": 103,
-      "publishedAt": "2018-12-18T13:43:46Z"
-    },
-    {
-      "id": "E-wuAWnrVu4",
-      "sourceTitle": "Every Philosopher's Philosophy In One Sentence",
-      "channel": "M3 Digital",
-      "topic": "Philosophy",
-      "title": "Every Philosopher's Philosophy In One Sentence",
-      "desc": "A short video summarizing the philosophy of various philosophers in one sentence.",
-      "durationSeconds": 79,
-      "publishedAt": "2025-02-22T13:34:18Z"
-    },
-    {
-      "id": "Um4s2urqVJY",
-      "sourceTitle": "Checkmate in 3 Moves | Easy Chess Trick to Win Fast | Fool’s Mate for Beginners",
-      "channel": "AT_CHESS",
-      "topic": "Chess",
-      "title": "Checkmate in 3 Moves | Easy Chess Trick to Win Fast",
-      "desc": "A short tutorial showing a quick checkmate in three moves for beginners.",
-      "durationSeconds": 9,
-      "publishedAt": "2025-10-15T10:24:46Z"
-    },
-    {
-      "id": "mMLNbsRbp2k",
-      "sourceTitle": "🔥Brilliant 6 chess moves! #shorts #chess #checkmate #tricks",
-      "channel": "CHESS INCISO",
-      "topic": "Chess",
-      "title": "Brilliant 6 Chess Moves!",
-      "desc": "A brief video demonstrating six brilliant chess moves.",
-      "durationSeconds": 25,
-      "publishedAt": "2026-09-08T09:30:09Z"
-    },
-    {
-      "id": "3GaFecb7ylA",
-      "sourceTitle": "How To Play Chess♟️  #shorts",
-      "channel": "Fact'By Harsh",
-      "topic": "Chess",
-      "title": "How To Play Chess",
-      "desc": "A short introduction on how to play chess.",
-      "durationSeconds": 83,
-      "publishedAt": "2026-06-27T11:45:39Z"
-    },
-    {
-      "id": "AXRLarjbSgM",
-      "sourceTitle": "Learn This EASY Chess Trap #chess #chesstraps #chessopening #chesstutorial #chesstricks",
-      "channel": "The Chess Guy",
-      "topic": "Chess",
-      "title": "Learn This Easy Chess Trap",
-      "desc": "A quick tutorial on an easy chess trap to use in openings.",
-      "durationSeconds": 29,
-      "publishedAt": "2025-10-20T20:46:35Z"
-    },
-    {
-      "id": "5pv3jesaxgI",
-      "sourceTitle": "3 Reasons You’re Bad At Chess",
-      "channel": "GothamChess",
-      "topic": "Chess",
-      "title": "3 Reasons You’re Bad At Chess",
-      "desc": "A short video explaining common reasons for poor chess performance.",
-      "durationSeconds": 44,
-      "publishedAt": "2023-11-25T12:00:10Z"
-    },
-    {
-      "id": "UrUnUtbFP54",
-      "sourceTitle": "How to Play Chess - Explained in A Minute #shorts",
-      "channel": "Chess Talk",
-      "topic": "Chess",
-      "title": "How to Play Chess - Explained in A Minute",
-      "desc": "A one-minute explanation on how to play chess.",
-      "durationSeconds": 58,
-      "publishedAt": "2022-07-20T13:52:20Z"
-    },
-    {
-      "id": "6Ly7c0uNuUw",
-      "sourceTitle": "The Top 3 First Moves In Chess",
-      "channel": "Chess.com",
-      "topic": "Chess",
-      "title": "The Top 3 First Moves In Chess",
-      "desc": "A short video discussing the top three opening moves in chess.",
-      "durationSeconds": 60,
-      "publishedAt": "2023-02-03T17:43:45Z"
-    },
-    {
-      "id": "ZQy313iv3Yw",
-      "sourceTitle": "How To Play Chess For Beginners #chess",
-      "channel": "Sahil Tickoo",
-      "topic": "Chess",
-      "title": "How To Play Chess For Beginners",
-      "desc": "A brief guide for beginners on how to play chess.",
-      "durationSeconds": 25,
-      "publishedAt": "2024-08-31T12:30:33Z"
     }
   ]
 }
