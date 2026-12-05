@@ -1,6 +1,256 @@
 {
-  "updatedAt": "2026-12-05T07:46:10.978249+00:00",
+  "updatedAt": "2026-12-05T20:29:42.647934+00:00",
   "videos": [
+    {
+      "id": "xFwiMZIttLQ",
+      "sourceTitle": "8 year old GENIUS doing a math question #shorts #homeschool #educational #kids",
+      "channel": "JonAyves TV",
+      "topic": "Math",
+      "title": "8 year old genius solving a math question",
+      "desc": "An 8-year-old demonstrates solving a math question in a short educational video.",
+      "durationSeconds": 24,
+      "publishedAt": "2023-04-09T02:00:22Z"
+    },
+    {
+      "id": "98sPojaPk5M",
+      "sourceTitle": "Why Your Eyelid Twitches (Myokymia Explained) #shorts #viral #education",
+      "channel": "Animora Facts",
+      "topic": "Science",
+      "title": "Why Your Eyelid Twitches (Myokymia Explained)",
+      "desc": "A brief explanation of the causes of eyelid twitching known as myokymia.",
+      "durationSeconds": 53,
+      "publishedAt": "2026-12-05T12:32:28Z"
+    },
+    {
+      "id": "bYKTyvPbxcw",
+      "sourceTitle": "The Water Cycle for Kids 💦☀️🌧️ | Fun Educational Animation #Shorts",
+      "channel": "Kids Paradise",
+      "topic": "Science",
+      "title": "The Water Cycle for Kids",
+      "desc": "A fun animated short explaining the water cycle for children.",
+      "durationSeconds": 11,
+      "publishedAt": "2026-09-26T05:45:02Z"
+    },
+    {
+      "id": "uS_nrnmOYaM",
+      "sourceTitle": "How Does a Rowing Boat Move? 🚣 | Newton’s Third Law Explained #Shorts",
+      "channel": "Original Padhai",
+      "topic": "Science",
+      "title": "How Does a Rowing Boat Move? Newton’s Third Law Explained",
+      "desc": "A short video explaining the movement of a rowing boat using Newton’s Third Law.",
+      "durationSeconds": 81,
+      "publishedAt": "2026-12-05T13:19:08Z"
+    },
+    {
+      "id": "tAgIg8_jg0s",
+      "sourceTitle": "Why Education is Important ? 📚😲 | Kuldeep Singhaniaa #shorts",
+      "channel": "Kuldeep Singhania Shorts",
+      "topic": "Other",
+      "title": "Why Education is Important?",
+      "desc": "A short video discussing the importance of education.",
+      "durationSeconds": 55,
+      "publishedAt": "2024-10-18T06:25:51Z"
+    },
+    {
+      "id": "QWFBDK8Awv0",
+      "sourceTitle": "Color Sorting and Fruits for Toddlers | Educational Activities for Toddlers #shorts",
+      "channel": "Liza&Reni Kids TV",
+      "topic": "Other",
+      "title": "Color Sorting and Fruits for Toddlers",
+      "desc": "Educational activities teaching color sorting and fruits to toddlers.",
+      "durationSeconds": 31,
+      "publishedAt": "2023-11-05T12:08:45Z"
+    },
+    {
+      "id": "NfAQwcseX0E",
+      "sourceTitle": "Every Education Term Explained in 60 Seconds! 🎓#Education #Knowledge #Shorts",
+      "channel": "Wisdomino",
+      "topic": "Other",
+      "title": "Every Education Term Explained in 60 Seconds",
+      "desc": "A concise explanation of various education terms.",
+      "durationSeconds": 66,
+      "publishedAt": "2026-11-07T07:08:39Z"
+    },
+    {
+      "id": "W5_Q4mI0YwE",
+      "sourceTitle": "China's Education System vs India's 🥲 | Kuldeep Singhaniaa #shorts",
+      "channel": "Kuldeep Singhania Shorts",
+      "topic": "Other",
+      "title": "China's Education System vs India's",
+      "desc": "A brief comparison of the education systems of China and India.",
+      "durationSeconds": 48,
+      "publishedAt": "2026-11-25T16:07:20Z"
+    },
+    {
+      "id": "5PO-ZlmaORs",
+      "sourceTitle": "3 Science Facts You Didn't Need To Know",
+      "channel": "IFLScience",
+      "topic": "Science",
+      "title": "3 Science Facts You Didn't Need To Know",
+      "desc": "A short video sharing three interesting science facts.",
+      "durationSeconds": 25,
+      "publishedAt": "2022-11-08T18:15:00Z"
+    },
+    {
+      "id": "hHYtYGh_QzA",
+      "sourceTitle": "Huge New Discovery About The Universe",
+      "channel": "Cleo Abram",
+      "topic": "Science",
+      "title": "Huge New Discovery About The Universe",
+      "desc": "A brief video discussing a significant new discovery in astronomy.",
+      "durationSeconds": 60,
+      "publishedAt": "2023-07-07T14:59:13Z"
+    },
+    {
+      "id": "RzwaiFvyN6s",
+      "sourceTitle": "How do Lasers Work?",
+      "channel": "Kurzgesagt – In a Nutshell",
+      "topic": "Science",
+      "title": "How do Lasers Work?",
+      "desc": "A short educational video explaining the working principles of lasers.",
+      "durationSeconds": 60,
+      "publishedAt": "2023-06-08T14:00:16Z"
+    },
+    {
+      "id": "TUUMAIv5GvI",
+      "sourceTitle": "Volcano Eruption for Kids – Amazing Science Facts (Grades 1–6) #kidseducation #grade1 #grade3 #grade",
+      "channel": "Little Scholars",
+      "topic": "Science",
+      "title": "Volcano Eruption for Kids – Amazing Science Facts",
+      "desc": "An educational video about volcano eruptions aimed at children.",
+      "durationSeconds": 36,
+      "publishedAt": "2025-09-23T01:58:34Z"
+    },
+    {
+      "id": "mzoDUO90doM",
+      "sourceTitle": "Gravity कहां गई? 😨 | How a falling Slinky Defy Gravity? | The Fact | #shorts #ytshorts",
+      "channel": "The Fact",
+      "topic": "Science",
+      "title": "How a Falling Slinky Defies Gravity",
+      "desc": "A short video explaining the physics behind a falling slinky.",
+      "durationSeconds": 57,
+      "publishedAt": "2024-01-06T12:41:42Z"
+    },
+    {
+      "id": "YQWTW3TwueI",
+      "sourceTitle": "That must have been painful… #history #archaeology",
+      "channel": "History by Mae",
+      "topic": "History",
+      "title": "That Must Have Been Painful…",
+      "desc": "A brief historical or archaeological fact presented in a short video.",
+      "durationSeconds": 17,
+      "publishedAt": "2024-08-13T12:56:29Z"
+    },
+    {
+      "id": "zFSkxbGRjtU",
+      "sourceTitle": "Why All Snipers HATE This Invention #history #facts",
+      "channel": "MORGAR | Human History",
+      "topic": "History",
+      "title": "Why All Snipers Hate This Invention",
+      "desc": "A short video explaining a historical invention disliked by snipers.",
+      "durationSeconds": 8,
+      "publishedAt": "2026-09-09T17:28:41Z"
+    },
+    {
+      "id": "G4w9TIJ5DW0",
+      "sourceTitle": "Did You Know: Titanic Fun Facts with MJ #TheManniiShow.com/series",
+      "channel": "The Mannii Show",
+      "topic": "History",
+      "title": "Did You Know: Titanic Fun Facts",
+      "desc": "A brief video sharing interesting facts about the Titanic.",
+      "durationSeconds": 7,
+      "publishedAt": "2023-10-06T20:00:09Z"
+    },
+    {
+      "id": "uJ-5PD_su2M",
+      "sourceTitle": "Calculus Explained In 30 Seconds",
+      "channel": "CleereLearn",
+      "topic": "Math",
+      "title": "Calculus Explained In 30 Seconds",
+      "desc": "A concise explanation of calculus concepts in 30 seconds.",
+      "durationSeconds": 45,
+      "publishedAt": "2024-10-29T15:35:28Z"
+    },
+    {
+      "id": "THQWhMkij2E",
+      "sourceTitle": "The Beauty of Mathematics",
+      "channel": "The Science and Math Channel",
+      "topic": "Math",
+      "title": "The Beauty of Mathematics",
+      "desc": "A short video highlighting the aesthetic aspects of mathematics.",
+      "durationSeconds": 9,
+      "publishedAt": "2025-01-31T15:06:25Z"
+    },
+    {
+      "id": "6UZv64lI5hM",
+      "sourceTitle": "Basic Algebra | Basic Concept | #math #mathematics #mathstricks",
+      "channel": "Easy Maths By Ms. Maham",
+      "topic": "Math",
+      "title": "Basic Algebra Concepts",
+      "desc": "A brief introduction to basic algebra concepts.",
+      "durationSeconds": 17,
+      "publishedAt": "2024-03-08T17:08:20Z"
+    },
+    {
+      "id": "ZdC2vjJnyhM",
+      "sourceTitle": "Top 5 Wild Geography Facts🤯",
+      "channel": "Glore",
+      "topic": "Geography",
+      "title": "Top 5 Wild Geography Facts",
+      "desc": "A short video sharing five surprising geography facts.",
+      "durationSeconds": 40,
+      "publishedAt": "2025-01-29T20:26:44Z"
+    },
+    {
+      "id": "0764bef9Wfw",
+      "sourceTitle": "15 Geography Facts That Will Blow Your Mind!",
+      "channel": "GeoLoop",
+      "topic": "Geography",
+      "title": "15 Geography Facts That Will Blow Your Mind",
+      "desc": "A brief video presenting fifteen interesting geography facts.",
+      "durationSeconds": 74,
+      "publishedAt": "2026-11-10T07:17:12Z"
+    },
+    {
+      "id": "0wegV24-aUg",
+      "sourceTitle": "10 Things That You Didn't Know About the United States #geography #usa",
+      "channel": "Mr. Lee",
+      "topic": "Geography",
+      "title": "10 Things You Didn't Know About the United States",
+      "desc": "A short video sharing lesser-known facts about the USA.",
+      "durationSeconds": 60,
+      "publishedAt": "2024-04-04T00:51:24Z"
+    },
+    {
+      "id": "tT-BzWbyqkw",
+      "sourceTitle": "Why Nobody Can Cross Darien Gap 🤔 What's Wrong here? 🤯",
+      "channel": "Geo All Day",
+      "topic": "Geography",
+      "title": "Why Nobody Can Cross Darien Gap",
+      "desc": "A short explanation of the challenges in crossing the Darien Gap.",
+      "durationSeconds": 60,
+      "publishedAt": "2024-09-09T18:43:13Z"
+    },
+    {
+      "id": "mB1U5W8nwTg",
+      "sourceTitle": "Why Chile Is So Long & So Thin 🇨🇱 🌶️ History of the Longest & Narrowest Country 🤯",
+      "channel": "GeoGlobeTales",
+      "topic": "Geography",
+      "title": "Why Chile Is So Long & So Thin",
+      "desc": "A brief history and geography of Chile's unique shape.",
+      "durationSeconds": 81,
+      "publishedAt": "2026-03-19T15:03:56Z"
+    },
+    {
+      "id": "7XoPJY-VM-A",
+      "sourceTitle": "Life Changing Tip From A Psychologist",
+      "channel": "Dr Julie",
+      "topic": "Psychology",
+      "title": "Life Changing Tip From A Psychologist",
+      "desc": "A short video sharing a psychological tip for life improvement.",
+      "durationSeconds": 19,
+      "publishedAt": "2025-05-10T15:45:01Z"
+    },
     {
       "id": "xOt6UCNkmeY",
       "sourceTitle": "Can Germs Travel? #HealthyKids #EducationalShorts #YouTubeShorts #Shorts #KidsShorts #HandWashing",
@@ -750,256 +1000,6 @@
       "desc": "Explains common mathematical symbols and their uses.",
       "durationSeconds": 8,
       "publishedAt": "2024-10-10T03:48:31Z"
-    },
-    {
-      "id": "r8VZXMJhj8c",
-      "sourceTitle": "How The Microphone Was Invented... #shorts #microphone #invention #history",
-      "channel": "HistorSplained",
-      "topic": "History",
-      "title": "How the Microphone Was Invented",
-      "desc": "A brief history of the invention of the microphone.",
-      "durationSeconds": 38,
-      "publishedAt": "2026-12-01T12:20:39Z"
-    },
-    {
-      "id": "y4fw5E9Mn4E",
-      "sourceTitle": "What does the “O” in O’clock mean? #facts #history #didyouknow",
-      "channel": "Austin Knows 🤯",
-      "topic": "History",
-      "title": "What Does the “O” in O’clock Mean?",
-      "desc": "An explanation of the origin of the 'O' in O'clock.",
-      "durationSeconds": 29,
-      "publishedAt": "2026-11-09T14:00:22Z"
-    },
-    {
-      "id": "cto-q_SwxsQ",
-      "sourceTitle": "Crazy History Facts You Won’t Learn Anywhere Else #shorts #history",
-      "channel": "History Bypass",
-      "topic": "History",
-      "title": "Crazy History Facts You Won’t Learn Anywhere Else",
-      "desc": "A collection of unusual historical facts.",
-      "durationSeconds": 54,
-      "publishedAt": "2023-06-30T04:25:04Z"
-    },
-    {
-      "id": "OuZrXdy5zWI",
-      "sourceTitle": "History Facts They Won’t Teach You In School! #history",
-      "channel": "Jabreel Sagas",
-      "topic": "History",
-      "title": "History Facts They Won’t Teach You In School",
-      "desc": "Interesting historical facts not commonly taught in schools.",
-      "durationSeconds": 46,
-      "publishedAt": "2023-08-23T21:49:14Z"
-    },
-    {
-      "id": "DJSxAllIVUk",
-      "sourceTitle": "The Story of Medusa | Greek Mythology Explained",
-      "channel": "Eras & Tales Unfolded",
-      "topic": "Mythology",
-      "title": "The Story of Medusa | Greek Mythology Explained",
-      "desc": "A concise explanation of the Medusa myth from Greek mythology.",
-      "durationSeconds": 58,
-      "publishedAt": "2023-11-06T21:30:00Z"
-    },
-    {
-      "id": "aOOpn0c7uSg",
-      "sourceTitle": "Persephone & Hades: The Wildest Love Story in Greek Myth!",
-      "channel": "Mythoskop",
-      "topic": "Mythology",
-      "title": "Persephone & Hades: The Wildest Love Story in Greek Myth",
-      "desc": "An overview of the mythological story of Persephone and Hades.",
-      "durationSeconds": 88,
-      "publishedAt": "2025-10-21T03:38:26Z"
-    },
-    {
-      "id": "xlAdS7uWhLA",
-      "sourceTitle": "What are Myths? Simple and Concise Explanation of Mythology",
-      "channel": "The Learning Depot",
-      "topic": "Mythology",
-      "title": "What Are Myths? Simple Explanation of Mythology",
-      "desc": "A basic explanation of myths and mythology.",
-      "durationSeconds": 77,
-      "publishedAt": "2019-04-09T01:25:26Z"
-    },
-    {
-      "id": "D1gpGKow4D4",
-      "sourceTitle": "Baseball's Best Hitter Ferried Wounded Crews Into Pearl Harbor #ww2 #history #shorts",
-      "channel": "Military History Talks",
-      "topic": "History",
-      "title": "Baseball's Best Hitter Ferried Wounded Crews Into Pearl Harbor",
-      "desc": "A historical fact linking a baseball player to Pearl Harbor events.",
-      "durationSeconds": 7,
-      "publishedAt": "2026-11-06T06:05:09Z"
-    },
-    {
-      "id": "CFv5lzjWyIU",
-      "sourceTitle": "On a Pacific Atoll One Sailor Heard News That Changed Baseball #ww2 #history #shorts",
-      "channel": "Military History Talks",
-      "topic": "History",
-      "title": "On a Pacific Atoll One Sailor Heard News That Changed Baseball",
-      "desc": "A historical moment connecting baseball and wartime news.",
-      "durationSeconds": 8,
-      "publishedAt": "2026-11-13T06:46:29Z"
-    },
-    {
-      "id": "y8nqZthQxts",
-      "sourceTitle": "The 60 Year Old Baseball Legend #shorts #shortsvideo #facts #history #trivia #mlbb #MLB",
-      "channel": "Cody Tucker",
-      "topic": "Baseball",
-      "title": "The 60 Year Old Baseball Legend",
-      "desc": "A brief look at a notable baseball legend aged 60.",
-      "durationSeconds": 58,
-      "publishedAt": "2026-04-13T23:01:07Z"
-    },
-    {
-      "id": "5xm1zXpobFw",
-      "sourceTitle": "Ranking the Smoothest Slide in Baseball ever made in History #baseball #shorts",
-      "channel": "WonderChaCha",
-      "topic": "Baseball",
-      "title": "Ranking the Smoothest Slide in Baseball History",
-      "desc": "A ranking of the smoothest slides ever made in baseball.",
-      "durationSeconds": 22,
-      "publishedAt": "2025-04-12T16:00:12Z"
-    },
-    {
-      "id": "SRxecpfQ9VI",
-      "sourceTitle": "The MOST Clever Owner in Baseball History #shorts #shortsvideo #facts #history #trivia #interesting",
-      "channel": "Cody Tucker",
-      "topic": "Baseball",
-      "title": "The Most Clever Owner in Baseball History",
-      "desc": "A short video about a notably clever baseball team owner.",
-      "durationSeconds": 41,
-      "publishedAt": "2026-03-09T23:00:39Z"
-    },
-    {
-      "id": "vxF_hF2ZwvY",
-      "sourceTitle": "The Entire History of Baseball",
-      "channel": "Mr Global Rankss",
-      "topic": "Baseball",
-      "title": "The Entire History of Baseball",
-      "desc": "A concise overview of baseball's history.",
-      "durationSeconds": 45,
-      "publishedAt": "2026-10-24T22:52:53Z"
-    },
-    {
-      "id": "Cu3OzYbRJgY",
-      "sourceTitle": "The LONGEST Game in Baseball History #shorts #shortsvideo #facts #history #trivia #mlbb #baseball",
-      "channel": "Cody Tucker",
-      "topic": "Baseball",
-      "title": "The Longest Game in Baseball History",
-      "desc": "A brief recount of the longest baseball game ever played.",
-      "durationSeconds": 77,
-      "publishedAt": "2026-02-10T00:00:15Z"
-    },
-    {
-      "id": "gt4i_RI47cw",
-      "sourceTitle": "Rules in baseball that used to exist | #baseball #skit #content #shorts",
-      "channel": "Merkdog",
-      "topic": "Baseball",
-      "title": "Rules in Baseball That Used to Exist",
-      "desc": "An explanation of former baseball rules no longer in use.",
-      "durationSeconds": 65,
-      "publishedAt": "2026-06-17T20:43:08Z"
-    },
-    {
-      "id": "wTEQg7pye3Q",
-      "sourceTitle": "Weirdest Player in Professional Baseball #shorts #shortsvideo #facts #history #trivia #mlb #sports",
-      "channel": "Cody Tucker",
-      "topic": "Baseball",
-      "title": "Weirdest Player in Professional Baseball",
-      "desc": "A short video about an unusual professional baseball player.",
-      "durationSeconds": 67,
-      "publishedAt": "2025-07-23T23:01:02Z"
-    },
-    {
-      "id": "I3WZNkkJzfU",
-      "sourceTitle": "3 CRAZIEST Bats In MLB History",
-      "channel": "HitFlix",
-      "topic": "Baseball",
-      "title": "3 Craziest Bats in MLB History",
-      "desc": "A look at three of the most unusual bats used in MLB history.",
-      "durationSeconds": 59,
-      "publishedAt": "2024-06-13T23:41:56Z"
-    },
-    {
-      "id": "_KAc128DlMY",
-      "sourceTitle": "The Secret To Chess...",
-      "channel": "GothamChess",
-      "topic": "Chess",
-      "title": "The Secret to Chess",
-      "desc": "A brief insight into an important aspect of chess.",
-      "durationSeconds": 31,
-      "publishedAt": "2023-06-20T15:05:00Z"
-    },
-    {
-      "id": "mbZIjNKlxuY",
-      "sourceTitle": "EASIEST CHESS OPENING",
-      "channel": "Anna Cramling",
-      "topic": "Chess",
-      "title": "Easiest Chess Opening",
-      "desc": "An explanation of a simple chess opening for beginners.",
-      "durationSeconds": 50,
-      "publishedAt": "2025-03-24T16:04:31Z"
-    },
-    {
-      "id": "qJHUh9h-Q84",
-      "sourceTitle": "The Best Chess Opening For Beginners?",
-      "channel": "Chess.com",
-      "topic": "Chess",
-      "title": "The Best Chess Opening for Beginners?",
-      "desc": "A discussion about the best opening moves for chess beginners.",
-      "durationSeconds": 60,
-      "publishedAt": "2023-01-18T19:07:19Z"
-    },
-    {
-      "id": "xtV_qZ0kDXY",
-      "sourceTitle": "How to Win Chess in 3 Moves!! #shorts",
-      "channel": "Triple S Games",
-      "topic": "Chess",
-      "title": "How to Win Chess in 3 Moves",
-      "desc": "A quick tutorial on winning chess in three moves.",
-      "durationSeconds": 19,
-      "publishedAt": "2025-09-19T11:01:53Z"
-    },
-    {
-      "id": "QQ69f80QxHA",
-      "sourceTitle": "IMPORTANT Chess Tip",
-      "channel": "GothamChess",
-      "topic": "Chess",
-      "title": "Important Chess Tip",
-      "desc": "A short video sharing a key tip for playing chess.",
-      "durationSeconds": 41,
-      "publishedAt": "2022-12-22T23:30:04Z"
-    },
-    {
-      "id": "Kor7ai1q6Vk",
-      "sourceTitle": "4 MOVE CHECKMATE: Best Chess Trap for Beginners (Wayward Queen)",
-      "channel": "Bobby BoJanglles",
-      "topic": "Chess",
-      "title": "4 Move Checkmate: Best Chess Trap for Beginners",
-      "desc": "A tutorial on a quick checkmate trap for beginner chess players.",
-      "durationSeconds": 30,
-      "publishedAt": "2022-03-06T20:51:32Z"
-    },
-    {
-      "id": "WMXGoc5n2uM",
-      "sourceTitle": "Chess Tips for Beginners By R Praggnanandhaa | Raj Shamani #Shorts",
-      "channel": "Raj Shamani",
-      "topic": "Chess",
-      "title": "Chess Tips for Beginners by R Praggnanandhaa",
-      "desc": "Chess advice for beginners from a grandmaster.",
-      "durationSeconds": 44,
-      "publishedAt": "2025-08-11T14:30:33Z"
-    },
-    {
-      "id": "RYNjD5CPu54",
-      "sourceTitle": "REGISTRO DE NEGA EXPLICADO! #curioso #incrível #interessante #shorts #educacional #engenharia",
-      "channel": "Momento Efêmero",
-      "topic": "Other",
-      "title": "Registro de Nega Explained",
-      "desc": "A short educational video explaining the concept of Registro de Nega in engineering.",
-      "durationSeconds": 23,
-      "publishedAt": "2026-11-29T14:00:25Z"
     }
   ]
 }
