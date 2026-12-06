@@ -1,6 +1,256 @@
 {
-  "updatedAt": "2026-12-06T07:32:18.244626+00:00",
+  "updatedAt": "2026-12-06T20:31:27.212401+00:00",
   "videos": [
+    {
+      "id": "G8LNCzQVcgI",
+      "sourceTitle": "Archimedes' Principle in 60 seconds #education  #physics  #shorts",
+      "channel": "Brain Orbit - EDU",
+      "topic": "Science",
+      "title": "Archimedes' Principle in 60 seconds",
+      "desc": "A brief explanation of Archimedes' Principle.",
+      "durationSeconds": 72,
+      "publishedAt": "2026-12-06T15:36:20Z"
+    },
+    {
+      "id": "s4OFqKG339c",
+      "sourceTitle": "How Do Touchscreens Detect Your Finger? #shorts #phone #touchscreen #finger #science #education",
+      "channel": "QuickSci",
+      "topic": "Science",
+      "title": "How Do Touchscreens Detect Your Finger?",
+      "desc": "A short video explaining touchscreen finger detection technology.",
+      "durationSeconds": 48,
+      "publishedAt": "2026-12-06T13:36:09Z"
+    },
+    {
+      "id": "DURZSSh-a6k",
+      "sourceTitle": "Fuel Gauge Explained ⛽ #shorts #education",
+      "channel": "ActualFactual",
+      "topic": "Science",
+      "title": "Fuel Gauge Explained",
+      "desc": "A concise explanation of how fuel gauges work.",
+      "durationSeconds": 48,
+      "publishedAt": "2026-12-01T17:39:14Z"
+    },
+    {
+      "id": "q966TbakCV0",
+      "sourceTitle": "Insane Science Facts",
+      "channel": "The Infographics Show",
+      "topic": "Science",
+      "title": "Insane Science Facts",
+      "desc": "A short video presenting surprising science facts.",
+      "durationSeconds": 49,
+      "publishedAt": "2021-10-02T22:15:03Z"
+    },
+    {
+      "id": "tduBZQHvF2o",
+      "sourceTitle": "Why Rats Are ALWAYS Used For Science EXPERIMENTS? FactTechz Short AMAZING FACTS Show #shorts",
+      "channel": "FactTechz",
+      "topic": "Science",
+      "title": "Why Rats Are ALWAYS Used For Science Experiments?",
+      "desc": "An explanation of why rats are commonly used in scientific experiments.",
+      "durationSeconds": 59,
+      "publishedAt": "2024-12-18T14:38:02Z"
+    },
+    {
+      "id": "-1F_J1FI6DM",
+      "sourceTitle": "Wormhole Theory Explained 😲| #facts #shorts",
+      "channel": "Scienceverse",
+      "topic": "Science",
+      "title": "Wormhole Theory Explained",
+      "desc": "A brief overview of wormhole theory.",
+      "durationSeconds": 52,
+      "publishedAt": "2025-08-25T12:01:38Z"
+    },
+    {
+      "id": "7nNoAaeZQoI",
+      "sourceTitle": "The SCARIEST Fact About SPACE #space #spacefacts #universe",
+      "channel": "AstroKobi",
+      "topic": "Science",
+      "title": "The SCARIEST Fact About SPACE",
+      "desc": "A short video sharing a frightening fact about space.",
+      "durationSeconds": 44,
+      "publishedAt": "2022-09-22T14:00:04Z"
+    },
+    {
+      "id": "YGO3TEkNq90",
+      "sourceTitle": "Interesting Scientific Facts",
+      "channel": "Vinay Vines",
+      "topic": "Science",
+      "title": "Interesting Scientific Facts",
+      "desc": "A brief presentation of interesting scientific facts.",
+      "durationSeconds": 47,
+      "publishedAt": "2025-09-08T06:45:01Z"
+    },
+    {
+      "id": "0vf5hFAhTBE",
+      "sourceTitle": "Last one is WILD 👀🤯#historicalfacts #history #trivia",
+      "channel": "rjmclok",
+      "topic": "History",
+      "title": "Last one is WILD: Historical Facts",
+      "desc": "A short video sharing surprising historical facts.",
+      "durationSeconds": 64,
+      "publishedAt": "2026-11-18T14:00:07Z"
+    },
+    {
+      "id": "2OIn4bKiXts",
+      "sourceTitle": "Three wildly different historical eras that overlapped #history #art",
+      "channel": "History by Mae",
+      "topic": "History",
+      "title": "Three Wildly Different Historical Eras That Overlapped",
+      "desc": "A brief explanation of overlapping historical eras.",
+      "durationSeconds": 13,
+      "publishedAt": "2025-07-12T12:05:47Z"
+    },
+    {
+      "id": "fcNziOxaboM",
+      "sourceTitle": "Hidden secrets about the Revolutionary War. #ninjasarebutterflies #podcast #history",
+      "channel": "Ninjas Are Butterflies ",
+      "topic": "History",
+      "title": "Hidden Secrets About the Revolutionary War",
+      "desc": "A short video revealing lesser-known facts about the Revolutionary War.",
+      "durationSeconds": 59,
+      "publishedAt": "2024-07-26T00:05:07Z"
+    },
+    {
+      "id": "_DPW_4mtgxk",
+      "sourceTitle": "Historical Facts That Will Distort Your Perception Of Time🤯 #history #historical #historyfacts",
+      "channel": "curiousitygeek",
+      "topic": "History",
+      "title": "Historical Facts That Will Distort Your Perception Of Time",
+      "desc": "A brief video presenting unusual historical facts.",
+      "durationSeconds": 52,
+      "publishedAt": "2024-06-26T09:12:39Z"
+    },
+    {
+      "id": "s9FB4M3QodI",
+      "sourceTitle": "scary facts creep me out #shorts #history #viral",
+      "channel": "Histovar Lucis",
+      "topic": "History",
+      "title": "Scary Facts Creep Me Out",
+      "desc": "A short video sharing unsettling historical facts.",
+      "durationSeconds": 30,
+      "publishedAt": "2024-05-30T16:11:42Z"
+    },
+    {
+      "id": "pSH9DVii1iM",
+      "sourceTitle": "Solving for x in x³ - 11 = 53 #Shorts #algebra #math #maths #mathematics #education #learn #learning",
+      "channel": "markiedoesmath",
+      "topic": "Math",
+      "title": "Solving for x in x³ - 11 = 53",
+      "desc": "A brief tutorial on solving a cubic equation.",
+      "durationSeconds": 16,
+      "publishedAt": "2022-03-25T03:00:30Z"
+    },
+    {
+      "id": "O86CweicQ6k",
+      "sourceTitle": "How to Make Multiplication Easy and Fun 😉 #math #multiplication #mathtrick",
+      "channel": "NikiMath",
+      "topic": "Math",
+      "title": "How to Make Multiplication Easy and Fun",
+      "desc": "A short video demonstrating a trick to simplify multiplication.",
+      "durationSeconds": 14,
+      "publishedAt": "2023-03-17T08:00:17Z"
+    },
+    {
+      "id": "5E54PyNViZA",
+      "sourceTitle": "Understanding Calculus in One Minute... 🤯",
+      "channel": "JOCALUME",
+      "topic": "Math",
+      "title": "Understanding Calculus in One Minute",
+      "desc": "A concise introduction to calculus concepts.",
+      "durationSeconds": 52,
+      "publishedAt": "2024-03-16T14:00:05Z"
+    },
+    {
+      "id": "1-STf356VHM",
+      "sourceTitle": "Top 5 Wild Geography Facts🤯",
+      "channel": "The Lost Legend",
+      "topic": "Geography",
+      "title": "Top 5 Wild Geography Facts",
+      "desc": "A short video presenting surprising geography facts.",
+      "durationSeconds": 45,
+      "publishedAt": "2026-06-26T18:37:29Z"
+    },
+    {
+      "id": "LWIKdWarTRk",
+      "sourceTitle": "5 Geography facts that Broke my brain... 😱🤔",
+      "channel": "Geo-Empire",
+      "topic": "Geography",
+      "title": "5 Geography Facts That Broke My Brain",
+      "desc": "A brief video sharing mind-blowing geography facts.",
+      "durationSeconds": 59,
+      "publishedAt": "2026-08-26T17:36:40Z"
+    },
+    {
+      "id": "qXnE3XS-6RM",
+      "sourceTitle": "Country in Two Continents😮",
+      "channel": "Glore",
+      "topic": "Geography",
+      "title": "Country in Two Continents",
+      "desc": "A short explanation about a country located in two continents.",
+      "durationSeconds": 45,
+      "publishedAt": "2025-08-18T20:48:21Z"
+    },
+    {
+      "id": "unE1Yn9_ViM",
+      "sourceTitle": "Geography Facts You Need to Know✨ #countryballs",
+      "channel": "Mr Giggle",
+      "topic": "Geography",
+      "title": "Geography Facts You Need to Know",
+      "desc": "A brief video sharing essential geography facts.",
+      "durationSeconds": 47,
+      "publishedAt": "2026-06-21T12:00:18Z"
+    },
+    {
+      "id": "RL28tOO8Ov4",
+      "sourceTitle": "Mind-Blowing Facts About the World 🤯 You Never Knew",
+      "channel": "TheGeoCreates",
+      "topic": "Geography",
+      "title": "Mind-Blowing Facts About the World",
+      "desc": "A short video presenting surprising facts about the world.",
+      "durationSeconds": 41,
+      "publishedAt": "2025-06-01T20:26:43Z"
+    },
+    {
+      "id": "BF1Zv2BxxgU",
+      "sourceTitle": "Fun Fact About Every Country in the World",
+      "channel": "Happy Earth",
+      "topic": "Geography",
+      "title": "Fun Fact About Every Country in the World",
+      "desc": "A brief video sharing interesting facts about countries worldwide.",
+      "durationSeconds": 31,
+      "publishedAt": "2022-04-24T17:37:22Z"
+    },
+    {
+      "id": "DOgT8yzX9uk",
+      "sourceTitle": "What is 5G Technology ? Short Definition of 5G Technology with Example #5gtechnology #shorts",
+      "channel": "DigiHelp IT Services LLP",
+      "topic": "Technology",
+      "title": "What is 5G Technology? Short Definition with Example",
+      "desc": "A concise explanation of 5G technology.",
+      "durationSeconds": 21,
+      "publishedAt": "2025-09-09T06:52:37Z"
+    },
+    {
+      "id": "MDtAgWRbj58",
+      "sourceTitle": "How VTEC Works (In 60 Seconds)",
+      "channel": "Engineering Explained",
+      "topic": "Technology",
+      "title": "How VTEC Works (In 60 Seconds)",
+      "desc": "A brief explanation of VTEC engine technology.",
+      "durationSeconds": 57,
+      "publishedAt": "2022-10-21T14:00:09Z"
+    },
+    {
+      "id": "OltS40EjSxk",
+      "sourceTitle": "Apple Silicon Explained in 56 seconds",
+      "channel": "Marques Brownlee",
+      "topic": "Technology",
+      "title": "Apple Silicon Explained in 56 seconds",
+      "desc": "A short video explaining Apple Silicon technology.",
+      "durationSeconds": 57,
+      "publishedAt": "2025-03-16T00:20:59Z"
+    },
     {
       "id": "OuZrXdy5zWI",
       "sourceTitle": "History Facts They Won’t Teach You In School! #history",
@@ -750,256 +1000,6 @@
       "desc": "A brief video highlighting the importance and power of mathematics.",
       "durationSeconds": 83,
       "publishedAt": "2025-05-17T04:32:29Z"
-    },
-    {
-      "id": "V0ALvVPHz-8",
-      "sourceTitle": "5 Foods for Your Arteries — Meet the Tiny Cleanup Crew 🛠️ #Shorts #HeartHealth #Artery #Cholesterol",
-      "channel": "BeHealthy",
-      "topic": "Other",
-      "title": "5 Foods for Your Arteries — Meet the Tiny Cleanup Crew",
-      "desc": "A short educational video about foods beneficial for artery health.",
-      "durationSeconds": 31,
-      "publishedAt": "2026-10-10T08:30:13Z"
-    },
-    {
-      "id": "IgmS1vqf4Gs",
-      "sourceTitle": "Education Speech | Short English Speech | 10 Lines Speech",
-      "channel": "Shiksha Target",
-      "topic": "Other",
-      "title": "Education Speech | Short English Speech | 10 Lines Speech",
-      "desc": "A brief speech on education presented in simple English.",
-      "durationSeconds": 11,
-      "publishedAt": "2025-09-18T17:27:44Z"
-    },
-    {
-      "id": "aP3qWty4QkU",
-      "sourceTitle": "Common Fractions Explained | Grade 6 Mathematics | Term 1 #shorts",
-      "channel": "EduRev Class 6 - 10",
-      "topic": "Other",
-      "title": "Common Fractions Explained | Grade 6 Mathematics",
-      "desc": "An educational video explaining common fractions for grade 6 students.",
-      "durationSeconds": 89,
-      "publishedAt": "2026-12-04T05:11:34Z"
-    },
-    {
-      "id": "FmLoKg4LiAg",
-      "sourceTitle": "Maths Puzzle/Brain Test/innovative ideas #education #short #youtubeshorts",
-      "channel": "Jashu Teacher ",
-      "topic": "Other",
-      "title": "Maths Puzzle and Brain Test Ideas",
-      "desc": "A short video presenting math puzzles and brain teasers.",
-      "durationSeconds": 54,
-      "publishedAt": "2026-09-30T14:55:37Z"
-    },
-    {
-      "id": "XZTFCJn4C1E",
-      "sourceTitle": "What Is Ice? | Ice Facts | Science Facts | Science Facts For Kids | States of Matter Facts",
-      "channel": "LearningMole",
-      "topic": "Other",
-      "title": "What Is Ice? | Science Facts for Kids",
-      "desc": "A brief explanation about ice and states of matter aimed at children.",
-      "durationSeconds": 42,
-      "publishedAt": "2023-10-10T14:00:31Z"
-    },
-    {
-      "id": "_Ck7cHmmYzo",
-      "sourceTitle": "Easy Science Experiment: Magic Bottle Explained! 🧪#blippi #science #sciencefacts #scienceproject",
-      "channel": "Moonbug Kids - Learning Videos",
-      "topic": "Other",
-      "title": "Easy Science Experiment: Magic Bottle Explained",
-      "desc": "A simple science experiment demonstration explaining the magic bottle.",
-      "durationSeconds": 46,
-      "publishedAt": "2025-08-24T11:01:01Z"
-    },
-    {
-      "id": "c0Mx__quTM0",
-      "sourceTitle": "mitochondria explained | Animated Science | #facts #sciencefacts",
-      "channel": "Animated Science",
-      "topic": "Other",
-      "title": "Mitochondria Explained | Animated Science",
-      "desc": "An animated video explaining the function of mitochondria.",
-      "durationSeconds": 55,
-      "publishedAt": "2025-03-18T09:41:44Z"
-    },
-    {
-      "id": "Aa1bKiZMM68",
-      "sourceTitle": "🧠 Human Brain FAQ! 🧠 #anatomy #organs #humanbody #humananatomy #brain #science #scienceteacher",
-      "channel": "Nancy Bullard (Mrs. B TV)",
-      "topic": "Other",
-      "title": "Human Brain FAQ | Anatomy and Science",
-      "desc": "A short video answering frequently asked questions about the human brain.",
-      "durationSeconds": 53,
-      "publishedAt": "2024-08-19T20:31:47Z"
-    },
-    {
-      "id": "Ny-Bmx_T5kg",
-      "sourceTitle": "The Oldest Wine In The World Would Groos You Out #shorts #history #facts",
-      "channel": "History Explorer",
-      "topic": "Other",
-      "title": "The Oldest Wine In The World Would Gross You Out",
-      "desc": "A brief video sharing facts about the oldest wine in history.",
-      "durationSeconds": 8,
-      "publishedAt": "2026-08-30T01:16:19Z"
-    },
-    {
-      "id": "5zxwCGzqg5Y",
-      "sourceTitle": "The Queen Who Was Pregnant 24 Times… #history",
-      "channel": "The History Girl",
-      "topic": "Other",
-      "title": "The Queen Who Was Pregnant 24 Times",
-      "desc": "A short historical fact video about a queen with many pregnancies.",
-      "durationSeconds": 24,
-      "publishedAt": "2026-10-08T21:28:29Z"
-    },
-    {
-      "id": "yVGdahfagPU",
-      "sourceTitle": "The weirdest deaths in history (Part 1)",
-      "channel": "Absolute History",
-      "topic": "Other",
-      "title": "The Weirdest Deaths in History (Part 1)",
-      "desc": "A brief video presenting unusual historical deaths.",
-      "durationSeconds": 75,
-      "publishedAt": "2025-07-01T21:01:10Z"
-    },
-    {
-      "id": "x7-bLZlXirs",
-      "sourceTitle": "History की सबसे Rarest Pictures 😨 | Rarest Pictures In History | The Fact | #shorts #ytshorts",
-      "channel": "The Fact",
-      "topic": "Other",
-      "title": "History’s Most Rarest Pictures",
-      "desc": "A short video showcasing rare historical photographs.",
-      "durationSeconds": 59,
-      "publishedAt": "2024-03-01T17:06:26Z"
-    },
-    {
-      "id": "Ag1GPVsQy3U",
-      "sourceTitle": "Reality of OSHO | History Facts Day-36/75 #shorts",
-      "channel": "Fact's Clues",
-      "topic": "Other",
-      "title": "Reality of OSHO | History Facts",
-      "desc": "A brief historical fact video about OSHO.",
-      "durationSeconds": 47,
-      "publishedAt": "2024-05-06T11:30:49Z"
-    },
-    {
-      "id": "DBESxadc-nY",
-      "sourceTitle": "Easy Math Tricks📚✅ #mathtricks #math #study #school #knowledge #tricks",
-      "channel": "Mathsrick",
-      "topic": "Other",
-      "title": "Easy Math Tricks",
-      "desc": "A short video demonstrating simple math tricks.",
-      "durationSeconds": 12,
-      "publishedAt": "2025-07-17T05:55:00Z"
-    },
-    {
-      "id": "7G7UIQStEIk",
-      "sourceTitle": "How To Solve Math Percentage Word Problem?",
-      "channel": "Math Vibe",
-      "topic": "Other",
-      "title": "How To Solve Math Percentage Word Problem?",
-      "desc": "A brief tutorial on solving percentage word problems in math.",
-      "durationSeconds": 29,
-      "publishedAt": "2023-01-16T01:22:19Z"
-    },
-    {
-      "id": "kcjZo9IWQ3c",
-      "sourceTitle": "How to Calculate Percentages FAST!⚡ Easy Math Trick You’ll Never Forget!  #maths #mathstricks",
-      "channel": "NikiMath",
-      "topic": "Other",
-      "title": "How to Calculate Percentages FAST! Easy Math Trick",
-      "desc": "A quick math trick video for calculating percentages efficiently.",
-      "durationSeconds": 11,
-      "publishedAt": "2025-09-16T21:05:23Z"
-    },
-    {
-      "id": "uML6BluoYzw",
-      "sourceTitle": "Intro to imaginary numbers",
-      "channel": "Onlock",
-      "topic": "Other",
-      "title": "Intro to Imaginary Numbers",
-      "desc": "A short educational video introducing the concept of imaginary numbers.",
-      "durationSeconds": 57,
-      "publishedAt": "2025-02-15T16:20:55Z"
-    },
-    {
-      "id": "BqV3efJP6xo",
-      "sourceTitle": "Interesting facts about Geography | Geography #parcham #sscgeography #geographyfacts",
-      "channel": "Parcham Classes",
-      "topic": "Other",
-      "title": "Interesting Facts About Geography",
-      "desc": "A brief video sharing interesting geography facts.",
-      "durationSeconds": 48,
-      "publishedAt": "2024-04-26T12:30:06Z"
-    },
-    {
-      "id": "x1SU-xq_0PM",
-      "sourceTitle": "Where’s the Real Center of Each Continent? 🤔 Geographic Centers Explained 🌍",
-      "channel": "Geo Bytes",
-      "topic": "Other",
-      "title": "Where’s the Real Center of Each Continent? Geographic Centers Explained",
-      "desc": "A short video explaining the geographic centers of continents.",
-      "durationSeconds": 61,
-      "publishedAt": "2025-06-26T15:37:51Z"
-    },
-    {
-      "id": "4wSD7HaOUH8",
-      "sourceTitle": "Why World Chose ‘Indian Ocean’? History & Geography Explained for UPSC #upsc2026 #upscpreparation",
-      "channel": "Sudarshan Gurjar Unacademy",
-      "topic": "Other",
-      "title": "Why World Chose ‘Indian Ocean’? History & Geography Explained",
-      "desc": "A brief explanation of the historical and geographical reasons behind the naming of the Indian Ocean.",
-      "durationSeconds": 88,
-      "publishedAt": "2025-08-29T12:53:22Z"
-    },
-    {
-      "id": "t1DECN9zS_8",
-      "sourceTitle": "Why Do Time Zones Look So Strange 🌍 How They Work 🕒",
-      "channel": "GeoGlobeTales",
-      "topic": "Other",
-      "title": "Why Do Time Zones Look So Strange? How They Work",
-      "desc": "A short video explaining the concept and appearance of time zones.",
-      "durationSeconds": 61,
-      "publishedAt": "2024-07-03T15:43:48Z"
-    },
-    {
-      "id": "tyXaGLBWVI4",
-      "sourceTitle": "12 famous Psychologists and their Theories in psychology!",
-      "channel": "PsychTalks ",
-      "topic": "Other",
-      "title": "12 Famous Psychologists and Their Theories",
-      "desc": "A brief video summarizing notable psychologists and their theories.",
-      "durationSeconds": 6,
-      "publishedAt": "2025-08-07T07:07:22Z"
-    },
-    {
-      "id": "VslfnYJEwQw",
-      "sourceTitle": "Sigmund Freud Explained: Psychoanalysis Pioneer, Mind Theories & Psychological Impact",
-      "channel": "History Chronicles",
-      "topic": "Other",
-      "title": "Sigmund Freud Explained: Psychoanalysis Pioneer and Mind Theories",
-      "desc": "A short educational video about Sigmund Freud and his psychological impact.",
-      "durationSeconds": 49,
-      "publishedAt": "2023-12-30T10:00:32Z"
-    },
-    {
-      "id": "Zux6l4SGqcc",
-      "sourceTitle": "🌍 9 Countries With Geography Facts That Sound Impossible! 😱🔥#shorts",
-      "channel": "Atlas Reveal",
-      "topic": "Other",
-      "title": "9 Countries With Geography Facts That Sound Impossible",
-      "desc": "A brief video sharing surprising geography facts about nine countries.",
-      "durationSeconds": 17,
-      "publishedAt": "2026-09-16T11:32:56Z"
-    },
-    {
-      "id": "Zj0MSG82dfs",
-      "sourceTitle": "Greek Mythology Explained In 60 Seconds! | Mythical Madness",
-      "channel": "Mythical Madness",
-      "topic": "Other",
-      "title": "Greek Mythology Explained In 60 Seconds",
-      "desc": "A concise explanation of Greek mythology.",
-      "durationSeconds": 60,
-      "publishedAt": "2023-05-16T23:30:07Z"
     }
   ]
 }
