@@ -1,6 +1,256 @@
 {
-  "updatedAt": "2026-12-11T15:06:30.357788+00:00",
+  "updatedAt": "2026-12-12T09:34:52.804676+00:00",
   "videos": [
+    {
+      "id": "jDXPft_v6L8",
+      "sourceTitle": "The Carrot Myth Explained in 60 Seconds ⏱️ #shorts #education",
+      "channel": "Day Zero Lab",
+      "topic": "Other",
+      "title": "The Carrot Myth Explained in 60 Seconds",
+      "desc": "A brief explanation debunking the carrot myth.",
+      "durationSeconds": 28,
+      "publishedAt": "2026-12-11T18:29:24Z"
+    },
+    {
+      "id": "Y9VT_e1MIr8",
+      "sourceTitle": "Newton Second Law Explained! #shorts #science #newton",
+      "channel": "7EStudy ☄️",
+      "topic": "Science",
+      "title": "Newton's Second Law Explained",
+      "desc": "A short explanation of Newton's Second Law of motion.",
+      "durationSeconds": 67,
+      "publishedAt": "2026-12-12T08:29:57Z"
+    },
+    {
+      "id": "JDjLGlr5_SU",
+      "sourceTitle": "Archimedes’ Principle 🔥 | Buoyant Force Explained #shorts",
+      "channel": "Mech Learning Lab",
+      "topic": "Science",
+      "title": "Archimedes’ Principle and Buoyant Force Explained",
+      "desc": "A concise explanation of Archimedes’ Principle and buoyant force.",
+      "durationSeconds": 50,
+      "publishedAt": "2026-12-12T04:10:43Z"
+    },
+    {
+      "id": "-1F_J1FI6DM",
+      "sourceTitle": "Wormhole Theory Explained 😲| #facts #shorts",
+      "channel": "Scienceverse",
+      "topic": "Science",
+      "title": "Wormhole Theory Explained",
+      "desc": "A brief overview of the wormhole theory.",
+      "durationSeconds": 52,
+      "publishedAt": "2025-08-25T12:01:38Z"
+    },
+    {
+      "id": "tduBZQHvF2o",
+      "sourceTitle": "Why Rats Are ALWAYS Used For Science EXPERIMENTS? FactTechz Short AMAZING FACTS Show #shorts",
+      "channel": "FactTechz",
+      "topic": "Science",
+      "title": "Why Rats Are Always Used for Science Experiments",
+      "desc": "An explanation of why rats are commonly used in scientific research.",
+      "durationSeconds": 59,
+      "publishedAt": "2024-12-18T14:38:02Z"
+    },
+    {
+      "id": "7nNoAaeZQoI",
+      "sourceTitle": "The SCARIEST Fact About SPACE #space #spacefacts #universe",
+      "channel": "AstroKobi",
+      "topic": "Science",
+      "title": "The Scariest Fact About Space",
+      "desc": "A short video presenting a frightening fact about space.",
+      "durationSeconds": 44,
+      "publishedAt": "2022-09-22T14:00:04Z"
+    },
+    {
+      "id": "hHYtYGh_QzA",
+      "sourceTitle": "Huge New Discovery About The Universe",
+      "channel": "Cleo Abram",
+      "topic": "Science",
+      "title": "Huge New Discovery About the Universe",
+      "desc": "A brief video about a recent significant discovery in astronomy.",
+      "durationSeconds": 60,
+      "publishedAt": "2023-07-07T14:59:13Z"
+    },
+    {
+      "id": "2OIn4bKiXts",
+      "sourceTitle": "Three wildly different historical eras that overlapped #history #art",
+      "channel": "History by Mae",
+      "topic": "History",
+      "title": "Three Wildly Different Historical Eras That Overlapped",
+      "desc": "A short video discussing overlapping historical eras.",
+      "durationSeconds": 13,
+      "publishedAt": "2025-07-12T12:05:47Z"
+    },
+    {
+      "id": "fcNziOxaboM",
+      "sourceTitle": "Hidden secrets about the Revolutionary War. #ninjasarebutterflies #podcast #history",
+      "channel": "Ninjas Are Butterflies ",
+      "topic": "History",
+      "title": "Hidden Secrets About the Revolutionary War",
+      "desc": "A brief video revealing lesser-known facts about the Revolutionary War.",
+      "durationSeconds": 59,
+      "publishedAt": "2024-07-26T00:05:07Z"
+    },
+    {
+      "id": "_DPW_4mtgxk",
+      "sourceTitle": "Historical Facts That Will Distort Your Perception Of Time🤯 #history #historical #historyfacts",
+      "channel": "curiousitygeek",
+      "topic": "History",
+      "title": "Historical Facts That Distort Your Perception of Time",
+      "desc": "A short video sharing surprising historical facts about time perception.",
+      "durationSeconds": 52,
+      "publishedAt": "2024-06-26T09:12:39Z"
+    },
+    {
+      "id": "YQWTW3TwueI",
+      "sourceTitle": "That must have been painful… #history #archaeology",
+      "channel": "History by Mae",
+      "topic": "History",
+      "title": "That Must Have Been Painful…",
+      "desc": "A brief video about a painful historical or archaeological fact.",
+      "durationSeconds": 17,
+      "publishedAt": "2024-08-13T12:56:29Z"
+    },
+    {
+      "id": "ZbT62jPfmFE",
+      "sourceTitle": "The story of the Danaides #history #art #painting",
+      "channel": "History by Mae",
+      "topic": "Mythology",
+      "title": "The Story of the Danaides",
+      "desc": "A short explanation of the mythological story of the Danaides.",
+      "durationSeconds": 17,
+      "publishedAt": "2024-09-08T13:59:49Z"
+    },
+    {
+      "id": "bNTcH8I9b14",
+      "sourceTitle": "The history of baseball",
+      "channel": "Sporty Facts",
+      "topic": "History",
+      "title": "The History of Baseball",
+      "desc": "A brief overview of baseball's history.",
+      "durationSeconds": 53,
+      "publishedAt": "2023-03-22T22:26:50Z"
+    },
+    {
+      "id": "xhD8WJDEixQ",
+      "sourceTitle": "Babe Ruth hits a home run in 1920 - Restored Footage",
+      "channel": "History Colored",
+      "topic": "Baseball",
+      "title": "Babe Ruth Hits a Home Run in 1920 - Restored Footage",
+      "desc": "Restored historical footage of Babe Ruth's 1920 home run.",
+      "durationSeconds": 12,
+      "publishedAt": "2024-07-19T23:05:01Z"
+    },
+    {
+      "id": "Cu3OzYbRJgY",
+      "sourceTitle": "The LONGEST Game in Baseball History #shorts #shortsvideo #facts #history #trivia #mlbb #baseball",
+      "channel": "Cody Tucker",
+      "topic": "Baseball",
+      "title": "The Longest Game in Baseball History",
+      "desc": "A short video about the longest baseball game ever played.",
+      "durationSeconds": 77,
+      "publishedAt": "2026-02-10T00:00:15Z"
+    },
+    {
+      "id": "8tBwjb2HOp8",
+      "sourceTitle": "Why Beginners Fall for This Every Time.  #chess #brilliant  #opening #viral #shorts",
+      "channel": "Winners Chess Academy",
+      "topic": "Chess",
+      "title": "Why Beginners Fall for This Every Time",
+      "desc": "A brief explanation of a common beginner chess mistake.",
+      "durationSeconds": 42,
+      "publishedAt": "2026-12-12T02:00:01Z"
+    },
+    {
+      "id": "Kor7ai1q6Vk",
+      "sourceTitle": "4 MOVE CHECKMATE: Best Chess Trap for Beginners (Wayward Queen)",
+      "channel": "Bobby BoJanglles",
+      "topic": "Chess",
+      "title": "4 Move Checkmate: Best Chess Trap for Beginners",
+      "desc": "A short tutorial on a quick chess checkmate trap for beginners.",
+      "durationSeconds": 30,
+      "publishedAt": "2022-03-06T20:51:32Z"
+    },
+    {
+      "id": "UrUnUtbFP54",
+      "sourceTitle": "How to Play Chess - Explained in A Minute #shorts",
+      "channel": "Chess Talk",
+      "topic": "Chess",
+      "title": "How to Play Chess - Explained in a Minute",
+      "desc": "A concise introduction to playing chess.",
+      "durationSeconds": 58,
+      "publishedAt": "2022-07-20T13:52:20Z"
+    },
+    {
+      "id": "uJ-5PD_su2M",
+      "sourceTitle": "Calculus Explained In 30 Seconds",
+      "channel": "CleereLearn",
+      "topic": "Math",
+      "title": "Calculus Explained in 30 Seconds",
+      "desc": "A brief explanation of calculus concepts.",
+      "durationSeconds": 45,
+      "publishedAt": "2024-10-29T15:35:28Z"
+    },
+    {
+      "id": "5E54PyNViZA",
+      "sourceTitle": "Understanding Calculus in One Minute... 🤯",
+      "channel": "JOCALUME",
+      "topic": "Math",
+      "title": "Understanding Calculus in One Minute",
+      "desc": "A short video explaining calculus in simple terms.",
+      "durationSeconds": 52,
+      "publishedAt": "2024-03-16T14:00:05Z"
+    },
+    {
+      "id": "AAAjcH0Fo24",
+      "sourceTitle": "Parts of a Circle in 1 Minute  #shorts #maths #geometry #students #circle #viral",
+      "channel": "MATHX_ai",
+      "topic": "Math",
+      "title": "Parts of a Circle in One Minute",
+      "desc": "A quick overview of the parts of a circle.",
+      "durationSeconds": 87,
+      "publishedAt": "2026-12-05T08:29:17Z"
+    },
+    {
+      "id": "ZdC2vjJnyhM",
+      "sourceTitle": "Top 5 Wild Geography Facts🤯",
+      "channel": "Glore",
+      "topic": "Geography",
+      "title": "Top 5 Wild Geography Facts",
+      "desc": "A short video sharing surprising geography facts.",
+      "durationSeconds": 40,
+      "publishedAt": "2025-01-29T20:26:44Z"
+    },
+    {
+      "id": "0764bef9Wfw",
+      "sourceTitle": "15 Geography Facts That Will Blow Your Mind!",
+      "channel": "GeoLoop",
+      "topic": "Geography",
+      "title": "15 Geography Facts That Will Blow Your Mind",
+      "desc": "A brief video presenting interesting geography facts.",
+      "durationSeconds": 74,
+      "publishedAt": "2026-11-10T07:17:12Z"
+    },
+    {
+      "id": "0wegV24-aUg",
+      "sourceTitle": "10 Things That You Didn't Know About the United States #geography #usa",
+      "channel": "Mr. Lee",
+      "topic": "Geography",
+      "title": "10 Things You Didn't Know About the United States",
+      "desc": "A short video revealing lesser-known facts about the USA.",
+      "durationSeconds": 60,
+      "publishedAt": "2024-04-04T00:51:24Z"
+    },
+    {
+      "id": "tT-BzWbyqkw",
+      "sourceTitle": "Why Nobody Can Cross Darien Gap 🤔 What's Wrong here? 🤯",
+      "channel": "Geo All Day",
+      "topic": "Geography",
+      "title": "Why Nobody Can Cross Darien Gap",
+      "desc": "An explanation of the challenges of crossing the Darien Gap.",
+      "durationSeconds": 60,
+      "publishedAt": "2024-09-09T18:43:13Z"
+    },
     {
       "id": "Yllvw4BcDU4",
       "sourceTitle": "Have you ever seen Nuclear Bomb? 😱 #shorts #education #nuclear",
@@ -750,256 +1000,6 @@
       "desc": "A short educational video about the Greek hero Odysseus.",
       "durationSeconds": 79,
       "publishedAt": "2025-11-21T14:00:22Z"
-    },
-    {
-      "id": "kItK-srwLhM",
-      "sourceTitle": "What Happens If You Don't Eat For 3 Days? 🍽️#shorts #whathappensif #fasting #health #body #science",
-      "channel": "Whynotthis",
-      "topic": "Other",
-      "title": "What Happens If You Don't Eat For 3 Days?",
-      "desc": "Explains the effects on the body of fasting for three days.",
-      "durationSeconds": 41,
-      "publishedAt": "2026-12-08T15:42:11Z"
-    },
-    {
-      "id": "EaKmVZqPsq4",
-      "sourceTitle": "Learn Prepositions in English | At, In & On Explained #Esl #Short #Preposition  #Grammer",
-      "channel": "Ak Education System ",
-      "topic": "Other",
-      "title": "Learn Prepositions in English: At, In & On Explained",
-      "desc": "A brief explanation of English prepositions 'at', 'in', and 'on'.",
-      "durationSeconds": 21,
-      "publishedAt": "2026-12-08T14:40:13Z"
-    },
-    {
-      "id": "V0ALvVPHz-8",
-      "sourceTitle": "5 Foods for Your Arteries — Meet the Tiny Cleanup Crew 🛠️ #Shorts #HeartHealth #Artery #Cholesterol",
-      "channel": "BeHealthy",
-      "topic": "Other",
-      "title": "5 Foods for Your Arteries: Meet the Tiny Cleanup Crew",
-      "desc": "Discusses five foods beneficial for artery health.",
-      "durationSeconds": 31,
-      "publishedAt": "2026-10-10T08:30:13Z"
-    },
-    {
-      "id": "DsV8b2AWwLQ",
-      "sourceTitle": "Speech on Education in English | Short Speech on Education",
-      "channel": "DGMYN STUDY",
-      "topic": "Other",
-      "title": "Speech on Education in English",
-      "desc": "A short speech about the importance of education.",
-      "durationSeconds": 3,
-      "publishedAt": "2026-10-13T13:30:34Z"
-    },
-    {
-      "id": "bXK1usikFac",
-      "sourceTitle": "🇬🇧 Big, Small, Tall, Short : Learn English opposites #kids #beginner #easy #vocabulary #fun",
-      "channel": "Kidi Fun",
-      "topic": "Other",
-      "title": "Learn English Opposites: Big, Small, Tall, Short",
-      "desc": "Teaches basic English opposite words for beginners.",
-      "durationSeconds": 20,
-      "publishedAt": "2026-11-23T15:00:58Z"
-    },
-    {
-      "id": "FmLoKg4LiAg",
-      "sourceTitle": "Maths Puzzle/Brain Test/innovative ideas #education #short #youtubeshorts",
-      "channel": "Jashu Teacher ",
-      "topic": "Other",
-      "title": "Maths Puzzle and Brain Test: Innovative Ideas",
-      "desc": "Presents a math puzzle to stimulate thinking.",
-      "durationSeconds": 54,
-      "publishedAt": "2026-09-30T14:55:37Z"
-    },
-    {
-      "id": "Aa1bKiZMM68",
-      "sourceTitle": "🧠 Human Brain FAQ! 🧠 #anatomy #organs #humanbody #humananatomy #brain #science #scienceteacher",
-      "channel": "Nancy Bullard (Mrs. B TV)",
-      "topic": "Other",
-      "title": "Human Brain FAQ",
-      "desc": "Answers common questions about human brain anatomy and function.",
-      "durationSeconds": 53,
-      "publishedAt": "2024-08-19T20:31:47Z"
-    },
-    {
-      "id": "ORxKf1FN3ro",
-      "sourceTitle": "The real science of black holes",
-      "channel": "Veritasium",
-      "topic": "Other",
-      "title": "The Real Science of Black Holes",
-      "desc": "Explains scientific concepts related to black holes.",
-      "durationSeconds": 58,
-      "publishedAt": "2024-10-16T15:05:39Z"
-    },
-    {
-      "id": "PmVA43pwMBI",
-      "sourceTitle": "The Medical Routine of a WWII Leader #shorts",
-      "channel": "History Bypass",
-      "topic": "History",
-      "title": "The Medical Routine of a WWII Leader",
-      "desc": "Describes the medical routine of a World War II leader.",
-      "durationSeconds": 7,
-      "publishedAt": "2025-10-11T22:14:57Z"
-    },
-    {
-      "id": "Ny-Bmx_T5kg",
-      "sourceTitle": "The Oldest Wine In The World Would Groos You Out #shorts #history #facts",
-      "channel": "History Explorer",
-      "topic": "History",
-      "title": "The Oldest Wine In The World",
-      "desc": "Shares facts about the oldest known wine in history.",
-      "durationSeconds": 8,
-      "publishedAt": "2026-08-30T01:16:19Z"
-    },
-    {
-      "id": "WWWcA9NOcIQ",
-      "sourceTitle": "Akbar’s Crazy Experiment On Kids | Keerthi History                            #india #facts #shorts",
-      "channel": "Keerthi",
-      "topic": "History",
-      "title": "Akbar’s Crazy Experiment On Kids",
-      "desc": "Discusses a historical experiment conducted by Emperor Akbar.",
-      "durationSeconds": 35,
-      "publishedAt": "2024-10-21T11:53:10Z"
-    },
-    {
-      "id": "GnYwJogIyUM",
-      "sourceTitle": "How North Koreans Learn Math - Yeonmi Park",
-      "channel": "Blockzero",
-      "topic": "Other",
-      "title": "How North Koreans Learn Math",
-      "desc": "Explores the methods used to teach math in North Korea.",
-      "durationSeconds": 16,
-      "publishedAt": "2025-07-02T14:12:51Z"
-    },
-    {
-      "id": "C7DRPv6eFa4",
-      "sourceTitle": "What are the Six Math Essentials #mathematics #maths",
-      "channel": "Math Scribbles",
-      "topic": "Math",
-      "title": "What are the Six Math Essentials",
-      "desc": "Outlines six essential concepts in mathematics.",
-      "durationSeconds": 72,
-      "publishedAt": "2026-11-15T23:44:32Z"
-    },
-    {
-      "id": "_KY-Up86CVk",
-      "sourceTitle": "Math is EASY: Basic Calculus",
-      "channel": "Lingualin",
-      "topic": "Math",
-      "title": "Math is EASY: Basic Calculus",
-      "desc": "Introduces basic concepts of calculus in an easy way.",
-      "durationSeconds": 16,
-      "publishedAt": "2026-08-12T10:14:14Z"
-    },
-    {
-      "id": "7G7UIQStEIk",
-      "sourceTitle": "How To Solve Math Percentage Word Problem?",
-      "channel": "Math Vibe",
-      "topic": "Math",
-      "title": "How To Solve Math Percentage Word Problem?",
-      "desc": "Demonstrates solving percentage word problems in math.",
-      "durationSeconds": 29,
-      "publishedAt": "2023-01-16T01:22:19Z"
-    },
-    {
-      "id": "OZvmR59g2aI",
-      "sourceTitle": "Mathematical Symbols Explained | A Guide to Common Math Symbols and Their Uses #maths #symbols",
-      "channel": "English Grammar Here",
-      "topic": "Math",
-      "title": "Mathematical Symbols Explained",
-      "desc": "Explains common math symbols and their uses.",
-      "durationSeconds": 8,
-      "publishedAt": "2024-10-10T03:48:31Z"
-    },
-    {
-      "id": "QZIaCjlnefs",
-      "sourceTitle": "Mind-Blowing Facts About the U.S. 🇺🇸 You Never Knew 🤯",
-      "channel": "GeoGlobeTales",
-      "topic": "Geography",
-      "title": "Mind-Blowing Facts About the U.S.",
-      "desc": "Shares surprising geographic facts about the United States.",
-      "durationSeconds": 61,
-      "publishedAt": "2024-09-02T00:09:40Z"
-    },
-    {
-      "id": "jf1jWdGuK_I",
-      "sourceTitle": "Why US has the BEST Geography???🇺🇲",
-      "channel": "Map Lad",
-      "topic": "Geography",
-      "title": "Why US has the BEST Geography?",
-      "desc": "Explores reasons why the US geography is notable.",
-      "durationSeconds": 25,
-      "publishedAt": "2023-07-30T16:17:32Z"
-    },
-    {
-      "id": "nr6aatMxNP0",
-      "sourceTitle": "Why Greenland's Geography is Fascinating",
-      "channel": "Uncovered ",
-      "topic": "Geography",
-      "title": "Why Greenland's Geography is Fascinating",
-      "desc": "Highlights interesting geographic features of Greenland.",
-      "durationSeconds": 27,
-      "publishedAt": "2023-07-12T10:30:23Z"
-    },
-    {
-      "id": "t1DECN9zS_8",
-      "sourceTitle": "Why Do Time Zones Look So Strange 🌍 How They Work 🕒",
-      "channel": "GeoGlobeTales",
-      "topic": "Geography",
-      "title": "Why Do Time Zones Look So Strange? How They Work",
-      "desc": "Explains the concept and appearance of time zones.",
-      "durationSeconds": 61,
-      "publishedAt": "2024-07-03T15:43:48Z"
-    },
-    {
-      "id": "x1SU-xq_0PM",
-      "sourceTitle": "Where’s the Real Center of Each Continent? 🤔 Geographic Centers Explained 🌍",
-      "channel": "Geo Bytes",
-      "topic": "Geography",
-      "title": "Where’s the Real Center of Each Continent? Geographic Centers Explained",
-      "desc": "Discusses how geographic centers of continents are determined.",
-      "durationSeconds": 61,
-      "publishedAt": "2025-06-26T15:37:51Z"
-    },
-    {
-      "id": "k2CVfZePCdI",
-      "sourceTitle": "These Countries Are Separated by Just ONE Other Country! 🌍🤯#geography #map",
-      "channel": "1min Globe",
-      "topic": "Geography",
-      "title": "These Countries Are Separated by Just ONE Other Country",
-      "desc": "Explains geographic situations where countries are separated by only one other country.",
-      "durationSeconds": 35,
-      "publishedAt": "2026-11-23T13:19:16Z"
-    },
-    {
-      "id": "tyXaGLBWVI4",
-      "sourceTitle": "12 famous Psychologists and their Theories in psychology!",
-      "channel": "PsychTalks ",
-      "topic": "Psychology",
-      "title": "12 Famous Psychologists and Their Theories",
-      "desc": "Briefly introduces twelve notable psychologists and their theories.",
-      "durationSeconds": 6,
-      "publishedAt": "2025-08-07T07:07:22Z"
-    },
-    {
-      "id": "VslfnYJEwQw",
-      "sourceTitle": "Sigmund Freud Explained: Psychoanalysis Pioneer, Mind Theories & Psychological Impact",
-      "channel": "History Chronicles",
-      "topic": "Psychology",
-      "title": "Sigmund Freud Explained: Psychoanalysis Pioneer and Mind Theories",
-      "desc": "Summarizes Sigmund Freud’s contributions to psychology.",
-      "durationSeconds": 49,
-      "publishedAt": "2023-12-30T10:00:32Z"
-    },
-    {
-      "id": "Z-HYbC9sfGQ",
-      "sourceTitle": "Bro Just Explained the Future of Computing 🤯 #nvidia #shorts",
-      "channel": "VisionX Lab",
-      "topic": "Technology",
-      "title": "Bro Just Explained the Future of Computing",
-      "desc": "Discusses future trends in computing technology.",
-      "durationSeconds": 67,
-      "publishedAt": "2026-11-17T18:15:09Z"
     }
   ]
 }
