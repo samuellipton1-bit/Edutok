@@ -1,6 +1,256 @@
 {
-  "updatedAt": "2026-12-13T04:26:21.061338+00:00",
+  "updatedAt": "2026-12-13T21:36:36.116987+00:00",
   "videos": [
+    {
+      "id": "f5D6oApBEwI",
+      "sourceTitle": "Sin wave explained in 50 sec | Sine on the Unit Circle #shorts",
+      "channel": "APCore Academy",
+      "topic": "Other",
+      "title": "Sin wave explained in 50 sec | Sine on the Unit Circle",
+      "desc": "A brief explanation of the sine wave using the unit circle.",
+      "durationSeconds": 58,
+      "publishedAt": "2026-12-13T17:09:56Z"
+    },
+    {
+      "id": "V0ALvVPHz-8",
+      "sourceTitle": "5 Foods for Your Arteries — Meet the Tiny Cleanup Crew 🛠️ #Shorts #HeartHealth #Artery #Cholesterol",
+      "channel": "BeHealthy",
+      "topic": "Other",
+      "title": "5 Foods for Your Arteries — Meet the Tiny Cleanup Crew",
+      "desc": "A short video about foods beneficial for artery health.",
+      "durationSeconds": 31,
+      "publishedAt": "2026-10-10T08:30:13Z"
+    },
+    {
+      "id": "bXK1usikFac",
+      "sourceTitle": "🇬🇧 Big, Small, Tall, Short : Learn English opposites #kids #beginner #easy #vocabulary #fun",
+      "channel": "Kidi Fun",
+      "topic": "Other",
+      "title": "Big, Small, Tall, Short: Learn English opposites",
+      "desc": "An educational video teaching English opposite words.",
+      "durationSeconds": 20,
+      "publishedAt": "2026-11-23T15:00:58Z"
+    },
+    {
+      "id": "ouGUlzzHe0E",
+      "sourceTitle": "Everything you know about electricity is wrong #engineering #education #shorts",
+      "channel": "DeepPhysics",
+      "topic": "Other",
+      "title": "Everything you know about electricity is wrong",
+      "desc": "A short video challenging common misconceptions about electricity.",
+      "durationSeconds": 67,
+      "publishedAt": "2026-12-13T12:58:30Z"
+    },
+    {
+      "id": "QWFBDK8Awv0",
+      "sourceTitle": "Color Sorting and Fruits for Toddlers | Educational Activities for Toddlers #shorts",
+      "channel": "Liza&Reni Kids TV",
+      "topic": "Other",
+      "title": "Color Sorting and Fruits for Toddlers",
+      "desc": "Educational activities for toddlers focusing on colors and fruits.",
+      "durationSeconds": 31,
+      "publishedAt": "2023-11-05T12:08:45Z"
+    },
+    {
+      "id": "8Ckd5YMTaTI",
+      "sourceTitle": "YouTube Method for Fast Multiplication!  35 × 75 Trick #shorts #maths #mathstricks #education",
+      "channel": "Al Barkat Learning Hub ",
+      "topic": "Other",
+      "title": "YouTube Method for Fast Multiplication! 35 × 75 Trick",
+      "desc": "A quick math trick for fast multiplication demonstrated.",
+      "durationSeconds": 16,
+      "publishedAt": "2026-10-13T16:00:21Z"
+    },
+    {
+      "id": "FmLoKg4LiAg",
+      "sourceTitle": "Maths Puzzle/Brain Test/innovative ideas #education #short #youtubeshorts",
+      "channel": "Jashu Teacher ",
+      "topic": "Other",
+      "title": "Maths Puzzle/Brain Test/innovative ideas",
+      "desc": "A short video presenting a math puzzle or brain teaser.",
+      "durationSeconds": 54,
+      "publishedAt": "2026-09-30T14:55:37Z"
+    },
+    {
+      "id": "_tphGVK-eJA",
+      "sourceTitle": "Interesting Science facts for students | Amazing facts about science in English | fun science facts",
+      "channel": "Science Sphere",
+      "topic": "Other",
+      "title": "Interesting Science facts for students",
+      "desc": "A brief video sharing fun and amazing science facts.",
+      "durationSeconds": 6,
+      "publishedAt": "2025-08-31T10:45:17Z"
+    },
+    {
+      "id": "4yG26kbOcQI",
+      "sourceTitle": "Scientific Fact No. - 60 #shorts #ai #science #knowledge #facts",
+      "channel": "Al Hadi Basics ",
+      "topic": "Other",
+      "title": "Scientific Fact No. - 60",
+      "desc": "A short video presenting a scientific fact.",
+      "durationSeconds": 22,
+      "publishedAt": "2026-11-14T13:44:16Z"
+    },
+    {
+      "id": "PmVA43pwMBI",
+      "sourceTitle": "The Medical Routine of a WWII Leader #shorts",
+      "channel": "History Bypass",
+      "topic": "History",
+      "title": "The Medical Routine of a WWII Leader",
+      "desc": "A brief look at the medical routine of a World War II leader.",
+      "durationSeconds": 7,
+      "publishedAt": "2025-10-11T22:14:57Z"
+    },
+    {
+      "id": "zFSkxbGRjtU",
+      "sourceTitle": "Why All Snipers HATE This Invention #history #facts",
+      "channel": "MORGAR | Human History",
+      "topic": "History",
+      "title": "Why All Snipers HATE This Invention",
+      "desc": "A short video about a historical invention disliked by snipers.",
+      "durationSeconds": 8,
+      "publishedAt": "2026-09-09T17:28:41Z"
+    },
+    {
+      "id": "Ny-Bmx_T5kg",
+      "sourceTitle": "The Oldest Wine In The World Would Groos You Out #shorts #history #facts",
+      "channel": "History Explorer",
+      "topic": "History",
+      "title": "The Oldest Wine In The World Would Gross You Out",
+      "desc": "A brief historical fact about the oldest wine discovered.",
+      "durationSeconds": 8,
+      "publishedAt": "2026-08-30T01:16:19Z"
+    },
+    {
+      "id": "5zxwCGzqg5Y",
+      "sourceTitle": "The Queen Who Was Pregnant 24 Times… #history",
+      "channel": "The History Girl",
+      "topic": "History",
+      "title": "The Queen Who Was Pregnant 24 Times",
+      "desc": "A short historical video about a queen with many pregnancies.",
+      "durationSeconds": 24,
+      "publishedAt": "2026-10-08T21:28:29Z"
+    },
+    {
+      "id": "F8-dtqVMH9Q",
+      "sourceTitle": "Shortest Wars in History😮",
+      "channel": "Glore",
+      "topic": "History",
+      "title": "Shortest Wars in History",
+      "desc": "A brief overview of some of the shortest wars in history.",
+      "durationSeconds": 40,
+      "publishedAt": "2025-03-26T19:59:01Z"
+    },
+    {
+      "id": "G4w9TIJ5DW0",
+      "sourceTitle": "Did You Know: Titanic Fun Facts with MJ #TheManniiShow.com/series",
+      "channel": "The Mannii Show",
+      "topic": "History",
+      "title": "Did You Know: Titanic Fun Facts",
+      "desc": "A short video sharing interesting facts about the Titanic.",
+      "durationSeconds": 7,
+      "publishedAt": "2023-10-06T20:00:09Z"
+    },
+    {
+      "id": "fSPywoLsJrk",
+      "sourceTitle": "Prehistoric Facts That Change How you See Earth 🌍🔥 #prehistoric #dinosaurs #unbelievable",
+      "channel": "Fossil Facts",
+      "topic": "Other",
+      "title": "Prehistoric Facts That Change How you See Earth",
+      "desc": "A brief video sharing surprising prehistoric facts about Earth.",
+      "durationSeconds": 34,
+      "publishedAt": "2025-06-11T14:30:26Z"
+    },
+    {
+      "id": "xH8QdOlyd1E",
+      "sourceTitle": "Who is the MOST EVIL Person in History? #history #animation",
+      "channel": "Historically",
+      "topic": "History",
+      "title": "Who is the MOST EVIL Person in History?",
+      "desc": "A short animated video discussing a notorious historical figure.",
+      "durationSeconds": 52,
+      "publishedAt": "2024-03-25T12:32:31Z"
+    },
+    {
+      "id": "WWWcA9NOcIQ",
+      "sourceTitle": "Akbar’s Crazy Experiment On Kids | Keerthi History                            #india #facts #shorts",
+      "channel": "Keerthi",
+      "topic": "History",
+      "title": "Akbar’s Crazy Experiment On Kids",
+      "desc": "A brief historical fact about Emperor Akbar's experiment involving children.",
+      "durationSeconds": 35,
+      "publishedAt": "2024-10-21T11:53:10Z"
+    },
+    {
+      "id": "GnYwJogIyUM",
+      "sourceTitle": "How North Koreans Learn Math - Yeonmi Park",
+      "channel": "Blockzero",
+      "topic": "Other",
+      "title": "How North Koreans Learn Math - Yeonmi Park",
+      "desc": "A short video about math education in North Korea.",
+      "durationSeconds": 16,
+      "publishedAt": "2025-07-02T14:12:51Z"
+    },
+    {
+      "id": "_KY-Up86CVk",
+      "sourceTitle": "Math is EASY: Basic Calculus",
+      "channel": "Lingualin",
+      "topic": "Other",
+      "title": "Math is EASY: Basic Calculus",
+      "desc": "A brief introduction to basic calculus concepts.",
+      "durationSeconds": 16,
+      "publishedAt": "2026-08-12T10:14:14Z"
+    },
+    {
+      "id": "hzxbP4LzrLc",
+      "sourceTitle": "The Only Neutral Number 🗿🔥| Math edits 🔮 #math #edit #shorts #animation #mathanimation",
+      "channel": "Alpinestar",
+      "topic": "Other",
+      "title": "The Only Neutral Number",
+      "desc": "A short math video about a unique neutral number.",
+      "durationSeconds": 22,
+      "publishedAt": "2026-09-14T16:54:20Z"
+    },
+    {
+      "id": "DflY9vacl1s",
+      "sourceTitle": "Easy Math trick to amaze your friends | Fun Trick | Limited to only some specific numbers!",
+      "channel": "LKLogic",
+      "topic": "Other",
+      "title": "Easy Math trick to amaze your friends",
+      "desc": "A quick math trick involving specific numbers.",
+      "durationSeconds": 22,
+      "publishedAt": "2023-04-23T11:31:18Z"
+    },
+    {
+      "id": "7G7UIQStEIk",
+      "sourceTitle": "How To Solve Math Percentage Word Problem?",
+      "channel": "Math Vibe",
+      "topic": "Other",
+      "title": "How To Solve Math Percentage Word Problem?",
+      "desc": "A short tutorial on solving percentage word problems.",
+      "durationSeconds": 29,
+      "publishedAt": "2023-01-16T01:22:19Z"
+    },
+    {
+      "id": "OZvmR59g2aI",
+      "sourceTitle": "Mathematical Symbols Explained | A Guide to Common Math Symbols and Their Uses #maths #symbols",
+      "channel": "English Grammar Here",
+      "topic": "Other",
+      "title": "Mathematical Symbols Explained",
+      "desc": "A brief guide to common math symbols and their uses.",
+      "durationSeconds": 8,
+      "publishedAt": "2024-10-10T03:48:31Z"
+    },
+    {
+      "id": "kcjZo9IWQ3c",
+      "sourceTitle": "How to Calculate Percentages FAST!⚡ Easy Math Trick You’ll Never Forget!  #maths #mathstricks",
+      "channel": "NikiMath",
+      "topic": "Other",
+      "title": "How to Calculate Percentages FAST!",
+      "desc": "A quick and easy math trick for calculating percentages.",
+      "durationSeconds": 11,
+      "publishedAt": "2025-09-16T21:05:23Z"
+    },
     {
       "id": "5RLGVAjPAZM",
       "sourceTitle": "The Rainbow Mystery: Solved in 50 Seconds! 🌈 #science #educational #shorts",
@@ -750,256 +1000,6 @@
       "desc": "A short educational video discussing the best chess opening for beginners.",
       "durationSeconds": 60,
       "publishedAt": "2023-01-18T19:07:19Z"
-    },
-    {
-      "id": "oEZEc15LOnU",
-      "sourceTitle": "How an MRI Machine Takes a Picture Without a Camera 🧲 #shorts",
-      "channel": "How It Works · Explained",
-      "topic": "Science",
-      "title": "How an MRI Machine Takes a Picture Without a Camera",
-      "desc": "Explains the process of MRI imaging without using a traditional camera.",
-      "durationSeconds": 56,
-      "publishedAt": "2026-12-10T00:57:24Z"
-    },
-    {
-      "id": "xOt6UCNkmeY",
-      "sourceTitle": "Can Germs Travel? #HealthyKids #EducationalShorts #YouTubeShorts #Shorts #KidsShorts #HandWashing",
-      "channel": "Kookly Toons",
-      "topic": "Science",
-      "title": "Can Germs Travel?",
-      "desc": "Discusses how germs can spread, aimed at kids.",
-      "durationSeconds": 11,
-      "publishedAt": "2026-09-29T07:47:36Z"
-    },
-    {
-      "id": "bYKTyvPbxcw",
-      "sourceTitle": "The Water Cycle for Kids 💦☀️🌧️ | Fun Educational Animation #Shorts",
-      "channel": "Kids Paradise",
-      "topic": "Science",
-      "title": "The Water Cycle for Kids",
-      "desc": "An animated explanation of the water cycle for children.",
-      "durationSeconds": 11,
-      "publishedAt": "2026-09-26T05:45:02Z"
-    },
-    {
-      "id": "4MFgjE54nh0",
-      "sourceTitle": "How Two Clacking Blocks Calculate the Digits of Pi Explained | #Shorts #education #ai #mathematics",
-      "channel": "Balaji Ramakrishnan",
-      "topic": "Math",
-      "title": "How Two Clacking Blocks Calculate the Digits of Pi Explained",
-      "desc": "Explains a method of calculating digits of pi using clacking blocks.",
-      "durationSeconds": 39,
-      "publishedAt": "2026-12-09T14:30:20Z"
-    },
-    {
-      "id": "-PZM_JQ1OZQ",
-      "sourceTitle": "How Sodium & Chlorine Make \"Salt\" ? #shorts #facts #science #chemistry",
-      "channel": "Remember This",
-      "topic": "Science",
-      "title": "How Sodium & Chlorine Make Salt",
-      "desc": "Explains the chemical process of sodium and chlorine forming salt.",
-      "durationSeconds": 71,
-      "publishedAt": "2026-11-14T13:30:16Z"
-    },
-    {
-      "id": "AnMuBpaMtms",
-      "sourceTitle": "Why Tardigrades Are Awesome",
-      "channel": "Cleo Abram",
-      "topic": "Science",
-      "title": "Why Tardigrades Are Awesome",
-      "desc": "Highlights interesting facts about tardigrades.",
-      "durationSeconds": 55,
-      "publishedAt": "2024-08-28T13:30:53Z"
-    },
-    {
-      "id": "XZTFCJn4C1E",
-      "sourceTitle": "What Is Ice? | Ice Facts | Science Facts | Science Facts For Kids | States of Matter Facts",
-      "channel": "LearningMole",
-      "topic": "Science",
-      "title": "What Is Ice? | Ice Facts | Science Facts For Kids",
-      "desc": "Explains the properties and facts about ice for kids.",
-      "durationSeconds": 42,
-      "publishedAt": "2023-10-10T14:00:31Z"
-    },
-    {
-      "id": "TUUMAIv5GvI",
-      "sourceTitle": "Volcano Eruption for Kids – Amazing Science Facts (Grades 1–6) #kidseducation #grade1 #grade3 #grade",
-      "channel": "Little Scholars",
-      "topic": "Science",
-      "title": "Volcano Eruption for Kids – Amazing Science Facts",
-      "desc": "Presents science facts about volcano eruptions for young learners.",
-      "durationSeconds": 36,
-      "publishedAt": "2025-09-23T01:58:34Z"
-    },
-    {
-      "id": "FgQJlmLtWrk",
-      "sourceTitle": "Amazing Facts About the Heart & Cardiovascular System!",
-      "channel": "Institute of Human Anatomy",
-      "topic": "Science",
-      "title": "Amazing Facts About the Heart & Cardiovascular System",
-      "desc": "Shares interesting facts about the human heart and cardiovascular system.",
-      "durationSeconds": 43,
-      "publishedAt": "2023-11-20T16:54:20Z"
-    },
-    {
-      "id": "_Ck7cHmmYzo",
-      "sourceTitle": "Easy Science Experiment: Magic Bottle Explained! 🧪#blippi #science #sciencefacts #scienceproject",
-      "channel": "Moonbug Kids - Learning Videos",
-      "topic": "Science",
-      "title": "Easy Science Experiment: Magic Bottle Explained",
-      "desc": "Demonstrates and explains a simple science experiment.",
-      "durationSeconds": 46,
-      "publishedAt": "2025-08-24T11:01:01Z"
-    },
-    {
-      "id": "Xv-_c3WtY8M",
-      "sourceTitle": "Crazy Facts About Queen Cleopatra 🇪🇬 #history #shorts #cleopatra",
-      "channel": "History Hideout",
-      "topic": "History",
-      "title": "Crazy Facts About Queen Cleopatra",
-      "desc": "Shares intriguing historical facts about Queen Cleopatra.",
-      "durationSeconds": 45,
-      "publishedAt": "2023-05-29T15:35:00Z"
-    },
-    {
-      "id": "xcixR0tKGu0",
-      "sourceTitle": "Random History Facts to Blow Your Mind #shorts #shortsvideo #facts #history #trivia #interesting",
-      "channel": "Cody Tucker",
-      "topic": "History",
-      "title": "Random History Facts to Blow Your Mind",
-      "desc": "Presents various surprising historical facts.",
-      "durationSeconds": 44,
-      "publishedAt": "2025-04-22T23:00:54Z"
-    },
-    {
-      "id": "BmezElWWNU0",
-      "sourceTitle": "Facts That Will Mess With Your Perception Of Time #history #interesting #facts",
-      "channel": "1keaa History",
-      "topic": "History",
-      "title": "Facts That Will Mess With Your Perception Of Time",
-      "desc": "Explores historical facts related to the perception of time.",
-      "durationSeconds": 55,
-      "publishedAt": "2024-06-25T14:41:58Z"
-    },
-    {
-      "id": "k9ObD8Aogsk",
-      "sourceTitle": "This Capital Used to Be Two Cities 🇭🇺🤯  #facts #history #animation #short  #geography #map #shorts",
-      "channel": "GeoFactGuy",
-      "topic": "Geography",
-      "title": "This Capital Used to Be Two Cities",
-      "desc": "Explains the history and geography of a capital city formed from two cities.",
-      "durationSeconds": 82,
-      "publishedAt": "2026-10-10T21:07:26Z"
-    },
-    {
-      "id": "AV1OkEN3Cpw",
-      "sourceTitle": "Why the Statue of Liberty Has Chains #history #facts #newyork",
-      "channel": "Learning To Travel",
-      "topic": "History",
-      "title": "Why the Statue of Liberty Has Chains",
-      "desc": "Explains the historical significance of the chains on the Statue of Liberty.",
-      "durationSeconds": 21,
-      "publishedAt": "2025-03-24T19:00:12Z"
-    },
-    {
-      "id": "Zj0MSG82dfs",
-      "sourceTitle": "Greek Mythology Explained In 60 Seconds! | Mythical Madness",
-      "channel": "Mythical Madness",
-      "topic": "Mythology",
-      "title": "Greek Mythology Explained In 60 Seconds",
-      "desc": "Provides a brief overview of Greek mythology.",
-      "durationSeconds": 60,
-      "publishedAt": "2023-05-16T23:30:07Z"
-    },
-    {
-      "id": "sHcjQ7mAi3o",
-      "sourceTitle": "Miscellaneous Myths: Icarus",
-      "channel": "Overly Sarcastic Productions",
-      "topic": "Mythology",
-      "title": "Miscellaneous Myths: Icarus",
-      "desc": "Explains the myth of Icarus.",
-      "durationSeconds": 100,
-      "publishedAt": "2016-07-02T01:47:03Z"
-    },
-    {
-      "id": "xtV_qZ0kDXY",
-      "sourceTitle": "How to Win Chess in 3 Moves!! #shorts",
-      "channel": "Triple S Games",
-      "topic": "Chess",
-      "title": "How to Win Chess in 3 Moves",
-      "desc": "Shows a quick chess strategy to win in three moves.",
-      "durationSeconds": 19,
-      "publishedAt": "2025-09-19T11:01:53Z"
-    },
-    {
-      "id": "Um4s2urqVJY",
-      "sourceTitle": "Checkmate in 3 Moves | Easy Chess Trick to Win Fast | Fool’s Mate for Beginners",
-      "channel": "AT_CHESS",
-      "topic": "Chess",
-      "title": "Checkmate in 3 Moves | Fool’s Mate for Beginners",
-      "desc": "Demonstrates an easy chess trick to win fast with Fool’s Mate.",
-      "durationSeconds": 9,
-      "publishedAt": "2025-10-15T10:24:46Z"
-    },
-    {
-      "id": "cLD9Ld97AlY",
-      "sourceTitle": "What is Philosophy?",
-      "channel": "THE WHAT IS PROJECT",
-      "topic": "Philosophy",
-      "title": "What is Philosophy?",
-      "desc": "Defines and explains the concept of philosophy.",
-      "durationSeconds": 58,
-      "publishedAt": "2023-04-09T09:24:14Z"
-    },
-    {
-      "id": "IMegHS0EvqQ",
-      "sourceTitle": "Medieval Philosophy EXPLAINED in 100 seconds",
-      "channel": "robertus",
-      "topic": "Philosophy",
-      "title": "Medieval Philosophy Explained in 100 seconds",
-      "desc": "Provides a brief explanation of medieval philosophy.",
-      "durationSeconds": 96,
-      "publishedAt": "2025-06-28T10:29:35Z"
-    },
-    {
-      "id": "asery3UeBj4",
-      "sourceTitle": "Ayn Rand - Her Philosophy in Two Minutes",
-      "channel": "Ayn Rand Institute",
-      "topic": "Philosophy",
-      "title": "Ayn Rand - Her Philosophy in Two Minutes",
-      "desc": "Summarizes Ayn Rand's philosophy in two minutes.",
-      "durationSeconds": 117,
-      "publishedAt": "2015-09-21T19:51:22Z"
-    },
-    {
-      "id": "9TqJrvtt9ws",
-      "sourceTitle": "Moral Philosophy | Ethics Defined",
-      "channel": "McCombs School of Business",
-      "topic": "Philosophy",
-      "title": "Moral Philosophy | Ethics Defined",
-      "desc": "Defines moral philosophy and ethics.",
-      "durationSeconds": 103,
-      "publishedAt": "2018-12-18T13:43:46Z"
-    },
-    {
-      "id": "feZSqm7cZtQ",
-      "sourceTitle": "What is Economy for Kids? How Money Works! Economics Made Simple 🌍💰",
-      "channel": "Kids_Finance_English",
-      "topic": "Other",
-      "title": "What is Economy for Kids? How Money Works!",
-      "desc": "Explains basic economic concepts and money for children.",
-      "durationSeconds": 117,
-      "publishedAt": "2025-03-19T06:08:46Z"
-    },
-    {
-      "id": "beAvFHP4wDI",
-      "sourceTitle": "Inflation Explained in One Minute",
-      "channel": "One Minute Economics",
-      "topic": "Other",
-      "title": "Inflation Explained in One Minute",
-      "desc": "Provides a brief explanation of inflation.",
-      "durationSeconds": 70,
-      "publishedAt": "2015-11-08T12:41:40Z"
     }
   ]
 }
