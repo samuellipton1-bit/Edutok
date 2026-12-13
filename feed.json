@@ -1,6 +1,256 @@
 {
-  "updatedAt": "2026-12-12T09:34:52.804676+00:00",
+  "updatedAt": "2026-12-13T04:26:21.061338+00:00",
   "videos": [
+    {
+      "id": "5RLGVAjPAZM",
+      "sourceTitle": "The Rainbow Mystery: Solved in 50 Seconds! 🌈 #science #educational #shorts",
+      "channel": "Facts Around The World",
+      "topic": "Science",
+      "title": "The Rainbow Mystery Solved in 50 Seconds",
+      "desc": "A brief explanation of the rainbow phenomenon.",
+      "durationSeconds": 47,
+      "publishedAt": "2026-12-12T16:35:10Z"
+    },
+    {
+      "id": "JeyTXU8DDxA",
+      "sourceTitle": "Distance vs Displacement Explained in 30 Seconds! #shorts  #physics #science #education #reels",
+      "channel": "Visual Physics Lab",
+      "topic": "Science",
+      "title": "Distance vs Displacement Explained in 30 Seconds",
+      "desc": "A short video clarifying the difference between distance and displacement.",
+      "durationSeconds": 31,
+      "publishedAt": "2026-12-12T22:56:26Z"
+    },
+    {
+      "id": "xFwiMZIttLQ",
+      "sourceTitle": "8 year old GENIUS doing a math question #shorts #homeschool #educational #kids",
+      "channel": "JonAyves TV",
+      "topic": "Math",
+      "title": "8 Year Old Genius Solves a Math Question",
+      "desc": "A young student demonstrates solving a math problem.",
+      "durationSeconds": 24,
+      "publishedAt": "2023-04-09T02:00:22Z"
+    },
+    {
+      "id": "i5MJYzoAMUY",
+      "sourceTitle": "Complementary Angles Explained in 19 Seconds! 📐",
+      "channel": "Vikas Shukla",
+      "topic": "Math",
+      "title": "Complementary Angles Explained in 19 Seconds",
+      "desc": "A quick explanation of complementary angles.",
+      "durationSeconds": 20,
+      "publishedAt": "2026-12-12T23:21:20Z"
+    },
+    {
+      "id": "BqV3efJP6xo",
+      "sourceTitle": "Interesting facts about Geography | Geography #parcham #sscgeography #geographyfacts",
+      "channel": "Parcham Classes",
+      "topic": "Geography",
+      "title": "Interesting Geography Facts",
+      "desc": "A short video sharing intriguing facts about geography.",
+      "durationSeconds": 48,
+      "publishedAt": "2024-04-26T12:30:06Z"
+    },
+    {
+      "id": "x1SU-xq_0PM",
+      "sourceTitle": "Where’s the Real Center of Each Continent? 🤔 Geographic Centers Explained 🌍",
+      "channel": "Geo Bytes",
+      "topic": "Geography",
+      "title": "Real Center of Each Continent Explained",
+      "desc": "An explanation of geographic centers of continents.",
+      "durationSeconds": 61,
+      "publishedAt": "2025-06-26T15:37:51Z"
+    },
+    {
+      "id": "pZmC2psuO_U",
+      "sourceTitle": "Geography Facts | भारत के नक्शे में श्रीलंका क्यों होता है ? Indian Geography |CrazyGkTrick #shorts",
+      "channel": "Crazy GkTrick",
+      "topic": "Geography",
+      "title": "Why Sri Lanka Appears on India's Map",
+      "desc": "A geography fact about the placement of Sri Lanka on Indian maps.",
+      "durationSeconds": 49,
+      "publishedAt": "2023-05-25T11:51:54Z"
+    },
+    {
+      "id": "4wSD7HaOUH8",
+      "sourceTitle": "Why World Chose ‘Indian Ocean’? History & Geography Explained for UPSC #upsc2026 #upscpreparation",
+      "channel": "Sudarshan Gurjar Unacademy",
+      "topic": "Geography",
+      "title": "Why the World Chose the Indian Ocean",
+      "desc": "A brief history and geography explanation about the Indian Ocean.",
+      "durationSeconds": 88,
+      "publishedAt": "2025-08-29T12:53:22Z"
+    },
+    {
+      "id": "k2CVfZePCdI",
+      "sourceTitle": "These Countries Are Separated by Just ONE Other Country! 🌍🤯#geography #map",
+      "channel": "1min Globe",
+      "topic": "Geography",
+      "title": "Countries Separated by Just One Other Country",
+      "desc": "A geography fact about countries separated by a single nation.",
+      "durationSeconds": 35,
+      "publishedAt": "2026-11-23T13:19:16Z"
+    },
+    {
+      "id": "Px169l_th14",
+      "sourceTitle": "🤯 Geography Facts That Sound Fake But Are 100% Real! #shorts #bigfacts #factfinder #maps",
+      "channel": "GeoGlobeFiles",
+      "topic": "Geography",
+      "title": "Geography Facts That Sound Fake But Are Real",
+      "desc": "A video sharing surprising but true geography facts.",
+      "durationSeconds": 58,
+      "publishedAt": "2026-10-29T18:24:22Z"
+    },
+    {
+      "id": "VpFGt25wffI",
+      "sourceTitle": "The World's Strangest and Smallest Countries!  #Geography #Facts #Countries #Shorts",
+      "channel": "Snappy Tales Hindi",
+      "topic": "Geography",
+      "title": "The World's Strangest and Smallest Countries",
+      "desc": "A short video about unusual and small countries.",
+      "durationSeconds": 50,
+      "publishedAt": "2026-08-29T14:48:37Z"
+    },
+    {
+      "id": "ORxKf1FN3ro",
+      "sourceTitle": "The real science of black holes",
+      "channel": "Veritasium",
+      "topic": "Science",
+      "title": "The Real Science of Black Holes",
+      "desc": "A concise explanation of black hole science.",
+      "durationSeconds": 58,
+      "publishedAt": "2024-10-16T15:05:39Z"
+    },
+    {
+      "id": "N3W3n3eIHBU",
+      "sourceTitle": "The Schrödinger's Cat  🤯        #physics #science #quantum #cat #facts #3d #animation #shorts #atom",
+      "channel": "Terra Mystica",
+      "topic": "Science",
+      "title": "The Schrödinger's Cat Explained",
+      "desc": "An animated explanation of the Schrödinger's Cat thought experiment.",
+      "durationSeconds": 31,
+      "publishedAt": "2025-03-15T13:42:09Z"
+    },
+    {
+      "id": "Aa1bKiZMM68",
+      "sourceTitle": "🧠 Human Brain FAQ! 🧠 #anatomy #organs #humanbody #humananatomy #brain #science #scienceteacher",
+      "channel": "Nancy Bullard (Mrs. B TV)",
+      "topic": "Science",
+      "title": "Human Brain FAQ",
+      "desc": "A brief overview of common questions about the human brain.",
+      "durationSeconds": 53,
+      "publishedAt": "2024-08-19T20:31:47Z"
+    },
+    {
+      "id": "Ey-5LxdnvSc",
+      "sourceTitle": "Largest and the Smallest Human Cell | Human Body 101| Human Body Facts #biologyexams4u #humanbody",
+      "channel": "biologyexams4u",
+      "topic": "Science",
+      "title": "Largest and Smallest Human Cells",
+      "desc": "A short video about human cell sizes.",
+      "durationSeconds": 13,
+      "publishedAt": "2023-09-03T10:20:14Z"
+    },
+    {
+      "id": "ZGTqeLWuszQ",
+      "sourceTitle": "Episode 1191: Mathematical superstar 🧐🔥#shorts # #education  #maths #mathematics #toanhoc #hschool",
+      "channel": "Toán Thầy Mạnh Hùng",
+      "topic": "Math",
+      "title": "Mathematical Superstar Episode 1191",
+      "desc": "A brief math-related educational video.",
+      "durationSeconds": 11,
+      "publishedAt": "2026-12-09T12:00:33Z"
+    },
+    {
+      "id": "C7DRPv6eFa4",
+      "sourceTitle": "What are the Six Math Essentials #mathematics #maths",
+      "channel": "Math Scribbles",
+      "topic": "Math",
+      "title": "What are the Six Math Essentials",
+      "desc": "An explanation of six essential math concepts.",
+      "durationSeconds": 72,
+      "publishedAt": "2026-11-15T23:44:32Z"
+    },
+    {
+      "id": "pSH9DVii1iM",
+      "sourceTitle": "Solving for x in x³ - 11 = 53 #Shorts #algebra #math #maths #mathematics #education #learn #learning",
+      "channel": "markiedoesmath",
+      "topic": "Math",
+      "title": "Solving for x in x³ - 11 = 53",
+      "desc": "A quick algebra problem solution.",
+      "durationSeconds": 16,
+      "publishedAt": "2022-03-25T03:00:30Z"
+    },
+    {
+      "id": "O86CweicQ6k",
+      "sourceTitle": "How to Make Multiplication Easy and Fun 😉 #math #multiplication #mathtrick",
+      "channel": "NikiMath",
+      "topic": "Math",
+      "title": "How to Make Multiplication Easy and Fun",
+      "desc": "A short video demonstrating a multiplication trick.",
+      "durationSeconds": 14,
+      "publishedAt": "2023-03-17T08:00:17Z"
+    },
+    {
+      "id": "6UZv64lI5hM",
+      "sourceTitle": "Basic Algebra | Basic Concept | #math #mathematics #mathstricks",
+      "channel": "Easy Maths By Ms. Maham",
+      "topic": "Math",
+      "title": "Basic Algebra Concept",
+      "desc": "A brief introduction to basic algebra.",
+      "durationSeconds": 17,
+      "publishedAt": "2024-03-08T17:08:20Z"
+    },
+    {
+      "id": "l1wHvPibOUo",
+      "sourceTitle": "Philosophy is better than self-help",
+      "channel": "Big Think",
+      "topic": "Philosophy",
+      "title": "Philosophy is Better Than Self-Help",
+      "desc": "A short video discussing the value of philosophy over self-help.",
+      "durationSeconds": 60,
+      "publishedAt": "2024-12-16T17:46:31Z"
+    },
+    {
+      "id": "26Po-X6shJg",
+      "sourceTitle": "1 Minute Wisdom - Lao Tzu (Taoist Philosophy)",
+      "channel": "LibraryGalaxy",
+      "topic": "Philosophy",
+      "title": "1 Minute Wisdom - Lao Tzu (Taoist Philosophy)",
+      "desc": "A brief presentation of Lao Tzu's Taoist philosophy.",
+      "durationSeconds": 61,
+      "publishedAt": "2023-04-18T20:54:57Z"
+    },
+    {
+      "id": "DJSxAllIVUk",
+      "sourceTitle": "The Story of Medusa | Greek Mythology Explained",
+      "channel": "Eras & Tales Unfolded",
+      "topic": "Mythology",
+      "title": "The Story of Medusa | Greek Mythology Explained",
+      "desc": "A short explanation of the Medusa myth.",
+      "durationSeconds": 58,
+      "publishedAt": "2023-11-06T21:30:00Z"
+    },
+    {
+      "id": "MZu5zVv_WyM",
+      "sourceTitle": "Aphrodite 101 ❤️ | Greeking Out: Minute Myths | Nat Geo Kids",
+      "channel": "Nat Geo Kids",
+      "topic": "Mythology",
+      "title": "Aphrodite 101 | Greek Mythology for Kids",
+      "desc": "An introduction to the Greek goddess Aphrodite.",
+      "durationSeconds": 79,
+      "publishedAt": "2025-11-28T14:00:39Z"
+    },
+    {
+      "id": "nKtqG9xu7EA",
+      "sourceTitle": "Meshtastic: A Messaging Network For The End Of The World",
+      "channel": "WIRED",
+      "topic": "Technology",
+      "title": "Meshtastic: Messaging Network for the End of the World",
+      "desc": "An explanation of the Meshtastic messaging network technology.",
+      "durationSeconds": 119,
+      "publishedAt": "2025-06-10T18:45:02Z"
+    },
     {
       "id": "jDXPft_v6L8",
       "sourceTitle": "The Carrot Myth Explained in 60 Seconds ⏱️ #shorts #education",
@@ -750,256 +1000,6 @@
       "desc": "Provides a brief explanation of inflation.",
       "durationSeconds": 70,
       "publishedAt": "2015-11-08T12:41:40Z"
-    },
-    {
-      "id": "5zxwCGzqg5Y",
-      "sourceTitle": "The Queen Who Was Pregnant 24 Times… #history",
-      "channel": "The History Girl",
-      "topic": "History",
-      "title": "The Queen Who Was Pregnant 24 Times",
-      "desc": "A short educational video about a historical queen's pregnancies.",
-      "durationSeconds": 24,
-      "publishedAt": "2026-10-08T21:28:29Z"
-    },
-    {
-      "id": "6JXtFK5w-ro",
-      "sourceTitle": "last 24 hours of hitler's life #shorts #shortvideo #facts #factsdaily #worldwar2 #history",
-      "channel": "Ansh Decodes",
-      "topic": "History",
-      "title": "Last 24 Hours of Hitler's Life",
-      "desc": "A short educational video covering the final day of Hitler's life.",
-      "durationSeconds": 54,
-      "publishedAt": "2024-10-04T12:20:14Z"
-    },
-    {
-      "id": "faaZ6cv6AD8",
-      "sourceTitle": "Why Were We Never Taught This History In School",
-      "channel": "Facts' Mine",
-      "topic": "History",
-      "title": "Why Were We Never Taught This History In School",
-      "desc": "A short educational video discussing lesser-known historical facts.",
-      "durationSeconds": 48,
-      "publishedAt": "2024-05-28T16:40:42Z"
-    },
-    {
-      "id": "F8-dtqVMH9Q",
-      "sourceTitle": "Shortest Wars in History😮",
-      "channel": "Glore",
-      "topic": "History",
-      "title": "Shortest Wars in History",
-      "desc": "A short educational video about brief wars in history.",
-      "durationSeconds": 40,
-      "publishedAt": "2025-03-26T19:59:01Z"
-    },
-    {
-      "id": "fSPywoLsJrk",
-      "sourceTitle": "Prehistoric Facts That Change How you See Earth 🌍🔥 #prehistoric #dinosaurs #unbelievable",
-      "channel": "Fossil Facts",
-      "topic": "History",
-      "title": "Prehistoric Facts That Change How You See Earth",
-      "desc": "A short educational video about surprising prehistoric facts.",
-      "durationSeconds": 34,
-      "publishedAt": "2025-06-11T14:30:26Z"
-    },
-    {
-      "id": "yVGdahfagPU",
-      "sourceTitle": "The weirdest deaths in history (Part 1)",
-      "channel": "Absolute History",
-      "topic": "History",
-      "title": "The Weirdest Deaths in History (Part 1)",
-      "desc": "A short educational video about unusual historical deaths.",
-      "durationSeconds": 75,
-      "publishedAt": "2025-07-01T21:01:10Z"
-    },
-    {
-      "id": "xH8QdOlyd1E",
-      "sourceTitle": "Who is the MOST EVIL Person in History? #history #animation",
-      "channel": "Historically",
-      "topic": "History",
-      "title": "Who is the Most Evil Person in History?",
-      "desc": "A short educational video exploring historical figures considered evil.",
-      "durationSeconds": 52,
-      "publishedAt": "2024-03-25T12:32:31Z"
-    },
-    {
-      "id": "x7-bLZlXirs",
-      "sourceTitle": "History की सबसे Rarest Pictures 😨 | Rarest Pictures In History | The Fact | #shorts #ytshorts",
-      "channel": "The Fact",
-      "topic": "History",
-      "title": "History's Rarest Pictures",
-      "desc": "A short educational video showing rare historical photographs.",
-      "durationSeconds": 59,
-      "publishedAt": "2024-03-01T17:06:26Z"
-    },
-    {
-      "id": "4yLPQI-KZko",
-      "sourceTitle": "WEIRD facts about the TUDOR times..PART 4 #history #historyfactsshorts #tudors #shorts ",
-      "channel": "Hidden Episodes",
-      "topic": "History",
-      "title": "Weird Facts About the Tudor Times, Part 4",
-      "desc": "A short educational video about unusual facts from Tudor history.",
-      "durationSeconds": 34,
-      "publishedAt": "2025-07-07T13:49:29Z"
-    },
-    {
-      "id": "z1SoRU-5G0s",
-      "sourceTitle": "The oldest thing in history #shorts #shortsvedio",
-      "channel": "AMAZING FACTS 24",
-      "topic": "History",
-      "title": "The Oldest Thing in History",
-      "desc": "A short educational video about the oldest known historical artifact or event.",
-      "durationSeconds": 39,
-      "publishedAt": "2025-10-23T15:29:31Z"
-    },
-    {
-      "id": "Ag1GPVsQy3U",
-      "sourceTitle": "Reality of OSHO | History Facts Day-36/75 #shorts",
-      "channel": "Fact's Clues",
-      "topic": "History",
-      "title": "Reality of OSHO | History Facts",
-      "desc": "A short educational video about the historical figure OSHO.",
-      "durationSeconds": 47,
-      "publishedAt": "2024-05-06T11:30:49Z"
-    },
-    {
-      "id": "chOZYtmloI4",
-      "sourceTitle": "Craziest Facts About Ancient Egypt #shorts #factsmine",
-      "channel": "Facts' Mine",
-      "topic": "History",
-      "title": "Craziest Facts About Ancient Egypt",
-      "desc": "A short educational video sharing surprising facts about Ancient Egypt.",
-      "durationSeconds": 54,
-      "publishedAt": "2023-02-19T16:52:19Z"
-    },
-    {
-      "id": "NwaOKQ3k4O0",
-      "sourceTitle": "The First Baseball!",
-      "channel": "Dexton Crutchfield ",
-      "topic": "Baseball",
-      "title": "The First Baseball",
-      "desc": "A short educational video about the origins of baseball.",
-      "durationSeconds": 37,
-      "publishedAt": "2025-09-08T16:45:10Z"
-    },
-    {
-      "id": "7jIp0I1e_fQ",
-      "sourceTitle": "The Dumbest Mistake in Baseball History (1908) #shorts",
-      "channel": "The Tenth Inning | Baseball's Strangest History",
-      "topic": "Baseball",
-      "title": "The Dumbest Mistake in Baseball History (1908)",
-      "desc": "A short educational video about a notable baseball error from 1908.",
-      "durationSeconds": 49,
-      "publishedAt": "2026-09-21T20:15:27Z"
-    },
-    {
-      "id": "3N2VVQkhdUU",
-      "sourceTitle": "What they didn't tell you about Babe Ruth #baseballhistory #legends #sports #shorts",
-      "channel": "LEGEND_STORIES",
-      "topic": "Baseball",
-      "title": "What They Didn't Tell You About Babe Ruth",
-      "desc": "A short educational video revealing lesser-known facts about Babe Ruth.",
-      "durationSeconds": 55,
-      "publishedAt": "2026-11-22T21:00:39Z"
-    },
-    {
-      "id": "Vnblc4jfJHU",
-      "sourceTitle": "How to win Chess in 3 moves!",
-      "channel": "Triple S Games",
-      "topic": "Chess",
-      "title": "How to Win Chess in 3 Moves",
-      "desc": "A short educational video teaching a quick chess winning strategy.",
-      "durationSeconds": 25,
-      "publishedAt": "2022-07-11T11:00:25Z"
-    },
-    {
-      "id": "1zw7V1o9K98",
-      "sourceTitle": "Magnus Carlsen EXPLAINS the BEST CHESS OPENING",
-      "channel": "Chess.com",
-      "topic": "Chess",
-      "title": "Magnus Carlsen Explains the Best Chess Opening",
-      "desc": "A short educational video featuring Magnus Carlsen discussing chess openings.",
-      "durationSeconds": 59,
-      "publishedAt": "2025-08-13T17:24:00Z"
-    },
-    {
-      "id": "QQ69f80QxHA",
-      "sourceTitle": "IMPORTANT Chess Tip",
-      "channel": "GothamChess",
-      "topic": "Chess",
-      "title": "Important Chess Tip",
-      "desc": "A short educational video offering a key chess tip.",
-      "durationSeconds": 41,
-      "publishedAt": "2022-12-22T23:30:04Z"
-    },
-    {
-      "id": "AXRLarjbSgM",
-      "sourceTitle": "Learn This EASY Chess Trap #chess #chesstraps #chessopening #chesstutorial #chesstricks",
-      "channel": "The Chess Guy",
-      "topic": "Chess",
-      "title": "Learn This Easy Chess Trap",
-      "desc": "A short educational video teaching a simple chess trap.",
-      "durationSeconds": 29,
-      "publishedAt": "2025-10-20T20:46:35Z"
-    },
-    {
-      "id": "xlAdS7uWhLA",
-      "sourceTitle": "What are Myths? Simple and Concise Explanation of Mythology",
-      "channel": "The Learning Depot",
-      "topic": "Mythology",
-      "title": "What Are Myths? Simple Explanation of Mythology",
-      "desc": "A short educational video explaining the concept of myths.",
-      "durationSeconds": 77,
-      "publishedAt": "2019-04-09T01:25:26Z"
-    },
-    {
-      "id": "PSGW_zWJkY0",
-      "sourceTitle": "What is a Myth?|  Myths Explained Simply | Low Stimulation Videos for Kids | Genre",
-      "channel": "ReadingPad",
-      "topic": "Mythology",
-      "title": "What is a Myth? Myths Explained Simply",
-      "desc": "A short educational video providing a simple explanation of myths.",
-      "durationSeconds": 81,
-      "publishedAt": "2024-12-15T00:00:16Z"
-    },
-    {
-      "id": "seHP1Bz6NPk",
-      "sourceTitle": "Athena 101 🛡️ | Greeking Out: Minute Myths | Nat Geo Kids",
-      "channel": "Nat Geo Kids",
-      "topic": "Mythology",
-      "title": "Athena 101 | Greeking Out: Minute Myths",
-      "desc": "A short educational video about the Greek goddess Athena.",
-      "durationSeconds": 81,
-      "publishedAt": "2025-10-03T13:01:49Z"
-    },
-    {
-      "id": "0bzYwhvx804",
-      "sourceTitle": "Zeus 101 ⚡️ | Greeking Out: Minute Myths | Nat Geo Kids",
-      "channel": "Nat Geo Kids",
-      "topic": "Mythology",
-      "title": "Zeus 101 | Greeking Out: Minute Myths",
-      "desc": "A short educational video about the Greek god Zeus.",
-      "durationSeconds": 98,
-      "publishedAt": "2025-09-26T16:13:04Z"
-    },
-    {
-      "id": "BD7rtEG8nYQ",
-      "sourceTitle": "Persephone 101 🌸 | Greeking Out: Minute Myths | Nat Geo Kids",
-      "channel": "Nat Geo Kids",
-      "topic": "Mythology",
-      "title": "Persephone 101 | Greeking Out: Minute Myths",
-      "desc": "A short educational video about the Greek goddess Persephone.",
-      "durationSeconds": 91,
-      "publishedAt": "2025-11-07T14:00:30Z"
-    },
-    {
-      "id": "GQlIlJxW538",
-      "sourceTitle": "Odysseus 101 🐴 | Greeking Out: Minute Myths | Nat Geo Kids",
-      "channel": "Nat Geo Kids",
-      "topic": "Mythology",
-      "title": "Odysseus 101 | Greeking Out: Minute Myths",
-      "desc": "A short educational video about the Greek hero Odysseus.",
-      "durationSeconds": 79,
-      "publishedAt": "2025-11-21T14:00:22Z"
     }
   ]
 }
