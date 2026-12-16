@@ -1,6 +1,256 @@
 {
-  "updatedAt": "2026-12-16T08:34:08.202239+00:00",
+  "updatedAt": "2026-12-16T21:04:21.271040+00:00",
   "videos": [
+    {
+      "id": "cto-q_SwxsQ",
+      "sourceTitle": "Crazy History Facts You Won’t Learn Anywhere Else #shorts #history",
+      "channel": "History Bypass",
+      "topic": "Technology",
+      "title": "Crazy History Facts You Won’t Learn Anywhere Else",
+      "desc": "A short educational video sharing unusual history facts.",
+      "durationSeconds": 54,
+      "publishedAt": "2023-06-30T04:25:04Z"
+    },
+    {
+      "id": "OuZrXdy5zWI",
+      "sourceTitle": "History Facts They Won’t Teach You In School! #history",
+      "channel": "Jabreel Sagas",
+      "topic": "History",
+      "title": "History Facts They Won’t Teach You In School",
+      "desc": "A short educational video presenting lesser-known history facts.",
+      "durationSeconds": 46,
+      "publishedAt": "2023-08-23T21:49:14Z"
+    },
+    {
+      "id": "HmDF7hyHV2Y",
+      "sourceTitle": "How did FRANCE keep their MASSIVE secret?? #shorts #4k #history #extra",
+      "channel": "Historically",
+      "topic": "History",
+      "title": "How did FRANCE keep their MASSIVE secret?",
+      "desc": "A short educational video exploring a historical secret related to France.",
+      "durationSeconds": 71,
+      "publishedAt": "2025-10-29T10:48:07Z"
+    },
+    {
+      "id": "s9FB4M3QodI",
+      "sourceTitle": "scary facts creep me out #shorts #history #viral",
+      "channel": "Histovar Lucis",
+      "topic": "History",
+      "title": "Scary Facts Creep Me Out",
+      "desc": "A short educational video sharing unsettling historical facts.",
+      "durationSeconds": 30,
+      "publishedAt": "2024-05-30T16:11:42Z"
+    },
+    {
+      "id": "O3hJpUjjlts",
+      "sourceTitle": "Holy Cow The Yankees Shortstop Played Navy Ball With Pee Wee Reese #ww2 #history #shorts",
+      "channel": "Military History Talks",
+      "topic": "History",
+      "title": "Yankees Shortstop Played Navy Ball With Pee Wee Reese",
+      "desc": "A short educational video about a WWII baseball story.",
+      "durationSeconds": 7,
+      "publishedAt": "2026-12-16T12:40:43Z"
+    },
+    {
+      "id": "y8nqZthQxts",
+      "sourceTitle": "The 60 Year Old Baseball Legend #shorts #shortsvideo #facts #history #trivia #mlbb #MLB",
+      "channel": "Cody Tucker",
+      "topic": "Baseball",
+      "title": "The 60 Year Old Baseball Legend",
+      "desc": "A short educational video about a notable baseball figure.",
+      "durationSeconds": 58,
+      "publishedAt": "2026-04-13T23:01:07Z"
+    },
+    {
+      "id": "cnqvvC73gWc",
+      "sourceTitle": "Negro League Baseball Was ACTUALLY Superior to MLB",
+      "channel": "Imagine That",
+      "topic": "Baseball",
+      "title": "Negro League Baseball Was ACTUALLY Superior to MLB",
+      "desc": "A short educational video discussing the quality of Negro League baseball.",
+      "durationSeconds": 69,
+      "publishedAt": "2026-04-19T05:01:50Z"
+    },
+    {
+      "id": "SRxecpfQ9VI",
+      "sourceTitle": "The MOST Clever Owner in Baseball History #shorts #shortsvideo #facts #history #trivia #interesting",
+      "channel": "Cody Tucker",
+      "topic": "Baseball",
+      "title": "The MOST Clever Owner in Baseball History",
+      "desc": "A short educational video about a notable baseball team owner.",
+      "durationSeconds": 41,
+      "publishedAt": "2026-03-09T23:00:39Z"
+    },
+    {
+      "id": "fd9plA7o6fo",
+      "sourceTitle": "The Greatest Catch in Baseball History",
+      "channel": "Daily Dose Of History Facts",
+      "topic": "Baseball",
+      "title": "The Greatest Catch in Baseball History",
+      "desc": "A short educational video highlighting a famous baseball catch.",
+      "durationSeconds": 10,
+      "publishedAt": "2026-11-14T09:00:34Z"
+    },
+    {
+      "id": "wTEQg7pye3Q",
+      "sourceTitle": "Weirdest Player in Professional Baseball #shorts #shortsvideo #facts #history #trivia #mlb #sports",
+      "channel": "Cody Tucker",
+      "topic": "Baseball",
+      "title": "Weirdest Player in Professional Baseball",
+      "desc": "A short educational video about an unusual baseball player.",
+      "durationSeconds": 67,
+      "publishedAt": "2025-07-23T23:01:02Z"
+    },
+    {
+      "id": "RPrfR5w5l0A",
+      "sourceTitle": "⚾ Baseball’s Origin Story Is NOT What You Think🤯#shorts #baseball #usa #canada #youtubeshorts",
+      "channel": "What If think",
+      "topic": "Baseball",
+      "title": "Baseball’s Origin Story Is NOT What You Think",
+      "desc": "A short educational video challenging common beliefs about baseball's origins.",
+      "durationSeconds": 57,
+      "publishedAt": "2026-10-29T22:00:32Z"
+    },
+    {
+      "id": "5xm1zXpobFw",
+      "sourceTitle": "Ranking the Smoothest Slide in Baseball ever made in History #baseball #shorts",
+      "channel": "WonderChaCha",
+      "topic": "Baseball",
+      "title": "Ranking the Smoothest Slide in Baseball Ever Made",
+      "desc": "A short educational video ranking notable baseball slides.",
+      "durationSeconds": 22,
+      "publishedAt": "2025-04-12T16:00:12Z"
+    },
+    {
+      "id": "jpqAZ7U5QB0",
+      "sourceTitle": "How Spalding Changed Baseball Forever ⚾ #shorts #business",
+      "channel": "PureBusiness",
+      "topic": "Baseball",
+      "title": "How Spalding Changed Baseball Forever",
+      "desc": "A short educational video about Spalding's impact on baseball.",
+      "durationSeconds": 67,
+      "publishedAt": "2026-11-29T15:57:01Z"
+    },
+    {
+      "id": "I3WZNkkJzfU",
+      "sourceTitle": "3 CRAZIEST Bats In MLB History",
+      "channel": "HitFlix",
+      "topic": "Baseball",
+      "title": "3 CRAZIEST Bats In MLB History",
+      "desc": "A short educational video showcasing unusual baseball bats.",
+      "durationSeconds": 59,
+      "publishedAt": "2024-06-13T23:41:56Z"
+    },
+    {
+      "id": "-XN6nqqlDvI",
+      "sourceTitle": "This Day in Baseball History ⚾️ May 16, 1954 #shorts #baseball #history #historyfacts #viral",
+      "channel": "Baseball Mafia",
+      "topic": "Baseball",
+      "title": "This Day in Baseball History: May 16, 1954",
+      "desc": "A short educational video about a historic baseball event.",
+      "durationSeconds": 16,
+      "publishedAt": "2023-05-16T12:00:00Z"
+    },
+    {
+      "id": "NwaOKQ3k4O0",
+      "sourceTitle": "The First Baseball!",
+      "channel": "Dexton Crutchfield ",
+      "topic": "Baseball",
+      "title": "The First Baseball!",
+      "desc": "A short educational video about the origins of the baseball.",
+      "durationSeconds": 37,
+      "publishedAt": "2025-09-08T16:45:10Z"
+    },
+    {
+      "id": "4TkJIDKoymY",
+      "sourceTitle": "The Insult that Became a Baseball Team #shorts #shortsvideo #mlb #mlbb #history #podcast #facts",
+      "channel": "Cody Tucker",
+      "topic": "Baseball",
+      "title": "The Insult that Became a Baseball Team",
+      "desc": "A short educational video about the origin of a baseball team's name.",
+      "durationSeconds": 56,
+      "publishedAt": "2023-11-01T23:00:05Z"
+    },
+    {
+      "id": "vxF_hF2ZwvY",
+      "sourceTitle": "The Entire History of Baseball",
+      "channel": "Mr Global Rankss",
+      "topic": "Baseball",
+      "title": "The Entire History of Baseball",
+      "desc": "A short educational video summarizing baseball's history.",
+      "durationSeconds": 45,
+      "publishedAt": "2026-10-24T22:52:53Z"
+    },
+    {
+      "id": "OVCNlOAC_0M",
+      "sourceTitle": "Amazing Facts About Babe Ruth #shorts #short #shortvideo #baseball #history #facts",
+      "channel": "History Guru",
+      "topic": "Baseball",
+      "title": "Amazing Facts About Babe Ruth",
+      "desc": "A short educational video sharing facts about Babe Ruth.",
+      "durationSeconds": 50,
+      "publishedAt": "2024-10-27T04:00:23Z"
+    },
+    {
+      "id": "WMXGoc5n2uM",
+      "sourceTitle": "Chess Tips for Beginners By R Praggnanandhaa | Raj Shamani #Shorts",
+      "channel": "Raj Shamani",
+      "topic": "Chess",
+      "title": "Chess Tips for Beginners By R Praggnanandhaa",
+      "desc": "A short educational video offering beginner chess tips.",
+      "durationSeconds": 44,
+      "publishedAt": "2025-08-11T14:30:33Z"
+    },
+    {
+      "id": "qJHUh9h-Q84",
+      "sourceTitle": "The Best Chess Opening For Beginners?",
+      "channel": "Chess.com",
+      "topic": "Chess",
+      "title": "The Best Chess Opening For Beginners?",
+      "desc": "A short educational video discussing beginner chess openings.",
+      "durationSeconds": 60,
+      "publishedAt": "2023-01-18T19:07:19Z"
+    },
+    {
+      "id": "xtV_qZ0kDXY",
+      "sourceTitle": "How to Win Chess in 3 Moves!! #shorts",
+      "channel": "Triple S Games",
+      "topic": "Chess",
+      "title": "How to Win Chess in 3 Moves",
+      "desc": "A short educational video demonstrating a quick chess win.",
+      "durationSeconds": 19,
+      "publishedAt": "2025-09-19T11:01:53Z"
+    },
+    {
+      "id": "iTR4OBr13bY",
+      "sourceTitle": "EASY Chess Opening",
+      "channel": "GothamChess",
+      "topic": "Chess",
+      "title": "EASY Chess Opening",
+      "desc": "A short educational video explaining a simple chess opening.",
+      "durationSeconds": 22,
+      "publishedAt": "2022-12-23T14:25:00Z"
+    },
+    {
+      "id": "Vnblc4jfJHU",
+      "sourceTitle": "How to win Chess in 3 moves!",
+      "channel": "Triple S Games",
+      "topic": "Chess",
+      "title": "How to Win Chess in 3 Moves!",
+      "desc": "A short educational video showing a fast chess victory.",
+      "durationSeconds": 25,
+      "publishedAt": "2022-07-11T11:00:25Z"
+    },
+    {
+      "id": "mbZIjNKlxuY",
+      "sourceTitle": "EASIEST CHESS OPENING",
+      "channel": "Anna Cramling",
+      "topic": "Chess",
+      "title": "EASIEST CHESS OPENING",
+      "desc": "A short educational video about an easy chess opening.",
+      "durationSeconds": 50,
+      "publishedAt": "2025-03-24T16:04:31Z"
+    },
     {
       "id": "XjgXTYirVEM",
       "sourceTitle": "How Dry Chemical Powder Fire Extinguisher Works 🔥 | Working Principle Explained in 3D ⚙️🔥",
@@ -750,256 +1000,6 @@
       "desc": "An explanation of the Meshtastic messaging network technology.",
       "durationSeconds": 119,
       "publishedAt": "2025-06-10T18:45:02Z"
-    },
-    {
-      "id": "jDXPft_v6L8",
-      "sourceTitle": "The Carrot Myth Explained in 60 Seconds ⏱️ #shorts #education",
-      "channel": "Day Zero Lab",
-      "topic": "Other",
-      "title": "The Carrot Myth Explained in 60 Seconds",
-      "desc": "A brief explanation debunking the carrot myth.",
-      "durationSeconds": 28,
-      "publishedAt": "2026-12-11T18:29:24Z"
-    },
-    {
-      "id": "Y9VT_e1MIr8",
-      "sourceTitle": "Newton Second Law Explained! #shorts #science #newton",
-      "channel": "7EStudy ☄️",
-      "topic": "Science",
-      "title": "Newton's Second Law Explained",
-      "desc": "A short explanation of Newton's Second Law of motion.",
-      "durationSeconds": 67,
-      "publishedAt": "2026-12-12T08:29:57Z"
-    },
-    {
-      "id": "JDjLGlr5_SU",
-      "sourceTitle": "Archimedes’ Principle 🔥 | Buoyant Force Explained #shorts",
-      "channel": "Mech Learning Lab",
-      "topic": "Science",
-      "title": "Archimedes’ Principle and Buoyant Force Explained",
-      "desc": "A concise explanation of Archimedes’ Principle and buoyant force.",
-      "durationSeconds": 50,
-      "publishedAt": "2026-12-12T04:10:43Z"
-    },
-    {
-      "id": "-1F_J1FI6DM",
-      "sourceTitle": "Wormhole Theory Explained 😲| #facts #shorts",
-      "channel": "Scienceverse",
-      "topic": "Science",
-      "title": "Wormhole Theory Explained",
-      "desc": "A brief overview of the wormhole theory.",
-      "durationSeconds": 52,
-      "publishedAt": "2025-08-25T12:01:38Z"
-    },
-    {
-      "id": "tduBZQHvF2o",
-      "sourceTitle": "Why Rats Are ALWAYS Used For Science EXPERIMENTS? FactTechz Short AMAZING FACTS Show #shorts",
-      "channel": "FactTechz",
-      "topic": "Science",
-      "title": "Why Rats Are Always Used for Science Experiments",
-      "desc": "An explanation of why rats are commonly used in scientific research.",
-      "durationSeconds": 59,
-      "publishedAt": "2024-12-18T14:38:02Z"
-    },
-    {
-      "id": "7nNoAaeZQoI",
-      "sourceTitle": "The SCARIEST Fact About SPACE #space #spacefacts #universe",
-      "channel": "AstroKobi",
-      "topic": "Science",
-      "title": "The Scariest Fact About Space",
-      "desc": "A short video presenting a frightening fact about space.",
-      "durationSeconds": 44,
-      "publishedAt": "2022-09-22T14:00:04Z"
-    },
-    {
-      "id": "hHYtYGh_QzA",
-      "sourceTitle": "Huge New Discovery About The Universe",
-      "channel": "Cleo Abram",
-      "topic": "Science",
-      "title": "Huge New Discovery About the Universe",
-      "desc": "A brief video about a recent significant discovery in astronomy.",
-      "durationSeconds": 60,
-      "publishedAt": "2023-07-07T14:59:13Z"
-    },
-    {
-      "id": "2OIn4bKiXts",
-      "sourceTitle": "Three wildly different historical eras that overlapped #history #art",
-      "channel": "History by Mae",
-      "topic": "History",
-      "title": "Three Wildly Different Historical Eras That Overlapped",
-      "desc": "A short video discussing overlapping historical eras.",
-      "durationSeconds": 13,
-      "publishedAt": "2025-07-12T12:05:47Z"
-    },
-    {
-      "id": "fcNziOxaboM",
-      "sourceTitle": "Hidden secrets about the Revolutionary War. #ninjasarebutterflies #podcast #history",
-      "channel": "Ninjas Are Butterflies ",
-      "topic": "History",
-      "title": "Hidden Secrets About the Revolutionary War",
-      "desc": "A brief video revealing lesser-known facts about the Revolutionary War.",
-      "durationSeconds": 59,
-      "publishedAt": "2024-07-26T00:05:07Z"
-    },
-    {
-      "id": "_DPW_4mtgxk",
-      "sourceTitle": "Historical Facts That Will Distort Your Perception Of Time🤯 #history #historical #historyfacts",
-      "channel": "curiousitygeek",
-      "topic": "History",
-      "title": "Historical Facts That Distort Your Perception of Time",
-      "desc": "A short video sharing surprising historical facts about time perception.",
-      "durationSeconds": 52,
-      "publishedAt": "2024-06-26T09:12:39Z"
-    },
-    {
-      "id": "YQWTW3TwueI",
-      "sourceTitle": "That must have been painful… #history #archaeology",
-      "channel": "History by Mae",
-      "topic": "History",
-      "title": "That Must Have Been Painful…",
-      "desc": "A brief video about a painful historical or archaeological fact.",
-      "durationSeconds": 17,
-      "publishedAt": "2024-08-13T12:56:29Z"
-    },
-    {
-      "id": "ZbT62jPfmFE",
-      "sourceTitle": "The story of the Danaides #history #art #painting",
-      "channel": "History by Mae",
-      "topic": "Mythology",
-      "title": "The Story of the Danaides",
-      "desc": "A short explanation of the mythological story of the Danaides.",
-      "durationSeconds": 17,
-      "publishedAt": "2024-09-08T13:59:49Z"
-    },
-    {
-      "id": "bNTcH8I9b14",
-      "sourceTitle": "The history of baseball",
-      "channel": "Sporty Facts",
-      "topic": "History",
-      "title": "The History of Baseball",
-      "desc": "A brief overview of baseball's history.",
-      "durationSeconds": 53,
-      "publishedAt": "2023-03-22T22:26:50Z"
-    },
-    {
-      "id": "xhD8WJDEixQ",
-      "sourceTitle": "Babe Ruth hits a home run in 1920 - Restored Footage",
-      "channel": "History Colored",
-      "topic": "Baseball",
-      "title": "Babe Ruth Hits a Home Run in 1920 - Restored Footage",
-      "desc": "Restored historical footage of Babe Ruth's 1920 home run.",
-      "durationSeconds": 12,
-      "publishedAt": "2024-07-19T23:05:01Z"
-    },
-    {
-      "id": "Cu3OzYbRJgY",
-      "sourceTitle": "The LONGEST Game in Baseball History #shorts #shortsvideo #facts #history #trivia #mlbb #baseball",
-      "channel": "Cody Tucker",
-      "topic": "Baseball",
-      "title": "The Longest Game in Baseball History",
-      "desc": "A short video about the longest baseball game ever played.",
-      "durationSeconds": 77,
-      "publishedAt": "2026-02-10T00:00:15Z"
-    },
-    {
-      "id": "8tBwjb2HOp8",
-      "sourceTitle": "Why Beginners Fall for This Every Time.  #chess #brilliant  #opening #viral #shorts",
-      "channel": "Winners Chess Academy",
-      "topic": "Chess",
-      "title": "Why Beginners Fall for This Every Time",
-      "desc": "A brief explanation of a common beginner chess mistake.",
-      "durationSeconds": 42,
-      "publishedAt": "2026-12-12T02:00:01Z"
-    },
-    {
-      "id": "Kor7ai1q6Vk",
-      "sourceTitle": "4 MOVE CHECKMATE: Best Chess Trap for Beginners (Wayward Queen)",
-      "channel": "Bobby BoJanglles",
-      "topic": "Chess",
-      "title": "4 Move Checkmate: Best Chess Trap for Beginners",
-      "desc": "A short tutorial on a quick chess checkmate trap for beginners.",
-      "durationSeconds": 30,
-      "publishedAt": "2022-03-06T20:51:32Z"
-    },
-    {
-      "id": "UrUnUtbFP54",
-      "sourceTitle": "How to Play Chess - Explained in A Minute #shorts",
-      "channel": "Chess Talk",
-      "topic": "Chess",
-      "title": "How to Play Chess - Explained in a Minute",
-      "desc": "A concise introduction to playing chess.",
-      "durationSeconds": 58,
-      "publishedAt": "2022-07-20T13:52:20Z"
-    },
-    {
-      "id": "uJ-5PD_su2M",
-      "sourceTitle": "Calculus Explained In 30 Seconds",
-      "channel": "CleereLearn",
-      "topic": "Math",
-      "title": "Calculus Explained in 30 Seconds",
-      "desc": "A brief explanation of calculus concepts.",
-      "durationSeconds": 45,
-      "publishedAt": "2024-10-29T15:35:28Z"
-    },
-    {
-      "id": "5E54PyNViZA",
-      "sourceTitle": "Understanding Calculus in One Minute... 🤯",
-      "channel": "JOCALUME",
-      "topic": "Math",
-      "title": "Understanding Calculus in One Minute",
-      "desc": "A short video explaining calculus in simple terms.",
-      "durationSeconds": 52,
-      "publishedAt": "2024-03-16T14:00:05Z"
-    },
-    {
-      "id": "AAAjcH0Fo24",
-      "sourceTitle": "Parts of a Circle in 1 Minute  #shorts #maths #geometry #students #circle #viral",
-      "channel": "MATHX_ai",
-      "topic": "Math",
-      "title": "Parts of a Circle in One Minute",
-      "desc": "A quick overview of the parts of a circle.",
-      "durationSeconds": 87,
-      "publishedAt": "2026-12-05T08:29:17Z"
-    },
-    {
-      "id": "ZdC2vjJnyhM",
-      "sourceTitle": "Top 5 Wild Geography Facts🤯",
-      "channel": "Glore",
-      "topic": "Geography",
-      "title": "Top 5 Wild Geography Facts",
-      "desc": "A short video sharing surprising geography facts.",
-      "durationSeconds": 40,
-      "publishedAt": "2025-01-29T20:26:44Z"
-    },
-    {
-      "id": "0764bef9Wfw",
-      "sourceTitle": "15 Geography Facts That Will Blow Your Mind!",
-      "channel": "GeoLoop",
-      "topic": "Geography",
-      "title": "15 Geography Facts That Will Blow Your Mind",
-      "desc": "A brief video presenting interesting geography facts.",
-      "durationSeconds": 74,
-      "publishedAt": "2026-11-10T07:17:12Z"
-    },
-    {
-      "id": "0wegV24-aUg",
-      "sourceTitle": "10 Things That You Didn't Know About the United States #geography #usa",
-      "channel": "Mr. Lee",
-      "topic": "Geography",
-      "title": "10 Things You Didn't Know About the United States",
-      "desc": "A short video revealing lesser-known facts about the USA.",
-      "durationSeconds": 60,
-      "publishedAt": "2024-04-04T00:51:24Z"
-    },
-    {
-      "id": "tT-BzWbyqkw",
-      "sourceTitle": "Why Nobody Can Cross Darien Gap 🤔 What's Wrong here? 🤯",
-      "channel": "Geo All Day",
-      "topic": "Geography",
-      "title": "Why Nobody Can Cross Darien Gap",
-      "desc": "An explanation of the challenges of crossing the Darien Gap.",
-      "durationSeconds": 60,
-      "publishedAt": "2024-09-09T18:43:13Z"
     }
   ]
 }
