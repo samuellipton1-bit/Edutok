@@ -1,6 +1,256 @@
 {
-  "updatedAt": "2026-12-17T13:04:12.838919+00:00",
+  "updatedAt": "2026-12-17T22:05:24.356211+00:00",
   "videos": [
+    {
+      "id": "V0ALvVPHz-8",
+      "sourceTitle": "5 Foods for Your Arteries — Meet the Tiny Cleanup Crew 🛠️ #Shorts #HeartHealth #Artery #Cholesterol",
+      "channel": "BeHealthy",
+      "topic": "Other",
+      "title": "5 Foods for Your Arteries — Meet the Tiny Cleanup Crew",
+      "desc": "A short educational video about foods beneficial for artery health.",
+      "durationSeconds": 31,
+      "publishedAt": "2026-10-10T08:30:13Z"
+    },
+    {
+      "id": "bXK1usikFac",
+      "sourceTitle": "🇬🇧 Big, Small, Tall, Short : Learn English opposites #kids #beginner #easy #vocabulary #fun",
+      "channel": "Kidi Fun",
+      "topic": "Other",
+      "title": "Big, Small, Tall, Short: Learn English Opposites",
+      "desc": "A short video teaching English opposite vocabulary for beginners.",
+      "durationSeconds": 20,
+      "publishedAt": "2026-11-23T15:00:58Z"
+    },
+    {
+      "id": "xmiF-VcoYQg",
+      "sourceTitle": "Car Steering System Explained | How Rack and Pinion Steering Works 🚗",
+      "channel": "SOME TIP",
+      "topic": "Other",
+      "title": "Car Steering System Explained: How Rack and Pinion Steering Works",
+      "desc": "A brief explanation of the rack and pinion steering mechanism in cars.",
+      "durationSeconds": 8,
+      "publishedAt": "2026-12-13T10:28:04Z"
+    },
+    {
+      "id": "qsrvyfYOBqA",
+      "sourceTitle": "MRI Brain Explained: Benefits, Risks, Side Effects & Safety | Medical Education#shorts #viral #hit",
+      "channel": "Aman Radiology Gallery ",
+      "topic": "Other",
+      "title": "MRI Brain Explained: Benefits, Risks, Side Effects & Safety",
+      "desc": "A short medical education video about MRI brain scans.",
+      "durationSeconds": 38,
+      "publishedAt": "2026-12-17T15:51:41Z"
+    },
+    {
+      "id": "ZFaCHLbTajs",
+      "sourceTitle": "The Parabola Family Explained | 5 Types of Parabolic Graphs #maths #parabola #graphs #quadratic",
+      "channel": "codematrixvishal",
+      "topic": "Other",
+      "title": "The Parabola Family Explained: 5 Types of Parabolic Graphs",
+      "desc": "A concise explanation of different types of parabolic graphs in math.",
+      "durationSeconds": 18,
+      "publishedAt": "2026-12-17T13:00:28Z"
+    },
+    {
+      "id": "_tphGVK-eJA",
+      "sourceTitle": "Interesting Science facts for students | Amazing facts about science in English | fun science facts",
+      "channel": "Science Sphere",
+      "topic": "Other",
+      "title": "Interesting Science Facts for Students",
+      "desc": "A brief video sharing fun and amazing science facts.",
+      "durationSeconds": 6,
+      "publishedAt": "2025-08-31T10:45:17Z"
+    },
+    {
+      "id": "Ey-5LxdnvSc",
+      "sourceTitle": "Largest and the Smallest Human Cell | Human Body 101| Human Body Facts #biologyexams4u #humanbody",
+      "channel": "biologyexams4u",
+      "topic": "Other",
+      "title": "Largest and Smallest Human Cell: Human Body Facts",
+      "desc": "A short educational video about human cell sizes.",
+      "durationSeconds": 13,
+      "publishedAt": "2023-09-03T10:20:14Z"
+    },
+    {
+      "id": "0jaIEdrTyQQ",
+      "sourceTitle": "Science Just Made Electricity Visible 😳⚡ #facts",
+      "channel": "Science With Theo",
+      "topic": "Other",
+      "title": "Science Just Made Electricity Visible",
+      "desc": "A short video presenting a fact about electricity visualization.",
+      "durationSeconds": 26,
+      "publishedAt": "2026-09-01T18:00:32Z"
+    },
+    {
+      "id": "Aa1bKiZMM68",
+      "sourceTitle": "🧠 Human Brain FAQ! 🧠 #anatomy #organs #humanbody #humananatomy #brain #science #scienceteacher",
+      "channel": "Nancy Bullard (Mrs. B TV)",
+      "topic": "Other",
+      "title": "Human Brain FAQ",
+      "desc": "A brief educational video answering common questions about the human brain.",
+      "durationSeconds": 53,
+      "publishedAt": "2024-08-19T20:31:47Z"
+    },
+    {
+      "id": "N3W3n3eIHBU",
+      "sourceTitle": "The Schrödinger's Cat  🤯        #physics #science #quantum #cat #facts #3d #animation #shorts #atom",
+      "channel": "Terra Mystica",
+      "topic": "Other",
+      "title": "The Oldest Wine In The World Would Gross You Out",
+      "desc": "A short history fact video about the oldest wine discovered.",
+      "durationSeconds": 31,
+      "publishedAt": "2025-03-15T13:42:09Z"
+    },
+    {
+      "id": "6JXtFK5w-ro",
+      "sourceTitle": "last 24 hours of hitler's life #shorts #shortvideo #facts #factsdaily #worldwar2 #history",
+      "channel": "Ansh Decodes",
+      "topic": "Other",
+      "title": "Last 24 Hours of Hitler's Life",
+      "desc": "A brief historical video about the final day of Adolf Hitler.",
+      "durationSeconds": 54,
+      "publishedAt": "2024-10-04T12:20:14Z"
+    },
+    {
+      "id": "3EQM3dF2nS8",
+      "sourceTitle": "10 Weird Facts About Cleopatra...",
+      "channel": "Hoodie Guy",
+      "topic": "Other",
+      "title": "10 Weird Facts About Cleopatra",
+      "desc": "A short video sharing unusual facts about Cleopatra.",
+      "durationSeconds": 74,
+      "publishedAt": "2026-03-07T18:48:12Z"
+    },
+    {
+      "id": "F8-dtqVMH9Q",
+      "sourceTitle": "Shortest Wars in History😮",
+      "channel": "Glore",
+      "topic": "Other",
+      "title": "Shortest Wars in History",
+      "desc": "A brief video about some of the shortest wars recorded in history.",
+      "durationSeconds": 40,
+      "publishedAt": "2025-03-26T19:59:01Z"
+    },
+    {
+      "id": "fSPywoLsJrk",
+      "sourceTitle": "Prehistoric Facts That Change How you See Earth 🌍🔥 #prehistoric #dinosaurs #unbelievable",
+      "channel": "Fossil Facts",
+      "topic": "Other",
+      "title": "Prehistoric Facts That Change How You See Earth",
+      "desc": "A short educational video about prehistoric Earth and dinosaurs.",
+      "durationSeconds": 34,
+      "publishedAt": "2025-06-11T14:30:26Z"
+    },
+    {
+      "id": "5zxwCGzqg5Y",
+      "sourceTitle": "The Queen Who Was Pregnant 24 Times… #history",
+      "channel": "The History Girl",
+      "topic": "Other",
+      "title": "The Queen Who Was Pregnant 24 Times",
+      "desc": "A brief historical video about a queen with many pregnancies.",
+      "durationSeconds": 24,
+      "publishedAt": "2026-10-08T21:28:29Z"
+    },
+    {
+      "id": "x7-bLZlXirs",
+      "sourceTitle": "History की सबसे Rarest Pictures 😨 | Rarest Pictures In History | The Fact | #shorts #ytshorts",
+      "channel": "The Fact",
+      "topic": "Other",
+      "title": "History's Rarest Pictures",
+      "desc": "A short video showcasing rare historical photographs.",
+      "durationSeconds": 59,
+      "publishedAt": "2024-03-01T17:06:26Z"
+    },
+    {
+      "id": "xH8QdOlyd1E",
+      "sourceTitle": "Who is the MOST EVIL Person in History? #history #animation",
+      "channel": "Historically",
+      "topic": "Other",
+      "title": "Who is the Most Evil Person in History?",
+      "desc": "A brief animated video discussing a historical figure considered evil.",
+      "durationSeconds": 52,
+      "publishedAt": "2024-03-25T12:32:31Z"
+    },
+    {
+      "id": "yVGdahfagPU",
+      "sourceTitle": "The weirdest deaths in history (Part 1)",
+      "channel": "Absolute History",
+      "topic": "Other",
+      "title": "The Weirdest Deaths in History (Part 1)",
+      "desc": "A short video about unusual historical deaths.",
+      "durationSeconds": 75,
+      "publishedAt": "2025-07-01T21:01:10Z"
+    },
+    {
+      "id": "4yLPQI-KZko",
+      "sourceTitle": "WEIRD facts about the TUDOR times..PART 4 #history #historyfactsshorts #tudors #shorts ",
+      "channel": "Hidden Episodes",
+      "topic": "Other",
+      "title": "Weird Facts About the Tudor Times (Part 4)",
+      "desc": "A brief video sharing unusual facts about the Tudor period.",
+      "durationSeconds": 34,
+      "publishedAt": "2025-07-07T13:49:29Z"
+    },
+    {
+      "id": "cU5RXkqsey0",
+      "sourceTitle": "Biggest Misconception Of Indian History CF-EP-1 | #shorts",
+      "channel": "Stay4ever",
+      "topic": "Other",
+      "title": "Biggest Misconception of Indian History",
+      "desc": "A short video addressing common misconceptions in Indian history.",
+      "durationSeconds": 48,
+      "publishedAt": "2025-07-07T11:34:42Z"
+    },
+    {
+      "id": "e95gViWLoNc",
+      "sourceTitle": "Why does India have 3 names? #history #facts",
+      "channel": "Remember This",
+      "topic": "Other",
+      "title": "Why Does India Have 3 Names?",
+      "desc": "A brief video explaining the reasons behind India's multiple names.",
+      "durationSeconds": 76,
+      "publishedAt": "2026-10-23T14:00:02Z"
+    },
+    {
+      "id": "pSH9DVii1iM",
+      "sourceTitle": "Solving for x in x³ - 11 = 53 #Shorts #algebra #math #maths #mathematics #education #learn #learning",
+      "channel": "markiedoesmath",
+      "topic": "Other",
+      "title": "Solving for x in x³ - 11 = 53",
+      "desc": "A short math video demonstrating how to solve a cubic equation.",
+      "durationSeconds": 16,
+      "publishedAt": "2022-03-25T03:00:30Z"
+    },
+    {
+      "id": "O86CweicQ6k",
+      "sourceTitle": "How to Make Multiplication Easy and Fun 😉 #math #multiplication #mathtrick",
+      "channel": "NikiMath",
+      "topic": "Other",
+      "title": "How to Make Multiplication Easy and Fun",
+      "desc": "A brief video sharing a trick to simplify multiplication.",
+      "durationSeconds": 14,
+      "publishedAt": "2023-03-17T08:00:17Z"
+    },
+    {
+      "id": "uJ-5PD_su2M",
+      "sourceTitle": "Calculus Explained In 30 Seconds",
+      "channel": "CleereLearn",
+      "topic": "Other",
+      "title": "Calculus Explained in 30 Seconds",
+      "desc": "A concise explanation of calculus concepts.",
+      "durationSeconds": 45,
+      "publishedAt": "2024-10-29T15:35:28Z"
+    },
+    {
+      "id": "pZmC2psuO_U",
+      "sourceTitle": "Geography Facts | भारत के नक्शे में श्रीलंका क्यों होता है ? Indian Geography |CrazyGkTrick #shorts",
+      "channel": "Crazy GkTrick",
+      "topic": "Other",
+      "title": "Geography Fact: Why Sri Lanka Appears on India's Map",
+      "desc": "A short geography video explaining a map feature involving India and Sri Lanka.",
+      "durationSeconds": 49,
+      "publishedAt": "2023-05-25T11:51:54Z"
+    },
     {
       "id": "BV0Tvp69VnY",
       "sourceTitle": "Top 10 Educational YouTube channels In the world. #top10 #education #shorts #viral #bestvideo",
@@ -750,256 +1000,6 @@
       "desc": "A short educational video about an easy chess opening.",
       "durationSeconds": 50,
       "publishedAt": "2025-03-24T16:04:31Z"
-    },
-    {
-      "id": "XjgXTYirVEM",
-      "sourceTitle": "How Dry Chemical Powder Fire Extinguisher Works 🔥 | Working Principle Explained in 3D ⚙️🔥",
-      "channel": "Engineering School ⚙️",
-      "topic": "Other",
-      "title": "How Dry Chemical Powder Fire Extinguisher Works",
-      "desc": "Explains the working principle of dry chemical powder fire extinguishers with 3D visuals.",
-      "durationSeconds": 8,
-      "publishedAt": "2026-12-16T07:50:12Z"
-    },
-    {
-      "id": "Fpf-NO_G67Q",
-      "sourceTitle": "Total Knee Replacement Surgery Explained in 40 Seconds! 🦿 #Shorts",
-      "channel": "Body Visual Hub",
-      "topic": "Other",
-      "title": "Total Knee Replacement Surgery Explained",
-      "desc": "A brief explanation of total knee replacement surgery.",
-      "durationSeconds": 40,
-      "publishedAt": "2026-12-14T00:45:34Z"
-    },
-    {
-      "id": "qvLO1tiy-BA",
-      "sourceTitle": "🤩 Understand BIG Feelings! 😄 Happy VS Sad 😭 with Blippi! #shorts",
-      "channel": "Blippi - Educational Videos for Kids",
-      "topic": "Other",
-      "title": "Understanding Big Feelings: Happy vs Sad with Blippi",
-      "desc": "A kids' educational video about recognizing and understanding big emotions.",
-      "durationSeconds": 50,
-      "publishedAt": "2025-09-05T11:01:41Z"
-    },
-    {
-      "id": "bYKTyvPbxcw",
-      "sourceTitle": "The Water Cycle for Kids 💦☀️🌧️ | Fun Educational Animation #Shorts",
-      "channel": "Kids Paradise",
-      "topic": "Other",
-      "title": "The Water Cycle for Kids",
-      "desc": "A fun animated explanation of the water cycle aimed at children.",
-      "durationSeconds": 11,
-      "publishedAt": "2026-09-26T05:45:02Z"
-    },
-    {
-      "id": "AnMuBpaMtms",
-      "sourceTitle": "Why Tardigrades Are Awesome",
-      "channel": "Cleo Abram",
-      "topic": "Other",
-      "title": "Why Tardigrades Are Awesome",
-      "desc": "An educational video highlighting interesting facts about tardigrades.",
-      "durationSeconds": 55,
-      "publishedAt": "2024-08-28T13:30:53Z"
-    },
-    {
-      "id": "XZTFCJn4C1E",
-      "sourceTitle": "What Is Ice? | Ice Facts | Science Facts | Science Facts For Kids | States of Matter Facts",
-      "channel": "LearningMole",
-      "topic": "Other",
-      "title": "What Is Ice? Science Facts for Kids",
-      "desc": "Explains ice and states of matter in a simple way for kids.",
-      "durationSeconds": 42,
-      "publishedAt": "2023-10-10T14:00:31Z"
-    },
-    {
-      "id": "FgQJlmLtWrk",
-      "sourceTitle": "Amazing Facts About the Heart & Cardiovascular System!",
-      "channel": "Institute of Human Anatomy",
-      "topic": "Other",
-      "title": "Amazing Facts About the Heart & Cardiovascular System",
-      "desc": "Shares interesting facts about the human heart and cardiovascular system.",
-      "durationSeconds": 43,
-      "publishedAt": "2023-11-20T16:54:20Z"
-    },
-    {
-      "id": "EC_wGGqxZCM",
-      "sourceTitle": "The two greatest mysteries in science #michiokaku",
-      "channel": "The Science Fact",
-      "topic": "Other",
-      "title": "The Two Greatest Mysteries in Science",
-      "desc": "Discusses two major scientific mysteries in a brief format.",
-      "durationSeconds": 38,
-      "publishedAt": "2023-11-16T15:40:02Z"
-    },
-    {
-      "id": "Xv-_c3WtY8M",
-      "sourceTitle": "Crazy Facts About Queen Cleopatra 🇪🇬 #history #shorts #cleopatra",
-      "channel": "History Hideout",
-      "topic": "History",
-      "title": "Crazy Facts About Queen Cleopatra",
-      "desc": "Presents intriguing historical facts about Queen Cleopatra.",
-      "durationSeconds": 45,
-      "publishedAt": "2023-05-29T15:35:00Z"
-    },
-    {
-      "id": "BmezElWWNU0",
-      "sourceTitle": "Facts That Will Mess With Your Perception Of Time #history #interesting #facts",
-      "channel": "1keaa History",
-      "topic": "History",
-      "title": "Facts That Will Mess With Your Perception Of Time",
-      "desc": "Shares surprising historical facts related to the perception of time.",
-      "durationSeconds": 55,
-      "publishedAt": "2024-06-25T14:41:58Z"
-    },
-    {
-      "id": "k9ObD8Aogsk",
-      "sourceTitle": "This Capital Used to Be Two Cities 🇭🇺🤯  #facts #history #animation #short  #geography #map #shorts",
-      "channel": "GeoFactGuy",
-      "topic": "Geography",
-      "title": "This Capital Used to Be Two Cities",
-      "desc": "Explains the history and geography of a capital city that was once two cities.",
-      "durationSeconds": 82,
-      "publishedAt": "2026-10-10T21:07:26Z"
-    },
-    {
-      "id": "chOZYtmloI4",
-      "sourceTitle": "Craziest Facts About Ancient Egypt #shorts #factsmine",
-      "channel": "Facts' Mine",
-      "topic": "History",
-      "title": "Craziest Facts About Ancient Egypt",
-      "desc": "Shares unusual and interesting facts about Ancient Egypt.",
-      "durationSeconds": 54,
-      "publishedAt": "2023-02-19T16:52:19Z"
-    },
-    {
-      "id": "1-STf356VHM",
-      "sourceTitle": "Top 5 Wild Geography Facts🤯",
-      "channel": "The Lost Legend",
-      "topic": "Geography",
-      "title": "Top 5 Wild Geography Facts",
-      "desc": "Presents five surprising geography facts.",
-      "durationSeconds": 45,
-      "publishedAt": "2026-06-26T18:37:29Z"
-    },
-    {
-      "id": "LWIKdWarTRk",
-      "sourceTitle": "5 Geography facts that Broke my brain... 😱🤔",
-      "channel": "Geo-Empire",
-      "topic": "Geography",
-      "title": "5 Geography Facts That Broke My Brain",
-      "desc": "Shares five geography facts that are surprising or counterintuitive.",
-      "durationSeconds": 59,
-      "publishedAt": "2026-08-26T17:36:40Z"
-    },
-    {
-      "id": "QZIaCjlnefs",
-      "sourceTitle": "Mind-Blowing Facts About the U.S. 🇺🇸 You Never Knew 🤯",
-      "channel": "GeoGlobeTales",
-      "topic": "Geography",
-      "title": "Mind-Blowing Facts About the U.S. You Never Knew",
-      "desc": "Presents surprising facts about the geography of the United States.",
-      "durationSeconds": 61,
-      "publishedAt": "2024-09-02T00:09:40Z"
-    },
-    {
-      "id": "Yo90I5pLnmk",
-      "sourceTitle": "5 Geography Facts That Sound FAKE (But Are True) 🌍🤯",
-      "channel": "world beyond maps ",
-      "topic": "Geography",
-      "title": "5 Geography Facts That Sound Fake But Are True",
-      "desc": "Shares five geography facts that seem unbelievable but are true.",
-      "durationSeconds": 42,
-      "publishedAt": "2026-12-10T16:21:16Z"
-    },
-    {
-      "id": "t1DECN9zS_8",
-      "sourceTitle": "Why Do Time Zones Look So Strange 🌍 How They Work 🕒",
-      "channel": "GeoGlobeTales",
-      "topic": "Geography",
-      "title": "Why Do Time Zones Look So Strange and How They Work",
-      "desc": "Explains the reasons behind the unusual shapes of time zones and how they function.",
-      "durationSeconds": 61,
-      "publishedAt": "2024-07-03T15:43:48Z"
-    },
-    {
-      "id": "pvfzsETlEjM",
-      "sourceTitle": "Earth's Secret 8th Continent 😱 (EXPLAINED)",
-      "channel": "Zack D. Films",
-      "topic": "Geography",
-      "title": "Earth's Secret 8th Continent Explained",
-      "desc": "Explains the concept of Earth's secret eighth continent.",
-      "durationSeconds": 27,
-      "publishedAt": "2022-10-07T14:30:11Z"
-    },
-    {
-      "id": "VslfnYJEwQw",
-      "sourceTitle": "Sigmund Freud Explained: Psychoanalysis Pioneer, Mind Theories & Psychological Impact",
-      "channel": "History Chronicles",
-      "topic": "Psychology",
-      "title": "Sigmund Freud Explained: Psychoanalysis Pioneer and Mind Theories",
-      "desc": "A brief overview of Sigmund Freud's contributions to psychoanalysis and psychology.",
-      "durationSeconds": 49,
-      "publishedAt": "2023-12-30T10:00:32Z"
-    },
-    {
-      "id": "7XoPJY-VM-A",
-      "sourceTitle": "Life Changing Tip From A Psychologist",
-      "channel": "Dr Julie",
-      "topic": "Psychology",
-      "title": "Life Changing Tip From A Psychologist",
-      "desc": "Shares a brief psychological tip aimed at improving life.",
-      "durationSeconds": 19,
-      "publishedAt": "2025-05-10T15:45:01Z"
-    },
-    {
-      "id": "cLD9Ld97AlY",
-      "sourceTitle": "What is Philosophy?",
-      "channel": "THE WHAT IS PROJECT",
-      "topic": "Philosophy",
-      "title": "What is Philosophy?",
-      "desc": "A concise explanation of the concept of philosophy.",
-      "durationSeconds": 58,
-      "publishedAt": "2023-04-09T09:24:14Z"
-    },
-    {
-      "id": "IMegHS0EvqQ",
-      "sourceTitle": "Medieval Philosophy EXPLAINED in 100 seconds",
-      "channel": "robertus",
-      "topic": "Philosophy",
-      "title": "Medieval Philosophy Explained in 100 Seconds",
-      "desc": "A short overview of medieval philosophy.",
-      "durationSeconds": 96,
-      "publishedAt": "2025-06-28T10:29:35Z"
-    },
-    {
-      "id": "asery3UeBj4",
-      "sourceTitle": "Ayn Rand - Her Philosophy in Two Minutes",
-      "channel": "Ayn Rand Institute",
-      "topic": "Philosophy",
-      "title": "Ayn Rand - Her Philosophy in Two Minutes",
-      "desc": "A brief summary of Ayn Rand's philosophy.",
-      "durationSeconds": 117,
-      "publishedAt": "2015-09-21T19:51:22Z"
-    },
-    {
-      "id": "xlAdS7uWhLA",
-      "sourceTitle": "What are Myths? Simple and Concise Explanation of Mythology",
-      "channel": "The Learning Depot",
-      "topic": "Mythology",
-      "title": "What are Myths? Simple and Concise Explanation",
-      "desc": "Explains the concept of myths in a simple and concise manner.",
-      "durationSeconds": 77,
-      "publishedAt": "2019-04-09T01:25:26Z"
-    },
-    {
-      "id": "PSGW_zWJkY0",
-      "sourceTitle": "What is a Myth?|  Myths Explained Simply | Low Stimulation Videos for Kids | Genre",
-      "channel": "ReadingPad",
-      "topic": "Mythology",
-      "title": "What is a Myth? Myths Explained Simply",
-      "desc": "A simple explanation of myths suitable for kids.",
-      "durationSeconds": 81,
-      "publishedAt": "2024-12-15T00:00:16Z"
     }
   ]
 }
