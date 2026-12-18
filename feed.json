@@ -1,6 +1,256 @@
 {
-  "updatedAt": "2026-12-18T05:22:48.791861+00:00",
+  "updatedAt": "2026-12-18T21:59:23.346063+00:00",
   "videos": [
+    {
+      "id": "J9IDdBjPq6U",
+      "sourceTitle": "Stop Making Article Mistakes! | A, An, The Explained #Shorts",
+      "channel": "MP Board Wallah",
+      "topic": "Other",
+      "title": "Stop Making Article Mistakes! A, An, The Explained",
+      "desc": "A short educational video explaining the use of English articles.",
+      "durationSeconds": 41,
+      "publishedAt": "2026-12-18T11:30:12Z"
+    },
+    {
+      "id": "SHq8LuYZzww",
+      "sourceTitle": "find next number #maths #ytshorts #mathstricks #education #shorts #maths",
+      "channel": "MATH STUDY",
+      "topic": "Other",
+      "title": "Find the Next Number Math Trick",
+      "desc": "A short educational video demonstrating a math number sequence trick.",
+      "durationSeconds": 14,
+      "publishedAt": "2026-12-17T16:28:38Z"
+    },
+    {
+      "id": "zDi47Y9B7vE",
+      "sourceTitle": "Surgery Before Birth? Open Fetal Surgery Explained | Himabindu Ma’am | UPSC #Shorts",
+      "channel": "Unacademy IAS: English",
+      "topic": "Other",
+      "title": "Open Fetal Surgery Explained",
+      "desc": "A short educational video explaining surgery performed before birth.",
+      "durationSeconds": 101,
+      "publishedAt": "2026-12-18T13:10:34Z"
+    },
+    {
+      "id": "e1j3dml5CVY",
+      "sourceTitle": "Do heavy things fall faster? 🪶 Free fall explained #physics #shorts",
+      "channel": "Learning with Mike",
+      "topic": "Science",
+      "title": "Do Heavy Things Fall Faster? Free Fall Explained",
+      "desc": "A short educational video explaining the physics of free fall.",
+      "durationSeconds": 100,
+      "publishedAt": "2026-12-18T20:00:24Z"
+    },
+    {
+      "id": "4yG26kbOcQI",
+      "sourceTitle": "Scientific Fact No. - 60 #shorts #ai #science #knowledge #facts",
+      "channel": "Al Hadi Basics ",
+      "topic": "Science",
+      "title": "Scientific Fact No. 60",
+      "desc": "A short educational video sharing a scientific fact.",
+      "durationSeconds": 22,
+      "publishedAt": "2026-11-14T13:44:16Z"
+    },
+    {
+      "id": "HYYQBU6fUR8",
+      "sourceTitle": "The Ice That Grows Underwater 😱  #trending #science #facts #shorts",
+      "channel": "3Apexion",
+      "topic": "Science",
+      "title": "The Ice That Grows Underwater",
+      "desc": "A short educational video about underwater ice formation.",
+      "durationSeconds": 26,
+      "publishedAt": "2026-12-04T01:52:49Z"
+    },
+    {
+      "id": "mh63Sz8dVmc",
+      "sourceTitle": "How Does Induction Heating Work? 😱🔥 | Amazing Science Facts #shorts #shortvideo",
+      "channel": "adhikaryinfoverse",
+      "topic": "Science",
+      "title": "How Does Induction Heating Work?",
+      "desc": "A short educational video explaining the science behind induction heating.",
+      "durationSeconds": 10,
+      "publishedAt": "2026-12-10T11:16:39Z"
+    },
+    {
+      "id": "cto-q_SwxsQ",
+      "sourceTitle": "Crazy History Facts You Won’t Learn Anywhere Else #shorts #history",
+      "channel": "History Bypass",
+      "topic": "History",
+      "title": "Crazy History Facts You Won’t Learn Anywhere Else",
+      "desc": "A short educational video sharing unusual history facts.",
+      "durationSeconds": 54,
+      "publishedAt": "2023-06-30T04:25:04Z"
+    },
+    {
+      "id": "OuZrXdy5zWI",
+      "sourceTitle": "History Facts They Won’t Teach You In School! #history",
+      "channel": "Jabreel Sagas",
+      "topic": "History",
+      "title": "History Facts They Won’t Teach You In School",
+      "desc": "A short educational video presenting lesser-known history facts.",
+      "durationSeconds": 46,
+      "publishedAt": "2023-08-23T21:49:14Z"
+    },
+    {
+      "id": "zFSkxbGRjtU",
+      "sourceTitle": "Why All Snipers HATE This Invention #history #facts",
+      "channel": "MORGAR | Human History",
+      "topic": "History",
+      "title": "Why All Snipers Hate This Invention",
+      "desc": "A short educational video about a historical invention affecting snipers.",
+      "durationSeconds": 8,
+      "publishedAt": "2026-09-09T17:28:41Z"
+    },
+    {
+      "id": "s9FB4M3QodI",
+      "sourceTitle": "scary facts creep me out #shorts #history #viral",
+      "channel": "Histovar Lucis",
+      "topic": "History",
+      "title": "Scary History Facts",
+      "desc": "A short educational video sharing unsettling historical facts.",
+      "durationSeconds": 30,
+      "publishedAt": "2024-05-30T16:11:42Z"
+    },
+    {
+      "id": "chOZYtmloI4",
+      "sourceTitle": "Craziest Facts About Ancient Egypt #shorts #factsmine",
+      "channel": "Facts' Mine",
+      "topic": "History",
+      "title": "Craziest Facts About Ancient Egypt",
+      "desc": "A short educational video about surprising facts from Ancient Egypt.",
+      "durationSeconds": 54,
+      "publishedAt": "2023-02-19T16:52:19Z"
+    },
+    {
+      "id": "oD1gwMyVV74",
+      "sourceTitle": "Power Of Mathematics",
+      "channel": "Fact2Fact",
+      "topic": "Other",
+      "title": "Power of Mathematics",
+      "desc": "A short educational video highlighting the importance of mathematics.",
+      "durationSeconds": 83,
+      "publishedAt": "2025-05-17T04:32:29Z"
+    },
+    {
+      "id": "_KY-Up86CVk",
+      "sourceTitle": "Math is EASY: Basic Calculus",
+      "channel": "Lingualin",
+      "topic": "Other",
+      "title": "Math is EASY: Basic Calculus",
+      "desc": "A short educational video introducing basic calculus concepts.",
+      "durationSeconds": 16,
+      "publishedAt": "2026-08-12T10:14:14Z"
+    },
+    {
+      "id": "aRTsJb2C3Zc",
+      "sourceTitle": "Why does 0! = 1? The math secret #math #maths #factorial",
+      "channel": "The Oddly Rational Pi",
+      "topic": "Other",
+      "title": "Why Does 0! = 1? The Math Secret",
+      "desc": "A short educational video explaining the factorial of zero.",
+      "durationSeconds": 38,
+      "publishedAt": "2026-12-08T04:41:04Z"
+    },
+    {
+      "id": "fkAESEp1ZiA",
+      "sourceTitle": "The Difference Between Asia’s Regions 🤯🌏 Middle East, South & Central Asia",
+      "channel": "GeoGlobeTales",
+      "topic": "Geography",
+      "title": "The Difference Between Asia’s Regions: Middle East, South & Central Asia",
+      "desc": "A short educational video explaining the distinctions between Asia's regions.",
+      "durationSeconds": 98,
+      "publishedAt": "2026-10-28T21:02:06Z"
+    },
+    {
+      "id": "k2CVfZePCdI",
+      "sourceTitle": "These Countries Are Separated by Just ONE Other Country! 🌍🤯#geography #map",
+      "channel": "1min Globe",
+      "topic": "Geography",
+      "title": "Countries Separated by Just One Other Country",
+      "desc": "A short educational video about countries geographically separated by a single country.",
+      "durationSeconds": 35,
+      "publishedAt": "2026-11-23T13:19:16Z"
+    },
+    {
+      "id": "dZXJnmhGd2k",
+      "sourceTitle": "Geography They Didn't Teach You In School",
+      "channel": "Vsauce",
+      "topic": "Geography",
+      "title": "Geography They Didn't Teach You In School",
+      "desc": "A short educational video presenting unusual geography facts.",
+      "durationSeconds": 61,
+      "publishedAt": "2024-11-12T02:15:28Z"
+    },
+    {
+      "id": "t1DECN9zS_8",
+      "sourceTitle": "Why Do Time Zones Look So Strange 🌍 How They Work 🕒",
+      "channel": "GeoGlobeTales",
+      "topic": "Geography",
+      "title": "Why Do Time Zones Look So Strange? How They Work",
+      "desc": "A short educational video explaining the structure and logic of time zones.",
+      "durationSeconds": 61,
+      "publishedAt": "2024-07-03T15:43:48Z"
+    },
+    {
+      "id": "VslfnYJEwQw",
+      "sourceTitle": "Sigmund Freud Explained: Psychoanalysis Pioneer, Mind Theories & Psychological Impact",
+      "channel": "History Chronicles",
+      "topic": "Psychology",
+      "title": "Sigmund Freud Explained: Psychoanalysis Pioneer and Mind Theories",
+      "desc": "A short educational video about Sigmund Freud's contributions to psychology.",
+      "durationSeconds": 49,
+      "publishedAt": "2023-12-30T10:00:32Z"
+    },
+    {
+      "id": "l8CVTxYpuzU",
+      "sourceTitle": "12 psychology facts about people #psychology",
+      "channel": "Dark manipulation",
+      "topic": "Psychology",
+      "title": "12 Psychology Facts About People",
+      "desc": "A short educational video sharing interesting psychology facts.",
+      "durationSeconds": 47,
+      "publishedAt": "2023-09-23T11:54:10Z"
+    },
+    {
+      "id": "7XoPJY-VM-A",
+      "sourceTitle": "Life Changing Tip From A Psychologist",
+      "channel": "Dr Julie",
+      "topic": "Psychology",
+      "title": "Life Changing Tip From A Psychologist",
+      "desc": "A short educational video offering a psychological tip for life improvement.",
+      "durationSeconds": 19,
+      "publishedAt": "2025-05-10T15:45:01Z"
+    },
+    {
+      "id": "kslY8zZS4Xc",
+      "sourceTitle": "First CRISPR Gene-Editing Medicine Approved!",
+      "channel": "Cleo Abram",
+      "topic": "Science",
+      "title": "First CRISPR Gene-Editing Medicine Approved",
+      "desc": "A short educational video about the approval of the first CRISPR gene-editing medicine.",
+      "durationSeconds": 59,
+      "publishedAt": "2023-12-10T17:24:16Z"
+    },
+    {
+      "id": "rWbZwFnI7dQ",
+      "sourceTitle": "Monkey Economics How Bank Work",
+      "channel": "Monkey Economics",
+      "topic": "Other",
+      "title": "Monkey Economics: How Banks Work",
+      "desc": "A short educational video explaining banking concepts through a monkey economics analogy.",
+      "durationSeconds": 49,
+      "publishedAt": "2025-04-28T15:12:38Z"
+    },
+    {
+      "id": "XgoBeh_z7Xk",
+      "sourceTitle": "PRINCIPLES OF ECONOMICS Explained Simply | Mankiw’s 10 Principles",
+      "channel": "ExplainIt! ",
+      "topic": "Other",
+      "title": "Principles of Economics Explained Simply: Mankiw’s 10 Principles",
+      "desc": "A short educational video summarizing Mankiw’s ten principles of economics.",
+      "durationSeconds": 103,
+      "publishedAt": "2026-09-27T11:00:08Z"
+    },
     {
       "id": "sMK-9_kpmI4",
       "sourceTitle": "How Does a Car Steering System Work? 🚗 | Steering Mechanism Explained #shorts",
@@ -750,256 +1000,6 @@
       "desc": "A short video explaining the concept of inflation.",
       "durationSeconds": 70,
       "publishedAt": "2015-11-08T12:41:40Z"
-    },
-    {
-      "id": "szsjtp5BQRQ",
-      "sourceTitle": "Why Must You Take Steps on a Spinning Ride? 😳 Physics Explained #shorts",
-      "channel": "VYAS EDIFICATION",
-      "topic": "Science",
-      "title": "Why Must You Take Steps on a Spinning Ride? Physics Explained",
-      "desc": "Explains the physics behind taking steps on a spinning ride.",
-      "durationSeconds": 11,
-      "publishedAt": "2026-12-16T14:25:32Z"
-    },
-    {
-      "id": "f8L5_Nro6WU",
-      "sourceTitle": "📏 CBSE Class 4 Maths | Measuring Length 🔥 Important Sums Explained! #Shorts",
-      "channel": "Trending Abi",
-      "topic": "Math",
-      "title": "CBSE Class 4 Maths: Measuring Length Important Sums Explained",
-      "desc": "Covers important math sums on measuring length for class 4 students.",
-      "durationSeconds": 37,
-      "publishedAt": "2026-12-17T04:55:51Z"
-    },
-    {
-      "id": "R4nkrW95lsM",
-      "sourceTitle": "Exhaust Smoke Colors Explained 💨 | What Do They Mean? | 3D Animation",
-      "channel": "SOME TIP",
-      "topic": "Science",
-      "title": "Exhaust Smoke Colors Explained: What Do They Mean?",
-      "desc": "Explains the meaning of different exhaust smoke colors using 3D animation.",
-      "durationSeconds": 9,
-      "publishedAt": "2026-12-16T09:14:12Z"
-    },
-    {
-      "id": "5PO-ZlmaORs",
-      "sourceTitle": "3 Science Facts You Didn't Need To Know",
-      "channel": "IFLScience",
-      "topic": "Science",
-      "title": "3 Science Facts You Didn't Need To Know",
-      "desc": "Presents three interesting science facts.",
-      "durationSeconds": 25,
-      "publishedAt": "2022-11-08T18:15:00Z"
-    },
-    {
-      "id": "jQ-3y_Y93qk",
-      "sourceTitle": "How Nature Inspired Science | Amazing Science Facts #shorts #education #physics",
-      "channel": "Sri Chaitanya Academy NEET",
-      "topic": "Science",
-      "title": "How Nature Inspired Science: Amazing Science Facts",
-      "desc": "Discusses how nature has inspired scientific discoveries.",
-      "durationSeconds": 21,
-      "publishedAt": "2025-08-27T06:30:21Z"
-    },
-    {
-      "id": "mBTEzBqSmZo",
-      "sourceTitle": "Amazing facts About Science ( You Don’t Know ) top amazing facts about science in english",
-      "channel": "SVKA LIFE EDUCATION ",
-      "topic": "Science",
-      "title": "Amazing Facts About Science You Don’t Know",
-      "desc": "Shares surprising and lesser-known science facts.",
-      "durationSeconds": 34,
-      "publishedAt": "2025-06-28T12:51:13Z"
-    },
-    {
-      "id": "9dMFxnpEkKc",
-      "sourceTitle": "Newton's Apple - Science Short",
-      "channel": "Sick Science!",
-      "topic": "Science",
-      "title": "Newton's Apple - Science Short",
-      "desc": "A brief explanation related to Newton's apple and gravity.",
-      "durationSeconds": 11,
-      "publishedAt": "2023-03-15T19:00:05Z"
-    },
-    {
-      "id": "6PaLnLxCAmQ",
-      "sourceTitle": "The Strongest Material in the universe? #sciencefacts #facts #science #shorts",
-      "channel": "Scienceverse",
-      "topic": "Science",
-      "title": "The Strongest Material in the Universe?",
-      "desc": "Explores what might be the strongest material in the universe.",
-      "durationSeconds": 31,
-      "publishedAt": "2024-10-05T12:02:21Z"
-    },
-    {
-      "id": "tduBZQHvF2o",
-      "sourceTitle": "Why Rats Are ALWAYS Used For Science EXPERIMENTS? FactTechz Short AMAZING FACTS Show #shorts",
-      "channel": "FactTechz",
-      "topic": "Science",
-      "title": "Why Rats Are Always Used For Science Experiments",
-      "desc": "Explains reasons why rats are commonly used in scientific experiments.",
-      "durationSeconds": 59,
-      "publishedAt": "2024-12-18T14:38:02Z"
-    },
-    {
-      "id": "-1F_J1FI6DM",
-      "sourceTitle": "Wormhole Theory Explained 😲| #facts #shorts",
-      "channel": "Scienceverse",
-      "topic": "Science",
-      "title": "Wormhole Theory Explained",
-      "desc": "Provides a brief explanation of wormhole theory.",
-      "durationSeconds": 52,
-      "publishedAt": "2025-08-25T12:01:38Z"
-    },
-    {
-      "id": "7nNoAaeZQoI",
-      "sourceTitle": "The SCARIEST Fact About SPACE #space #spacefacts #universe",
-      "channel": "AstroKobi",
-      "topic": "Science",
-      "title": "The Scariest Fact About Space",
-      "desc": "Shares a frightening fact about space.",
-      "durationSeconds": 44,
-      "publishedAt": "2022-09-22T14:00:04Z"
-    },
-    {
-      "id": "hHYtYGh_QzA",
-      "sourceTitle": "Huge New Discovery About The Universe",
-      "channel": "Cleo Abram",
-      "topic": "Science",
-      "title": "Huge New Discovery About The Universe",
-      "desc": "Discusses a recent significant discovery related to the universe.",
-      "durationSeconds": 60,
-      "publishedAt": "2023-07-07T14:59:13Z"
-    },
-    {
-      "id": "lAa1QccuXgk",
-      "sourceTitle": "Scientific Facts Mentioned in the Quran #Shorts",
-      "channel": "Ramsha Sultan",
-      "topic": "Science",
-      "title": "Scientific Facts Mentioned in the Quran",
-      "desc": "Highlights scientific facts referenced in the Quran.",
-      "durationSeconds": 31,
-      "publishedAt": "2021-05-31T14:07:38Z"
-    },
-    {
-      "id": "HVz6luFlsOg",
-      "sourceTitle": "History’s Timeline Doesn’t Make Sense?? #shorts #timeline #weird #history #interesting #ypr",
-      "channel": "Ryan Kelly Comedy",
-      "topic": "History",
-      "title": "History’s Timeline Doesn’t Make Sense?",
-      "desc": "Questions the coherence of historical timelines.",
-      "durationSeconds": 46,
-      "publishedAt": "2025-01-28T22:00:18Z"
-    },
-    {
-      "id": "fcNziOxaboM",
-      "sourceTitle": "Hidden secrets about the Revolutionary War. #ninjasarebutterflies #podcast #history",
-      "channel": "Ninjas Are Butterflies ",
-      "topic": "History",
-      "title": "Hidden Secrets About the Revolutionary War",
-      "desc": "Reveals lesser-known facts about the Revolutionary War.",
-      "durationSeconds": 59,
-      "publishedAt": "2024-07-26T00:05:07Z"
-    },
-    {
-      "id": "_DPW_4mtgxk",
-      "sourceTitle": "Historical Facts That Will Distort Your Perception Of Time🤯 #history #historical #historyfacts",
-      "channel": "curiousitygeek",
-      "topic": "History",
-      "title": "Historical Facts That Will Distort Your Perception Of Time",
-      "desc": "Shares historical facts that challenge common perceptions of time.",
-      "durationSeconds": 52,
-      "publishedAt": "2024-06-26T09:12:39Z"
-    },
-    {
-      "id": "ZbT62jPfmFE",
-      "sourceTitle": "The story of the Danaides #history #art #painting",
-      "channel": "History by Mae",
-      "topic": "Mythology",
-      "title": "The Story of the Danaides",
-      "desc": "Explores the mythological story of the Danaides.",
-      "durationSeconds": 17,
-      "publishedAt": "2024-09-08T13:59:49Z"
-    },
-    {
-      "id": "WtK76XM-RLw",
-      "sourceTitle": "Norse Mythology Explained in 60 Seconds! | Odin, Thor, Loki & Viking Legends",
-      "channel": "In Short",
-      "topic": "Mythology",
-      "title": "Norse Mythology Explained in 60 Seconds",
-      "desc": "Briefly explains key figures and legends in Norse mythology.",
-      "durationSeconds": 72,
-      "publishedAt": "2025-10-12T10:01:09Z"
-    },
-    {
-      "id": "Zj0MSG82dfs",
-      "sourceTitle": "Greek Mythology Explained In 60 Seconds! | Mythical Madness",
-      "channel": "Mythical Madness",
-      "topic": "Mythology",
-      "title": "Greek Mythology Explained In 60 Seconds",
-      "desc": "A quick overview of Greek mythology.",
-      "durationSeconds": 60,
-      "publishedAt": "2023-05-16T23:30:07Z"
-    },
-    {
-      "id": "256Z42hWKGA",
-      "sourceTitle": "The 10 Tallest Giants in Mythology — Then the Scale Breaks",
-      "channel": "Hushsy",
-      "topic": "Mythology",
-      "title": "The 10 Tallest Giants in Mythology",
-      "desc": "Lists and describes the tallest giants in various mythologies.",
-      "durationSeconds": 119,
-      "publishedAt": "2026-10-31T16:40:51Z"
-    },
-    {
-      "id": "GQlIlJxW538",
-      "sourceTitle": "Odysseus 101 🐴 | Greeking Out: Minute Myths | Nat Geo Kids",
-      "channel": "Nat Geo Kids",
-      "topic": "Mythology",
-      "title": "Odysseus 101: Minute Myths",
-      "desc": "Introduces the story of Odysseus from Greek mythology.",
-      "durationSeconds": 79,
-      "publishedAt": "2025-11-21T14:00:22Z"
-    },
-    {
-      "id": "Cu3OzYbRJgY",
-      "sourceTitle": "The LONGEST Game in Baseball History #shorts #shortsvideo #facts #history #trivia #mlbb #baseball",
-      "channel": "Cody Tucker",
-      "topic": "Baseball",
-      "title": "The Longest Game in Baseball History",
-      "desc": "Details about the longest game ever played in baseball.",
-      "durationSeconds": 77,
-      "publishedAt": "2026-02-10T00:00:15Z"
-    },
-    {
-      "id": "sHAj_PkLGjs",
-      "sourceTitle": "TOP 5 PITCHERS WITH THE MOST STRIKEOUTS #baseball #mlblb #mlb #viral #sports #moments #shorts",
-      "channel": "SPORT_TYCOON",
-      "topic": "Baseball",
-      "title": "Top 5 Pitchers With The Most Strikeouts",
-      "desc": "Ranks pitchers with the highest number of strikeouts.",
-      "durationSeconds": 78,
-      "publishedAt": "2026-12-14T18:06:40Z"
-    },
-    {
-      "id": "bNTcH8I9b14",
-      "sourceTitle": "The history of baseball",
-      "channel": "Sporty Facts",
-      "topic": "Baseball",
-      "title": "The History of Baseball",
-      "desc": "Provides a brief history of the sport of baseball.",
-      "durationSeconds": 53,
-      "publishedAt": "2023-03-22T22:26:50Z"
-    },
-    {
-      "id": "Kor7ai1q6Vk",
-      "sourceTitle": "4 MOVE CHECKMATE: Best Chess Trap for Beginners (Wayward Queen)",
-      "channel": "Bobby BoJanglles",
-      "topic": "Chess",
-      "title": "4 Move Checkmate: Best Chess Trap for Beginners",
-      "desc": "Demonstrates a quick chess trap leading to checkmate.",
-      "durationSeconds": 30,
-      "publishedAt": "2022-03-06T20:51:32Z"
     }
   ]
 }
