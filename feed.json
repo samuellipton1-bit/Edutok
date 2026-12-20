@@ -1,6 +1,256 @@
 {
-  "updatedAt": "2026-12-20T17:23:00.405246+00:00",
+  "updatedAt": "2026-12-20T21:37:31.040401+00:00",
   "videos": [
+    {
+      "id": "BV0Tvp69VnY",
+      "sourceTitle": "Top 10 Educational YouTube channels In the world. #top10 #education #shorts #viral #bestvideo",
+      "channel": "Top 10 Quicks ",
+      "topic": "Other",
+      "title": "Top 10 Educational YouTube Channels in the World",
+      "desc": "A brief overview of top educational YouTube channels worldwide.",
+      "durationSeconds": 38,
+      "publishedAt": "2025-06-17T14:15:01Z"
+    },
+    {
+      "id": "xFwiMZIttLQ",
+      "sourceTitle": "8 year old GENIUS doing a math question #shorts #homeschool #educational #kids",
+      "channel": "JonAyves TV",
+      "topic": "Other",
+      "title": "8-Year-Old Genius Solves a Math Question",
+      "desc": "A young child demonstrates solving a math problem.",
+      "durationSeconds": 24,
+      "publishedAt": "2023-04-09T02:00:22Z"
+    },
+    {
+      "id": "QWFBDK8Awv0",
+      "sourceTitle": "Color Sorting and Fruits for Toddlers | Educational Activities for Toddlers #shorts",
+      "channel": "Liza&Reni Kids TV",
+      "topic": "Other",
+      "title": "Color Sorting and Fruits for Toddlers",
+      "desc": "Educational activities teaching toddlers about colors and fruits.",
+      "durationSeconds": 31,
+      "publishedAt": "2023-11-05T12:08:45Z"
+    },
+    {
+      "id": "t1rIzTT9nJw",
+      "sourceTitle": "RCC Beam Size Calculation 😮 | Span vs Depth Explained! #Shorts",
+      "channel": "Shiv Garg ",
+      "topic": "Other",
+      "title": "RCC Beam Size Calculation: Span vs Depth Explained",
+      "desc": "A short explanation of calculating reinforced concrete beam sizes.",
+      "durationSeconds": 12,
+      "publishedAt": "2026-12-20T11:19:19Z"
+    },
+    {
+      "id": "PZUD_pwZUMI",
+      "sourceTitle": "Contact Inhibition & Metastasis Explained | Kavya Ma'am #shorts",
+      "channel": "Deeksha Karnataka",
+      "topic": "Other",
+      "title": "Contact Inhibition and Metastasis Explained",
+      "desc": "An explanation of biological concepts related to cell behavior and cancer.",
+      "durationSeconds": 111,
+      "publishedAt": "2026-12-20T13:30:29Z"
+    },
+    {
+      "id": "ORxKf1FN3ro",
+      "sourceTitle": "The real science of black holes",
+      "channel": "Veritasium",
+      "topic": "Other",
+      "title": "The Real Science of Black Holes",
+      "desc": "A concise explanation of black hole science.",
+      "durationSeconds": 58,
+      "publishedAt": "2024-10-16T15:05:39Z"
+    },
+    {
+      "id": "HVz6luFlsOg",
+      "sourceTitle": "History’s Timeline Doesn’t Make Sense?? #shorts #timeline #weird #history #interesting #ypr",
+      "channel": "Ryan Kelly Comedy",
+      "topic": "Other",
+      "title": "History’s Timeline Doesn’t Make Sense?",
+      "desc": "A brief discussion on inconsistencies in historical timelines.",
+      "durationSeconds": 46,
+      "publishedAt": "2025-01-28T22:00:18Z"
+    },
+    {
+      "id": "Ny-Bmx_T5kg",
+      "sourceTitle": "The Oldest Wine In The World Would Groos You Out #shorts #history #facts",
+      "channel": "History Explorer",
+      "topic": "Other",
+      "title": "The Oldest Wine in the World Would Gross You Out",
+      "desc": "A short fact about ancient wine history.",
+      "durationSeconds": 8,
+      "publishedAt": "2026-08-30T01:16:19Z"
+    },
+    {
+      "id": "yVGdahfagPU",
+      "sourceTitle": "The weirdest deaths in history (Part 1)",
+      "channel": "Absolute History",
+      "topic": "Other",
+      "title": "The Weirdest Deaths in History (Part 1)",
+      "desc": "A collection of unusual historical death facts.",
+      "durationSeconds": 75,
+      "publishedAt": "2025-07-01T21:01:10Z"
+    },
+    {
+      "id": "-QzjlrSwnt8",
+      "sourceTitle": "Top HistOry Facts That School Never Taught You",
+      "channel": "Facts' Mine",
+      "topic": "Other",
+      "title": "Top History Facts That School Never Taught You",
+      "desc": "Interesting historical facts often omitted from school curricula.",
+      "durationSeconds": 46,
+      "publishedAt": "2026-01-29T03:31:00Z"
+    },
+    {
+      "id": "seHP1Bz6NPk",
+      "sourceTitle": "Athena 101 🛡️ | Greeking Out: Minute Myths | Nat Geo Kids",
+      "channel": "Nat Geo Kids",
+      "topic": "Other",
+      "title": "Athena 101: Greek Mythology for Kids",
+      "desc": "A kid-friendly introduction to the Greek goddess Athena.",
+      "durationSeconds": 81,
+      "publishedAt": "2025-10-03T13:01:49Z"
+    },
+    {
+      "id": "0bzYwhvx804",
+      "sourceTitle": "Zeus 101 ⚡️ | Greeking Out: Minute Myths | Nat Geo Kids",
+      "channel": "Nat Geo Kids",
+      "topic": "Other",
+      "title": "Zeus 101: Greek Mythology for Kids",
+      "desc": "A brief introduction to the Greek god Zeus.",
+      "durationSeconds": 98,
+      "publishedAt": "2025-09-26T16:13:04Z"
+    },
+    {
+      "id": "sHcjQ7mAi3o",
+      "sourceTitle": "Miscellaneous Myths: Icarus",
+      "channel": "Overly Sarcastic Productions",
+      "topic": "Other",
+      "title": "Miscellaneous Myths: Icarus",
+      "desc": "A short explanation of the myth of Icarus.",
+      "durationSeconds": 100,
+      "publishedAt": "2016-07-02T01:47:03Z"
+    },
+    {
+      "id": "GQlIlJxW538",
+      "sourceTitle": "Odysseus 101 🐴 | Greeking Out: Minute Myths | Nat Geo Kids",
+      "channel": "Nat Geo Kids",
+      "topic": "Other",
+      "title": "Odysseus 101: Greek Mythology for Kids",
+      "desc": "A brief overview of the mythological figure Odysseus.",
+      "durationSeconds": 79,
+      "publishedAt": "2025-11-21T14:00:22Z"
+    },
+    {
+      "id": "wxb_h8l1-6E",
+      "sourceTitle": "The Only Goddess Who Could Wake Vishnu 🌙 #shorts #india #mythology #story #vishnu #trending #god",
+      "channel": "Astra Tales",
+      "topic": "Other",
+      "title": "The Only Goddess Who Could Wake Vishnu",
+      "desc": "A short story from Indian mythology about a goddess and Vishnu.",
+      "durationSeconds": 59,
+      "publishedAt": "2026-11-22T17:35:13Z"
+    },
+    {
+      "id": "VUD3hPimoxg",
+      "sourceTitle": "Heracles 101 💪 | Greeking Out: Minute Myths | Nat Geo Kids",
+      "channel": "Nat Geo Kids",
+      "topic": "Other",
+      "title": "Heracles 101: Greek Mythology for Kids",
+      "desc": "An introduction to the Greek hero Heracles.",
+      "durationSeconds": 89,
+      "publishedAt": "2025-10-10T13:01:05Z"
+    },
+    {
+      "id": "cnqvvC73gWc",
+      "sourceTitle": "Negro League Baseball Was ACTUALLY Superior to MLB",
+      "channel": "Imagine That",
+      "topic": "Baseball",
+      "title": "Negro League Baseball Was Actually Superior to MLB",
+      "desc": "A brief discussion on the quality of Negro League baseball compared to MLB.",
+      "durationSeconds": 69,
+      "publishedAt": "2026-04-19T05:01:50Z"
+    },
+    {
+      "id": "y8nqZthQxts",
+      "sourceTitle": "The 60 Year Old Baseball Legend #shorts #shortsvideo #facts #history #trivia #mlbb #MLB",
+      "channel": "Cody Tucker",
+      "topic": "Baseball",
+      "title": "The 60 Year Old Baseball Legend",
+      "desc": "A short fact about a notable older baseball player.",
+      "durationSeconds": 58,
+      "publishedAt": "2026-04-13T23:01:07Z"
+    },
+    {
+      "id": "xhD8WJDEixQ",
+      "sourceTitle": "Babe Ruth hits a home run in 1920 - Restored Footage",
+      "channel": "History Colored",
+      "topic": "Baseball",
+      "title": "Babe Ruth Hits a Home Run in 1920 - Restored Footage",
+      "desc": "Historical footage of Babe Ruth hitting a home run.",
+      "durationSeconds": 12,
+      "publishedAt": "2024-07-19T23:05:01Z"
+    },
+    {
+      "id": "fd9plA7o6fo",
+      "sourceTitle": "The Greatest Catch in Baseball History",
+      "channel": "Daily Dose Of History Facts",
+      "topic": "Baseball",
+      "title": "The Greatest Catch in Baseball History",
+      "desc": "A brief highlight of a famous baseball catch.",
+      "durationSeconds": 10,
+      "publishedAt": "2026-11-14T09:00:34Z"
+    },
+    {
+      "id": "aJ2lPy9p1eI",
+      "sourceTitle": "5 Baseball Legends Everyone Should Know! ⚾🔥 | MLB History #shorts",
+      "channel": "Stateside Blitz",
+      "topic": "Baseball",
+      "title": "5 Baseball Legends Everyone Should Know",
+      "desc": "A quick overview of five important baseball players.",
+      "durationSeconds": 13,
+      "publishedAt": "2026-12-19T15:00:44Z"
+    },
+    {
+      "id": "SRxecpfQ9VI",
+      "sourceTitle": "The MOST Clever Owner in Baseball History #shorts #shortsvideo #facts #history #trivia #interesting",
+      "channel": "Cody Tucker",
+      "topic": "Baseball",
+      "title": "The Most Clever Owner in Baseball History",
+      "desc": "A short story about a notable baseball team owner.",
+      "durationSeconds": 41,
+      "publishedAt": "2026-03-09T23:00:39Z"
+    },
+    {
+      "id": "LFZNcNVCYuQ",
+      "sourceTitle": "5 MOST LOYAL PLAYERS IN MLB HISTORY #baseball #mlblb #viral #mlb #sports #moments #shorts",
+      "channel": "SPORT_TYCOON",
+      "topic": "Baseball",
+      "title": "5 Most Loyal Players in MLB History",
+      "desc": "A brief look at loyal Major League Baseball players.",
+      "durationSeconds": 80,
+      "publishedAt": "2026-12-19T08:52:37Z"
+    },
+    {
+      "id": "dFw2kgNKf-k",
+      "sourceTitle": "Baseball Was Dying. Then One Man Swung.",
+      "channel": "Sportory",
+      "topic": "Baseball",
+      "title": "Baseball Was Dying. Then One Man Swung.",
+      "desc": "A short narrative about a pivotal moment in baseball history.",
+      "durationSeconds": 63,
+      "publishedAt": "2026-12-09T06:00:35Z"
+    },
+    {
+      "id": "Cu3OzYbRJgY",
+      "sourceTitle": "The LONGEST Game in Baseball History #shorts #shortsvideo #facts #history #trivia #mlbb #baseball",
+      "channel": "Cody Tucker",
+      "topic": "Baseball",
+      "title": "The Longest Game in Baseball History",
+      "desc": "A brief recount of the longest baseball game ever played.",
+      "durationSeconds": 77,
+      "publishedAt": "2026-02-10T00:00:15Z"
+    },
     {
       "id": "X-7WqX1YVZM",
       "sourceTitle": "Gradient Descent Explained in 60 Seconds #shorts #machinelearning #education",
@@ -750,256 +1000,6 @@
       "desc": "A short educational video explaining basic economic concepts for children.",
       "durationSeconds": 117,
       "publishedAt": "2025-03-19T06:08:46Z"
-    },
-    {
-      "id": "Vk6_CuC6A_E",
-      "sourceTitle": "Use of Prepositions - at, on & in 👨‍🏫 #english  #education #englishgrammar",
-      "channel": "English with Mohim",
-      "topic": "Other",
-      "title": "Use of Prepositions - at, on & in",
-      "desc": "A short educational video on English prepositions.",
-      "durationSeconds": 83,
-      "publishedAt": "2026-12-18T03:43:58Z"
-    },
-    {
-      "id": "k1m1cFE6TgE",
-      "sourceTitle": "The Sun, the Moon and the Earth rotation #educational #shorts #rotation",
-      "channel": "The Xplanator",
-      "topic": "Other",
-      "title": "The Sun, the Moon and the Earth rotation",
-      "desc": "A brief educational video about the rotation of the Sun, Moon, and Earth.",
-      "durationSeconds": 27,
-      "publishedAt": "2022-10-15T17:43:21Z"
-    },
-    {
-      "id": "0jaIEdrTyQQ",
-      "sourceTitle": "Science Just Made Electricity Visible 😳⚡ #facts",
-      "channel": "Science With Theo",
-      "topic": "Other",
-      "title": "Science Just Made Electricity Visible",
-      "desc": "A short video explaining a scientific fact about electricity.",
-      "durationSeconds": 26,
-      "publishedAt": "2026-09-01T18:00:32Z"
-    },
-    {
-      "id": "Aa1bKiZMM68",
-      "sourceTitle": "🧠 Human Brain FAQ! 🧠 #anatomy #organs #humanbody #humananatomy #brain #science #scienceteacher",
-      "channel": "Nancy Bullard (Mrs. B TV)",
-      "topic": "Other",
-      "title": "Human Brain FAQ",
-      "desc": "A short educational video about the human brain anatomy.",
-      "durationSeconds": 53,
-      "publishedAt": "2024-08-19T20:31:47Z"
-    },
-    {
-      "id": "N3W3n3eIHBU",
-      "sourceTitle": "The Schrödinger's Cat  🤯        #physics #science #quantum #cat #facts #3d #animation #shorts #atom",
-      "channel": "Terra Mystica",
-      "topic": "Other",
-      "title": "The Schrödinger's Cat",
-      "desc": "A short video explaining the Schrödinger's Cat thought experiment in quantum physics.",
-      "durationSeconds": 31,
-      "publishedAt": "2025-03-15T13:42:09Z"
-    },
-    {
-      "id": "5zxwCGzqg5Y",
-      "sourceTitle": "The Queen Who Was Pregnant 24 Times… #history",
-      "channel": "The History Girl",
-      "topic": "Other",
-      "title": "The Queen Who Was Pregnant 24 Times",
-      "desc": "A brief historical video about a queen with many pregnancies.",
-      "durationSeconds": 24,
-      "publishedAt": "2026-10-08T21:28:29Z"
-    },
-    {
-      "id": "F8-dtqVMH9Q",
-      "sourceTitle": "Shortest Wars in History😮",
-      "channel": "Glore",
-      "topic": "Other",
-      "title": "Shortest Wars in History",
-      "desc": "A short educational video about the shortest wars in history.",
-      "durationSeconds": 40,
-      "publishedAt": "2025-03-26T19:59:01Z"
-    },
-    {
-      "id": "fSPywoLsJrk",
-      "sourceTitle": "Prehistoric Facts That Change How you See Earth 🌍🔥 #prehistoric #dinosaurs #unbelievable",
-      "channel": "Fossil Facts",
-      "topic": "Other",
-      "title": "Prehistoric Facts That Change How you See Earth",
-      "desc": "A short video sharing surprising prehistoric facts about Earth.",
-      "durationSeconds": 34,
-      "publishedAt": "2025-06-11T14:30:26Z"
-    },
-    {
-      "id": "pSH9DVii1iM",
-      "sourceTitle": "Solving for x in x³ - 11 = 53 #Shorts #algebra #math #maths #mathematics #education #learn #learning",
-      "channel": "markiedoesmath",
-      "topic": "Other",
-      "title": "Solving for x in x³ - 11 = 53",
-      "desc": "A short math video demonstrating how to solve a cubic equation.",
-      "durationSeconds": 16,
-      "publishedAt": "2022-03-25T03:00:30Z"
-    },
-    {
-      "id": "uJ-5PD_su2M",
-      "sourceTitle": "Calculus Explained In 30 Seconds",
-      "channel": "CleereLearn",
-      "topic": "Other",
-      "title": "Calculus Explained In 30 Seconds",
-      "desc": "A brief educational video explaining calculus concepts.",
-      "durationSeconds": 45,
-      "publishedAt": "2024-10-29T15:35:28Z"
-    },
-    {
-      "id": "C7DRPv6eFa4",
-      "sourceTitle": "What are the Six Math Essentials #mathematics #maths",
-      "channel": "Math Scribbles",
-      "topic": "Other",
-      "title": "What are the Six Math Essentials",
-      "desc": "A short video outlining six essential math concepts.",
-      "durationSeconds": 72,
-      "publishedAt": "2026-11-15T23:44:32Z"
-    },
-    {
-      "id": "nr6aatMxNP0",
-      "sourceTitle": "Why Greenland's Geography is Fascinating",
-      "channel": "Uncovered ",
-      "topic": "Other",
-      "title": "Why Greenland's Geography is Fascinating",
-      "desc": "A short educational video about Greenland's unique geography.",
-      "durationSeconds": 27,
-      "publishedAt": "2023-07-12T10:30:23Z"
-    },
-    {
-      "id": "jf1jWdGuK_I",
-      "sourceTitle": "Why US has the BEST Geography???🇺🇲",
-      "channel": "Map Lad",
-      "topic": "Other",
-      "title": "Why US has the BEST Geography",
-      "desc": "A brief video discussing the geography of the United States.",
-      "durationSeconds": 25,
-      "publishedAt": "2023-07-30T16:17:32Z"
-    },
-    {
-      "id": "Yo90I5pLnmk",
-      "sourceTitle": "5 Geography Facts That Sound FAKE (But Are True) 🌍🤯",
-      "channel": "world beyond maps ",
-      "topic": "Other",
-      "title": "5 Geography Facts That Sound FAKE (But Are True)",
-      "desc": "A short video presenting surprising geography facts.",
-      "durationSeconds": 42,
-      "publishedAt": "2026-12-10T16:21:16Z"
-    },
-    {
-      "id": "tT-BzWbyqkw",
-      "sourceTitle": "Why Nobody Can Cross Darien Gap 🤔 What's Wrong here? 🤯",
-      "channel": "Geo All Day",
-      "topic": "Other",
-      "title": "Why Nobody Can Cross Darien Gap",
-      "desc": "A short educational video explaining challenges of crossing the Darien Gap.",
-      "durationSeconds": 60,
-      "publishedAt": "2024-09-09T18:43:13Z"
-    },
-    {
-      "id": "mB1U5W8nwTg",
-      "sourceTitle": "Why Chile Is So Long & So Thin 🇨🇱 🌶️ History of the Longest & Narrowest Country 🤯",
-      "channel": "GeoGlobeTales",
-      "topic": "Other",
-      "title": "Why Chile Is So Long & So Thin",
-      "desc": "A short video about the geography and history of Chile's shape.",
-      "durationSeconds": 81,
-      "publishedAt": "2026-03-19T15:03:56Z"
-    },
-    {
-      "id": "Cp1vckGejIE",
-      "sourceTitle": "How Does Wi-Fi Work The Invisible Technology Explained #short             #WiFi #Technology",
-      "channel": "Tech Nex Lab ",
-      "topic": "Other",
-      "title": "How Does Wi-Fi Work The Invisible Technology Explained",
-      "desc": "A short video explaining how Wi-Fi technology works.",
-      "durationSeconds": 47,
-      "publishedAt": "2026-11-20T23:00:24Z"
-    },
-    {
-      "id": "8KrRpYH5Wg8",
-      "sourceTitle": "Display Ports Explained",
-      "channel": "Linus Tech Tips",
-      "topic": "Other",
-      "title": "Display Ports Explained",
-      "desc": "A brief educational video explaining display ports technology.",
-      "durationSeconds": 71,
-      "publishedAt": "2026-12-04T19:08:33Z"
-    },
-    {
-      "id": "X6Ov5bo16wc",
-      "sourceTitle": "How microchips are made",
-      "channel": "Discoverling",
-      "topic": "Other",
-      "title": "How microchips are made",
-      "desc": "A short video explaining the manufacturing process of microchips.",
-      "durationSeconds": 56,
-      "publishedAt": "2024-11-03T00:08:23Z"
-    },
-    {
-      "id": "vqxPo7YbG8c",
-      "sourceTitle": "What is AI Technology ? / Short Definition of AI Technology #aitechnology #shorts",
-      "channel": "Learn Basic",
-      "topic": "Other",
-      "title": "What is AI Technology?",
-      "desc": "A short educational video defining AI technology.",
-      "durationSeconds": 28,
-      "publishedAt": "2025-08-31T11:13:08Z"
-    },
-    {
-      "id": "GqeRnxSuLFI",
-      "sourceTitle": "Supply and Demand Explained in One Minute",
-      "channel": "One Minute Economics",
-      "topic": "Other",
-      "title": "Supply and Demand Explained in One Minute",
-      "desc": "A brief video explaining the economic concept of supply and demand.",
-      "durationSeconds": 54,
-      "publishedAt": "2016-01-23T06:42:26Z"
-    },
-    {
-      "id": "beAvFHP4wDI",
-      "sourceTitle": "Inflation Explained in One Minute",
-      "channel": "One Minute Economics",
-      "topic": "Other",
-      "title": "Inflation Explained in One Minute",
-      "desc": "A short educational video explaining inflation.",
-      "durationSeconds": 70,
-      "publishedAt": "2015-11-08T12:41:40Z"
-    },
-    {
-      "id": "9TqJrvtt9ws",
-      "sourceTitle": "Moral Philosophy | Ethics Defined",
-      "channel": "McCombs School of Business",
-      "topic": "Other",
-      "title": "Moral Philosophy | Ethics Defined",
-      "desc": "A short video defining ethics in moral philosophy.",
-      "durationSeconds": 103,
-      "publishedAt": "2018-12-18T13:43:46Z"
-    },
-    {
-      "id": "IMegHS0EvqQ",
-      "sourceTitle": "Medieval Philosophy EXPLAINED in 100 seconds",
-      "channel": "robertus",
-      "topic": "Other",
-      "title": "Medieval Philosophy EXPLAINED in 100 seconds",
-      "desc": "A brief educational video about medieval philosophy.",
-      "durationSeconds": 96,
-      "publishedAt": "2025-06-28T10:29:35Z"
-    },
-    {
-      "id": "DJSxAllIVUk",
-      "sourceTitle": "The Story of Medusa | Greek Mythology Explained",
-      "channel": "Eras & Tales Unfolded",
-      "topic": "Other",
-      "title": "The Story of Medusa | Greek Mythology Explained",
-      "desc": "A short video explaining the Greek myth of Medusa.",
-      "durationSeconds": 58,
-      "publishedAt": "2023-11-06T21:30:00Z"
     }
   ]
 }
