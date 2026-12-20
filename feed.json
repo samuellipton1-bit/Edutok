@@ -1,6 +1,256 @@
 {
-  "updatedAt": "2026-12-19T17:04:51.305152+00:00",
+  "updatedAt": "2026-12-20T05:00:10.995723+00:00",
   "videos": [
+    {
+      "id": "V0ALvVPHz-8",
+      "sourceTitle": "5 Foods for Your Arteries — Meet the Tiny Cleanup Crew 🛠️ #Shorts #HeartHealth #Artery #Cholesterol",
+      "channel": "BeHealthy",
+      "topic": "Other",
+      "title": "5 Foods for Your Arteries — Meet the Tiny Cleanup Crew",
+      "desc": "A short educational video about foods beneficial for artery health.",
+      "durationSeconds": 31,
+      "publishedAt": "2026-10-10T08:30:13Z"
+    },
+    {
+      "id": "1YrA9akl96E",
+      "sourceTitle": "What Is Light? 💡 | Physics Explained in 50 Seconds! #shorts #physics #science #school #light #reels",
+      "channel": "LearnCrafters ",
+      "topic": "Other",
+      "title": "What Is Light? Physics Explained in 50 Seconds",
+      "desc": "A brief explanation of the concept of light in physics.",
+      "durationSeconds": 51,
+      "publishedAt": "2026-12-20T04:30:09Z"
+    },
+    {
+      "id": "bYKTyvPbxcw",
+      "sourceTitle": "The Water Cycle for Kids 💦☀️🌧️ | Fun Educational Animation #Shorts",
+      "channel": "Kids Paradise",
+      "topic": "Other",
+      "title": "The Water Cycle for Kids | Fun Educational Animation",
+      "desc": "An animated short explaining the water cycle for children.",
+      "durationSeconds": 11,
+      "publishedAt": "2026-09-26T05:45:02Z"
+    },
+    {
+      "id": "0eW7qgcZva0",
+      "sourceTitle": "Can You Explain It? Feynman Technique for Medical & NEET Students #shorts",
+      "channel": "Efficient Ethan ",
+      "topic": "Other",
+      "title": "Can You Explain It? Feynman Technique for Medical & NEET Students",
+      "desc": "A short video introducing the Feynman technique for learning.",
+      "durationSeconds": 46,
+      "publishedAt": "2026-12-20T01:30:38Z"
+    },
+    {
+      "id": "qvLO1tiy-BA",
+      "sourceTitle": "🤩 Understand BIG Feelings! 😄 Happy VS Sad 😭 with Blippi! #shorts",
+      "channel": "Blippi - Educational Videos for Kids",
+      "topic": "Other",
+      "title": "Understand BIG Feelings! Happy VS Sad with Blippi",
+      "desc": "A short educational video about recognizing and understanding emotions.",
+      "durationSeconds": 50,
+      "publishedAt": "2025-09-05T11:01:41Z"
+    },
+    {
+      "id": "AnMuBpaMtms",
+      "sourceTitle": "Why Tardigrades Are Awesome",
+      "channel": "Cleo Abram",
+      "topic": "Other",
+      "title": "Why Tardigrades Are Awesome",
+      "desc": "A brief video highlighting interesting facts about tardigrades.",
+      "durationSeconds": 55,
+      "publishedAt": "2024-08-28T13:30:53Z"
+    },
+    {
+      "id": "XZTFCJn4C1E",
+      "sourceTitle": "What Is Ice? | Ice Facts | Science Facts | Science Facts For Kids | States of Matter Facts",
+      "channel": "LearningMole",
+      "topic": "Other",
+      "title": "What Is Ice? Science Facts for Kids",
+      "desc": "A short educational video explaining ice and states of matter.",
+      "durationSeconds": 42,
+      "publishedAt": "2023-10-10T14:00:31Z"
+    },
+    {
+      "id": "FgQJlmLtWrk",
+      "sourceTitle": "Amazing Facts About the Heart & Cardiovascular System!",
+      "channel": "Institute of Human Anatomy",
+      "topic": "Other",
+      "title": "Amazing Facts About the Heart & Cardiovascular System",
+      "desc": "A brief video sharing interesting facts about the human heart.",
+      "durationSeconds": 43,
+      "publishedAt": "2023-11-20T16:54:20Z"
+    },
+    {
+      "id": "k9ObD8Aogsk",
+      "sourceTitle": "This Capital Used to Be Two Cities 🇭🇺🤯  #facts #history #animation #short  #geography #map #shorts",
+      "channel": "GeoFactGuy",
+      "topic": "Other",
+      "title": "This Capital Used to Be Two Cities",
+      "desc": "A short video about a capital city that was once two separate cities.",
+      "durationSeconds": 82,
+      "publishedAt": "2026-10-10T21:07:26Z"
+    },
+    {
+      "id": "Xv-_c3WtY8M",
+      "sourceTitle": "Crazy Facts About Queen Cleopatra 🇪🇬 #history #shorts #cleopatra",
+      "channel": "History Hideout",
+      "topic": "Other",
+      "title": "Crazy Facts About Queen Cleopatra",
+      "desc": "A brief video sharing interesting historical facts about Cleopatra.",
+      "durationSeconds": 45,
+      "publishedAt": "2023-05-29T15:35:00Z"
+    },
+    {
+      "id": "BmezElWWNU0",
+      "sourceTitle": "Facts That Will Mess With Your Perception Of Time #history #interesting #facts",
+      "channel": "1keaa History",
+      "topic": "Other",
+      "title": "Facts That Will Mess With Your Perception Of Time",
+      "desc": "A short video presenting intriguing facts about the perception of time.",
+      "durationSeconds": 55,
+      "publishedAt": "2024-06-25T14:41:58Z"
+    },
+    {
+      "id": "O86CweicQ6k",
+      "sourceTitle": "How to Make Multiplication Easy and Fun 😉 #math #multiplication #mathtrick",
+      "channel": "NikiMath",
+      "topic": "Other",
+      "title": "How to Make Multiplication Easy and Fun",
+      "desc": "A short math video demonstrating a trick to simplify multiplication.",
+      "durationSeconds": 14,
+      "publishedAt": "2023-03-17T08:00:17Z"
+    },
+    {
+      "id": "6UZv64lI5hM",
+      "sourceTitle": "Basic Algebra | Basic Concept | #math #mathematics #mathstricks",
+      "channel": "Easy Maths By Ms. Maham",
+      "topic": "Other",
+      "title": "Basic Algebra | Basic Concept",
+      "desc": "A brief introduction to basic algebra concepts.",
+      "durationSeconds": 17,
+      "publishedAt": "2024-03-08T17:08:20Z"
+    },
+    {
+      "id": "5E54PyNViZA",
+      "sourceTitle": "Understanding Calculus in One Minute... 🤯",
+      "channel": "JOCALUME",
+      "topic": "Other",
+      "title": "Understanding Calculus in One Minute",
+      "desc": "A short video explaining the basics of calculus.",
+      "durationSeconds": 52,
+      "publishedAt": "2024-03-16T14:00:05Z"
+    },
+    {
+      "id": "EPSiS9GR2Z0",
+      "sourceTitle": "You Won't Believe How Big These Islands Are #geography #facts #shorts",
+      "channel": "Hidden earth ",
+      "topic": "Other",
+      "title": "You Won't Believe How Big These Islands Are",
+      "desc": "A short geography video about the size of certain islands.",
+      "durationSeconds": 25,
+      "publishedAt": "2026-12-03T10:33:26Z"
+    },
+    {
+      "id": "BqV3efJP6xo",
+      "sourceTitle": "Interesting facts about Geography | Geography #parcham #sscgeography #geographyfacts",
+      "channel": "Parcham Classes",
+      "topic": "Other",
+      "title": "Interesting facts about Geography",
+      "desc": "A brief video sharing various geography facts.",
+      "durationSeconds": 48,
+      "publishedAt": "2024-04-26T12:30:06Z"
+    },
+    {
+      "id": "qXnE3XS-6RM",
+      "sourceTitle": "Country in Two Continents😮",
+      "channel": "Glore",
+      "topic": "Other",
+      "title": "Country in Two Continents",
+      "desc": "A short video explaining a country located in two continents.",
+      "durationSeconds": 45,
+      "publishedAt": "2025-08-18T20:48:21Z"
+    },
+    {
+      "id": "tyXaGLBWVI4",
+      "sourceTitle": "12 famous Psychologists and their Theories in psychology!",
+      "channel": "PsychTalks ",
+      "topic": "Other",
+      "title": "12 famous Psychologists and their Theories in psychology",
+      "desc": "A brief video listing notable psychologists and their theories.",
+      "durationSeconds": 6,
+      "publishedAt": "2025-08-07T07:07:22Z"
+    },
+    {
+      "id": "U3xK_rcZ-Zc",
+      "sourceTitle": "These machines are responsible for the world’s computer chips ⚙️ #trendingshorts #ai #data #tech",
+      "channel": "The Rundown AI",
+      "topic": "Other",
+      "title": "These machines are responsible for the world’s computer chips",
+      "desc": "A short video about machines involved in computer chip production.",
+      "durationSeconds": 85,
+      "publishedAt": "2025-06-19T16:20:56Z"
+    },
+    {
+      "id": "S5SIcZY26aI",
+      "sourceTitle": "Ejection Seat Engineering Explained!",
+      "channel": "BrainHook ",
+      "topic": "Other",
+      "title": "Ejection Seat Engineering Explained",
+      "desc": "A brief explanation of how ejection seats work.",
+      "durationSeconds": 18,
+      "publishedAt": "2025-10-17T15:24:02Z"
+    },
+    {
+      "id": "wfs6hUKJHHo",
+      "sourceTitle": "How Car Tires and Brakes Evolved Over Time! #engineering #science #fun #shorts #entertainment",
+      "channel": "ShockyBytes",
+      "topic": "Other",
+      "title": "How Car Tires and Brakes Evolved Over Time",
+      "desc": "A short video about the evolution of car tires and brakes.",
+      "durationSeconds": 57,
+      "publishedAt": "2026-12-19T09:06:42Z"
+    },
+    {
+      "id": "DOgT8yzX9uk",
+      "sourceTitle": "What is 5G Technology ? Short Definition of 5G Technology with Example #5gtechnology #shorts",
+      "channel": "DigiHelp IT Services LLP",
+      "topic": "Other",
+      "title": "What is 5G Technology? Short Definition with Example",
+      "desc": "A brief explanation of 5G technology.",
+      "durationSeconds": 21,
+      "publishedAt": "2025-09-09T06:52:37Z"
+    },
+    {
+      "id": "MDtAgWRbj58",
+      "sourceTitle": "How VTEC Works (In 60 Seconds)",
+      "channel": "Engineering Explained",
+      "topic": "Other",
+      "title": "How VTEC Works (In 60 Seconds)",
+      "desc": "A short video explaining the VTEC engine technology.",
+      "durationSeconds": 57,
+      "publishedAt": "2022-10-21T14:00:09Z"
+    },
+    {
+      "id": "HQ-Kg_xgdhE",
+      "sourceTitle": "What is inflation? Economics explained",
+      "channel": "The Guardian",
+      "topic": "Other",
+      "title": "What is inflation? Economics explained",
+      "desc": "A brief explanation of inflation in economics.",
+      "durationSeconds": 112,
+      "publishedAt": "2015-12-15T11:02:36Z"
+    },
+    {
+      "id": "feZSqm7cZtQ",
+      "sourceTitle": "What is Economy for Kids? How Money Works! Economics Made Simple 🌍💰",
+      "channel": "Kids_Finance_English",
+      "topic": "Other",
+      "title": "What is Economy for Kids? How Money Works!",
+      "desc": "A short educational video explaining basic economic concepts for children.",
+      "durationSeconds": 117,
+      "publishedAt": "2025-03-19T06:08:46Z"
+    },
     {
       "id": "Vk6_CuC6A_E",
       "sourceTitle": "Use of Prepositions - at, on & in 👨‍🏫 #english  #education #englishgrammar",
@@ -750,256 +1000,6 @@
       "desc": "A short video explaining the significance of different USB cable colors.",
       "durationSeconds": 55,
       "publishedAt": "2026-11-11T16:13:16Z"
-    },
-    {
-      "id": "J9IDdBjPq6U",
-      "sourceTitle": "Stop Making Article Mistakes! | A, An, The Explained #Shorts",
-      "channel": "MP Board Wallah",
-      "topic": "Other",
-      "title": "Stop Making Article Mistakes! A, An, The Explained",
-      "desc": "A short educational video explaining the use of English articles.",
-      "durationSeconds": 41,
-      "publishedAt": "2026-12-18T11:30:12Z"
-    },
-    {
-      "id": "SHq8LuYZzww",
-      "sourceTitle": "find next number #maths #ytshorts #mathstricks #education #shorts #maths",
-      "channel": "MATH STUDY",
-      "topic": "Other",
-      "title": "Find the Next Number Math Trick",
-      "desc": "A short educational video demonstrating a math number sequence trick.",
-      "durationSeconds": 14,
-      "publishedAt": "2026-12-17T16:28:38Z"
-    },
-    {
-      "id": "zDi47Y9B7vE",
-      "sourceTitle": "Surgery Before Birth? Open Fetal Surgery Explained | Himabindu Ma’am | UPSC #Shorts",
-      "channel": "Unacademy IAS: English",
-      "topic": "Other",
-      "title": "Open Fetal Surgery Explained",
-      "desc": "A short educational video explaining surgery performed before birth.",
-      "durationSeconds": 101,
-      "publishedAt": "2026-12-18T13:10:34Z"
-    },
-    {
-      "id": "e1j3dml5CVY",
-      "sourceTitle": "Do heavy things fall faster? 🪶 Free fall explained #physics #shorts",
-      "channel": "Learning with Mike",
-      "topic": "Science",
-      "title": "Do Heavy Things Fall Faster? Free Fall Explained",
-      "desc": "A short educational video explaining the physics of free fall.",
-      "durationSeconds": 100,
-      "publishedAt": "2026-12-18T20:00:24Z"
-    },
-    {
-      "id": "4yG26kbOcQI",
-      "sourceTitle": "Scientific Fact No. - 60 #shorts #ai #science #knowledge #facts",
-      "channel": "Al Hadi Basics ",
-      "topic": "Science",
-      "title": "Scientific Fact No. 60",
-      "desc": "A short educational video sharing a scientific fact.",
-      "durationSeconds": 22,
-      "publishedAt": "2026-11-14T13:44:16Z"
-    },
-    {
-      "id": "HYYQBU6fUR8",
-      "sourceTitle": "The Ice That Grows Underwater 😱  #trending #science #facts #shorts",
-      "channel": "3Apexion",
-      "topic": "Science",
-      "title": "The Ice That Grows Underwater",
-      "desc": "A short educational video about underwater ice formation.",
-      "durationSeconds": 26,
-      "publishedAt": "2026-12-04T01:52:49Z"
-    },
-    {
-      "id": "mh63Sz8dVmc",
-      "sourceTitle": "How Does Induction Heating Work? 😱🔥 | Amazing Science Facts #shorts #shortvideo",
-      "channel": "adhikaryinfoverse",
-      "topic": "Science",
-      "title": "How Does Induction Heating Work?",
-      "desc": "A short educational video explaining the science behind induction heating.",
-      "durationSeconds": 10,
-      "publishedAt": "2026-12-10T11:16:39Z"
-    },
-    {
-      "id": "cto-q_SwxsQ",
-      "sourceTitle": "Crazy History Facts You Won’t Learn Anywhere Else #shorts #history",
-      "channel": "History Bypass",
-      "topic": "History",
-      "title": "Crazy History Facts You Won’t Learn Anywhere Else",
-      "desc": "A short educational video sharing unusual history facts.",
-      "durationSeconds": 54,
-      "publishedAt": "2023-06-30T04:25:04Z"
-    },
-    {
-      "id": "OuZrXdy5zWI",
-      "sourceTitle": "History Facts They Won’t Teach You In School! #history",
-      "channel": "Jabreel Sagas",
-      "topic": "History",
-      "title": "History Facts They Won’t Teach You In School",
-      "desc": "A short educational video presenting lesser-known history facts.",
-      "durationSeconds": 46,
-      "publishedAt": "2023-08-23T21:49:14Z"
-    },
-    {
-      "id": "zFSkxbGRjtU",
-      "sourceTitle": "Why All Snipers HATE This Invention #history #facts",
-      "channel": "MORGAR | Human History",
-      "topic": "History",
-      "title": "Why All Snipers Hate This Invention",
-      "desc": "A short educational video about a historical invention affecting snipers.",
-      "durationSeconds": 8,
-      "publishedAt": "2026-09-09T17:28:41Z"
-    },
-    {
-      "id": "s9FB4M3QodI",
-      "sourceTitle": "scary facts creep me out #shorts #history #viral",
-      "channel": "Histovar Lucis",
-      "topic": "History",
-      "title": "Scary History Facts",
-      "desc": "A short educational video sharing unsettling historical facts.",
-      "durationSeconds": 30,
-      "publishedAt": "2024-05-30T16:11:42Z"
-    },
-    {
-      "id": "chOZYtmloI4",
-      "sourceTitle": "Craziest Facts About Ancient Egypt #shorts #factsmine",
-      "channel": "Facts' Mine",
-      "topic": "History",
-      "title": "Craziest Facts About Ancient Egypt",
-      "desc": "A short educational video about surprising facts from Ancient Egypt.",
-      "durationSeconds": 54,
-      "publishedAt": "2023-02-19T16:52:19Z"
-    },
-    {
-      "id": "oD1gwMyVV74",
-      "sourceTitle": "Power Of Mathematics",
-      "channel": "Fact2Fact",
-      "topic": "Other",
-      "title": "Power of Mathematics",
-      "desc": "A short educational video highlighting the importance of mathematics.",
-      "durationSeconds": 83,
-      "publishedAt": "2025-05-17T04:32:29Z"
-    },
-    {
-      "id": "_KY-Up86CVk",
-      "sourceTitle": "Math is EASY: Basic Calculus",
-      "channel": "Lingualin",
-      "topic": "Other",
-      "title": "Math is EASY: Basic Calculus",
-      "desc": "A short educational video introducing basic calculus concepts.",
-      "durationSeconds": 16,
-      "publishedAt": "2026-08-12T10:14:14Z"
-    },
-    {
-      "id": "aRTsJb2C3Zc",
-      "sourceTitle": "Why does 0! = 1? The math secret #math #maths #factorial",
-      "channel": "The Oddly Rational Pi",
-      "topic": "Other",
-      "title": "Why Does 0! = 1? The Math Secret",
-      "desc": "A short educational video explaining the factorial of zero.",
-      "durationSeconds": 38,
-      "publishedAt": "2026-12-08T04:41:04Z"
-    },
-    {
-      "id": "fkAESEp1ZiA",
-      "sourceTitle": "The Difference Between Asia’s Regions 🤯🌏 Middle East, South & Central Asia",
-      "channel": "GeoGlobeTales",
-      "topic": "Geography",
-      "title": "The Difference Between Asia’s Regions: Middle East, South & Central Asia",
-      "desc": "A short educational video explaining the distinctions between Asia's regions.",
-      "durationSeconds": 98,
-      "publishedAt": "2026-10-28T21:02:06Z"
-    },
-    {
-      "id": "k2CVfZePCdI",
-      "sourceTitle": "These Countries Are Separated by Just ONE Other Country! 🌍🤯#geography #map",
-      "channel": "1min Globe",
-      "topic": "Geography",
-      "title": "Countries Separated by Just One Other Country",
-      "desc": "A short educational video about countries geographically separated by a single country.",
-      "durationSeconds": 35,
-      "publishedAt": "2026-11-23T13:19:16Z"
-    },
-    {
-      "id": "dZXJnmhGd2k",
-      "sourceTitle": "Geography They Didn't Teach You In School",
-      "channel": "Vsauce",
-      "topic": "Geography",
-      "title": "Geography They Didn't Teach You In School",
-      "desc": "A short educational video presenting unusual geography facts.",
-      "durationSeconds": 61,
-      "publishedAt": "2024-11-12T02:15:28Z"
-    },
-    {
-      "id": "t1DECN9zS_8",
-      "sourceTitle": "Why Do Time Zones Look So Strange 🌍 How They Work 🕒",
-      "channel": "GeoGlobeTales",
-      "topic": "Geography",
-      "title": "Why Do Time Zones Look So Strange? How They Work",
-      "desc": "A short educational video explaining the structure and logic of time zones.",
-      "durationSeconds": 61,
-      "publishedAt": "2024-07-03T15:43:48Z"
-    },
-    {
-      "id": "VslfnYJEwQw",
-      "sourceTitle": "Sigmund Freud Explained: Psychoanalysis Pioneer, Mind Theories & Psychological Impact",
-      "channel": "History Chronicles",
-      "topic": "Psychology",
-      "title": "Sigmund Freud Explained: Psychoanalysis Pioneer and Mind Theories",
-      "desc": "A short educational video about Sigmund Freud's contributions to psychology.",
-      "durationSeconds": 49,
-      "publishedAt": "2023-12-30T10:00:32Z"
-    },
-    {
-      "id": "l8CVTxYpuzU",
-      "sourceTitle": "12 psychology facts about people #psychology",
-      "channel": "Dark manipulation",
-      "topic": "Psychology",
-      "title": "12 Psychology Facts About People",
-      "desc": "A short educational video sharing interesting psychology facts.",
-      "durationSeconds": 47,
-      "publishedAt": "2023-09-23T11:54:10Z"
-    },
-    {
-      "id": "7XoPJY-VM-A",
-      "sourceTitle": "Life Changing Tip From A Psychologist",
-      "channel": "Dr Julie",
-      "topic": "Psychology",
-      "title": "Life Changing Tip From A Psychologist",
-      "desc": "A short educational video offering a psychological tip for life improvement.",
-      "durationSeconds": 19,
-      "publishedAt": "2025-05-10T15:45:01Z"
-    },
-    {
-      "id": "kslY8zZS4Xc",
-      "sourceTitle": "First CRISPR Gene-Editing Medicine Approved!",
-      "channel": "Cleo Abram",
-      "topic": "Science",
-      "title": "First CRISPR Gene-Editing Medicine Approved",
-      "desc": "A short educational video about the approval of the first CRISPR gene-editing medicine.",
-      "durationSeconds": 59,
-      "publishedAt": "2023-12-10T17:24:16Z"
-    },
-    {
-      "id": "rWbZwFnI7dQ",
-      "sourceTitle": "Monkey Economics How Bank Work",
-      "channel": "Monkey Economics",
-      "topic": "Other",
-      "title": "Monkey Economics: How Banks Work",
-      "desc": "A short educational video explaining banking concepts through a monkey economics analogy.",
-      "durationSeconds": 49,
-      "publishedAt": "2025-04-28T15:12:38Z"
-    },
-    {
-      "id": "XgoBeh_z7Xk",
-      "sourceTitle": "PRINCIPLES OF ECONOMICS Explained Simply | Mankiw’s 10 Principles",
-      "channel": "ExplainIt! ",
-      "topic": "Other",
-      "title": "Principles of Economics Explained Simply: Mankiw’s 10 Principles",
-      "desc": "A short educational video summarizing Mankiw’s ten principles of economics.",
-      "durationSeconds": 103,
-      "publishedAt": "2026-09-27T11:00:08Z"
     }
   ]
 }
