@@ -1,6 +1,256 @@
 {
-  "updatedAt": "2026-12-23T13:48:31.792871+00:00",
+  "updatedAt": "2026-12-23T22:56:29.139869+00:00",
   "videos": [
+    {
+      "id": "V0ALvVPHz-8",
+      "sourceTitle": "5 Foods for Your Arteries — Meet the Tiny Cleanup Crew 🛠️ #Shorts #HeartHealth #Artery #Cholesterol",
+      "channel": "BeHealthy",
+      "topic": "Other",
+      "title": "5 Foods for Your Arteries — Meet the Tiny Cleanup Crew",
+      "desc": "A short educational video about foods beneficial for artery health.",
+      "durationSeconds": 31,
+      "publishedAt": "2026-10-10T08:30:13Z"
+    },
+    {
+      "id": "bXK1usikFac",
+      "sourceTitle": "🇬🇧 Big, Small, Tall, Short : Learn English opposites #kids #beginner #easy #vocabulary #fun",
+      "channel": "Kidi Fun",
+      "topic": "Other",
+      "title": "Learn English Opposites: Big, Small, Tall, Short",
+      "desc": "A short educational video teaching English opposite words for beginners.",
+      "durationSeconds": 20,
+      "publishedAt": "2026-11-23T15:00:58Z"
+    },
+    {
+      "id": "xDO0q55ooPo",
+      "sourceTitle": "Extinction & Extinction Burst Explained #Shorts",
+      "channel": "ABA in School",
+      "topic": "Other",
+      "title": "Extinction & Extinction Burst Explained",
+      "desc": "A short educational video explaining the concepts of extinction and extinction burst.",
+      "durationSeconds": 85,
+      "publishedAt": "2026-12-23T16:45:14Z"
+    },
+    {
+      "id": "sUcbgI87cuk",
+      "sourceTitle": "Where Does Your Plastic Bottle Go? ♻️ The Secret Journey of Plastic!",
+      "channel": "How to do!",
+      "topic": "Other",
+      "title": "Where Does Your Plastic Bottle Go? The Secret Journey of Plastic",
+      "desc": "A short educational video about the lifecycle and journey of plastic bottles.",
+      "durationSeconds": 50,
+      "publishedAt": "2026-12-23T13:54:03Z"
+    },
+    {
+      "id": "amtiZfUKMek",
+      "sourceTitle": "Area Under a Curve Explained Visually! 🧠 Integration Made Easy #maths",
+      "channel": "Inzi Maths",
+      "topic": "Other",
+      "title": "Area Under a Curve Explained Visually: Integration Made Easy",
+      "desc": "A short educational video visually explaining the concept of integration in math.",
+      "durationSeconds": 33,
+      "publishedAt": "2026-12-23T13:01:17Z"
+    },
+    {
+      "id": "bYKTyvPbxcw",
+      "sourceTitle": "The Water Cycle for Kids 💦☀️🌧️ | Fun Educational Animation #Shorts",
+      "channel": "Kids Paradise",
+      "topic": "Other",
+      "title": "The Water Cycle for Kids: Fun Educational Animation",
+      "desc": "A short animated video explaining the water cycle for children.",
+      "durationSeconds": 11,
+      "publishedAt": "2026-09-26T05:45:02Z"
+    },
+    {
+      "id": "IdrQvWEs7Vc",
+      "sourceTitle": "Bye-Bye, Germs! #HealthyKids #EducationalShorts #YouTubeShorts #Shorts #KidsShorts #HandWashing",
+      "channel": "Kookly Toons",
+      "topic": "Other",
+      "title": "Bye-Bye, Germs! Hand Washing for Healthy Kids",
+      "desc": "A short educational video promoting hand washing to prevent germs.",
+      "durationSeconds": 11,
+      "publishedAt": "2026-09-23T05:32:33Z"
+    },
+    {
+      "id": "sQJerfgpNQc",
+      "sourceTitle": "How Babe Ruth Changed Baseball Forever | The Birth of Power Sports Culture #shorts #usa",
+      "channel": "Pulse Era",
+      "topic": "Other",
+      "title": "How Babe Ruth Changed Baseball Forever",
+      "desc": "A short educational video about Babe Ruth's impact on baseball and sports culture.",
+      "durationSeconds": 6,
+      "publishedAt": "2025-12-31T18:22:00Z"
+    },
+    {
+      "id": "kTMLgaONGHI",
+      "sourceTitle": "This is SO cool!",
+      "channel": "DaveHax",
+      "topic": "Other",
+      "title": "Physics Concepts and Facts Explained",
+      "desc": "A short educational video covering physics concepts and facts.",
+      "durationSeconds": 26,
+      "publishedAt": "2023-02-02T12:43:06Z"
+    },
+    {
+      "id": "N3W3n3eIHBU",
+      "sourceTitle": "The Schrödinger's Cat  🤯        #physics #science #quantum #cat #facts #3d #animation #shorts #atom",
+      "channel": "Terra Mystica",
+      "topic": "Other",
+      "title": "The Schrödinger's Cat Explained",
+      "desc": "A short educational video explaining the Schrödinger's Cat thought experiment in quantum physics.",
+      "durationSeconds": 31,
+      "publishedAt": "2025-03-15T13:42:09Z"
+    },
+    {
+      "id": "C7DRPv6eFa4",
+      "sourceTitle": "What are the Six Math Essentials #mathematics #maths",
+      "channel": "Math Scribbles",
+      "topic": "Other",
+      "title": "What are the Six Math Essentials",
+      "desc": "A short educational video outlining six essential concepts in mathematics.",
+      "durationSeconds": 72,
+      "publishedAt": "2026-11-15T23:44:32Z"
+    },
+    {
+      "id": "O86CweicQ6k",
+      "sourceTitle": "How to Make Multiplication Easy and Fun 😉 #math #multiplication #mathtrick",
+      "channel": "NikiMath",
+      "topic": "Other",
+      "title": "How to Make Multiplication Easy and Fun",
+      "desc": "A short educational video demonstrating tricks to simplify multiplication.",
+      "durationSeconds": 14,
+      "publishedAt": "2023-03-17T08:00:17Z"
+    },
+    {
+      "id": "6UZv64lI5hM",
+      "sourceTitle": "Basic Algebra | Basic Concept | #math #mathematics #mathstricks",
+      "channel": "Easy Maths By Ms. Maham",
+      "topic": "Other",
+      "title": "Basic Algebra: Basic Concept",
+      "desc": "A short educational video introducing basic algebra concepts.",
+      "durationSeconds": 17,
+      "publishedAt": "2024-03-08T17:08:20Z"
+    },
+    {
+      "id": "OZvmR59g2aI",
+      "sourceTitle": "Mathematical Symbols Explained | A Guide to Common Math Symbols and Their Uses #maths #symbols",
+      "channel": "English Grammar Here",
+      "topic": "Other",
+      "title": "Mathematical Symbols Explained",
+      "desc": "A short educational video explaining common math symbols and their uses.",
+      "durationSeconds": 8,
+      "publishedAt": "2024-10-10T03:48:31Z"
+    },
+    {
+      "id": "kcjZo9IWQ3c",
+      "sourceTitle": "How to Calculate Percentages FAST!⚡ Easy Math Trick You’ll Never Forget!  #maths #mathstricks",
+      "channel": "NikiMath",
+      "topic": "Other",
+      "title": "How to Calculate Percentages FAST: Easy Math Trick",
+      "desc": "A short educational video teaching a quick trick to calculate percentages.",
+      "durationSeconds": 11,
+      "publishedAt": "2025-09-16T21:05:23Z"
+    },
+    {
+      "id": "ZdC2vjJnyhM",
+      "sourceTitle": "Top 5 Wild Geography Facts🤯",
+      "channel": "Glore",
+      "topic": "Other",
+      "title": "Top 5 Wild Geography Facts",
+      "desc": "A short educational video presenting interesting geography facts.",
+      "durationSeconds": 40,
+      "publishedAt": "2025-01-29T20:26:44Z"
+    },
+    {
+      "id": "BqV3efJP6xo",
+      "sourceTitle": "Interesting facts about Geography | Geography #parcham #sscgeography #geographyfacts",
+      "channel": "Parcham Classes",
+      "topic": "Other",
+      "title": "Interesting Facts about Geography",
+      "desc": "A short educational video sharing geography facts.",
+      "durationSeconds": 48,
+      "publishedAt": "2024-04-26T12:30:06Z"
+    },
+    {
+      "id": "0764bef9Wfw",
+      "sourceTitle": "15 Geography Facts That Will Blow Your Mind!",
+      "channel": "GeoLoop",
+      "topic": "Other",
+      "title": "15 Geography Facts That Will Blow Your Mind",
+      "desc": "A short educational video listing surprising geography facts.",
+      "durationSeconds": 74,
+      "publishedAt": "2026-11-10T07:17:12Z"
+    },
+    {
+      "id": "CVBqU1Y_02I",
+      "sourceTitle": "What If Every Island Connected to the Mainland? #map #geographythroughmaps #geography #facts #maps",
+      "channel": "Our Atlas",
+      "topic": "Other",
+      "title": "What If Every Island Connected to the Mainland?",
+      "desc": "A short educational video exploring geographic scenarios of island connections.",
+      "durationSeconds": 57,
+      "publishedAt": "2026-12-12T12:30:11Z"
+    },
+    {
+      "id": "k2CVfZePCdI",
+      "sourceTitle": "These Countries Are Separated by Just ONE Other Country! 🌍🤯#geography #map",
+      "channel": "1min Globe",
+      "topic": "Other",
+      "title": "Countries Separated by Just One Other Country",
+      "desc": "A short educational video about unique geographic country separations.",
+      "durationSeconds": 35,
+      "publishedAt": "2026-11-23T13:19:16Z"
+    },
+    {
+      "id": "BQKSiefBaBE",
+      "sourceTitle": "Everyone Thinks These Are Countries But They're Wrong! 🤯🤯😱#Fakecountries #geography #facts",
+      "channel": "World Ji Ke",
+      "topic": "Other",
+      "title": "Everyone Thinks These Are Countries But They're Wrong",
+      "desc": "A short educational video clarifying misconceptions about certain geographic entities.",
+      "durationSeconds": 43,
+      "publishedAt": "2026-07-20T14:22:31Z"
+    },
+    {
+      "id": "BGqgrUKdr1s",
+      "sourceTitle": "10 Psychology Tricks That Make You Difficult to Manipuate",
+      "channel": "Abhasa - Mental Health",
+      "topic": "Other",
+      "title": "10 Psychology Tricks That Make You Difficult to Manipulate",
+      "desc": "A short educational video sharing psychology tips for personal resilience.",
+      "durationSeconds": 43,
+      "publishedAt": "2026-08-25T13:50:36Z"
+    },
+    {
+      "id": "QJMQayOyM0Q",
+      "sourceTitle": "The Psychology Experiment That Fooled Doctors 👨🏻‍⚕️",
+      "channel": "Hans Kang",
+      "topic": "Other",
+      "title": "The Psychology Experiment That Fooled Doctors",
+      "desc": "A short educational video describing a psychology experiment involving doctors.",
+      "durationSeconds": 51,
+      "publishedAt": "2025-10-12T00:37:15Z"
+    },
+    {
+      "id": "VFhdACHi8kg",
+      "sourceTitle": "Holograms: The Future of Communication | Mind-Blowing Technology Explained! #short",
+      "channel": "Do U Know?",
+      "topic": "Other",
+      "title": "Holograms: The Future of Communication",
+      "desc": "A short educational video explaining hologram technology and its potential.",
+      "durationSeconds": 72,
+      "publishedAt": "2025-01-12T15:15:04Z"
+    },
+    {
+      "id": "Cp1vckGejIE",
+      "sourceTitle": "How Does Wi-Fi Work The Invisible Technology Explained #short             #WiFi #Technology",
+      "channel": "Tech Nex Lab ",
+      "topic": "Other",
+      "title": "How Does Wi-Fi Work? The Invisible Technology Explained",
+      "desc": "A short educational video explaining how Wi-Fi technology functions.",
+      "durationSeconds": 47,
+      "publishedAt": "2026-11-20T23:00:24Z"
+    },
     {
       "id": "4MnWfHtK5FQ",
       "sourceTitle": "How Does a Drone Fly Without Wings? 🚁 | Drone Science Explained #Shorts",
@@ -750,256 +1000,6 @@
       "desc": "A brief tutorial on an easy chess trap.",
       "durationSeconds": 29,
       "publishedAt": "2025-10-20T20:46:35Z"
-    },
-    {
-      "id": "UU6LjuE9jBA",
-      "sourceTitle": "How Ancient People Told Time Without Clocks! ⏳☀️ #viral #shorts",
-      "channel": "Mind Explainer",
-      "topic": "Other",
-      "title": "How Ancient People Told Time Without Clocks",
-      "desc": "Explains methods ancient people used to tell time before clocks.",
-      "durationSeconds": 87,
-      "publishedAt": "2026-12-22T12:54:47Z"
-    },
-    {
-      "id": "toymVweK_ho",
-      "sourceTitle": "4 Layers of the Earth Explained with Thickness 🌍 | Crust, Mantle & Core #shorts",
-      "channel": "Veda English",
-      "topic": "Science",
-      "title": "4 Layers of the Earth Explained with Thickness",
-      "desc": "Describes the Earth's crust, mantle, and core layers and their thickness.",
-      "durationSeconds": 13,
-      "publishedAt": "2026-12-22T12:53:54Z"
-    },
-    {
-      "id": "OO269__kDE8",
-      "sourceTitle": "Circle Class 10 | Important Concept Explained in 60 Seconds! #shorts",
-      "channel": "THE GANIT GURUJI",
-      "topic": "Math",
-      "title": "Circle Class 10 Important Concept Explained",
-      "desc": "Explains an important circle concept for Class 10 students.",
-      "durationSeconds": 111,
-      "publishedAt": "2026-12-22T12:30:13Z"
-    },
-    {
-      "id": "D_kfk51BTes",
-      "sourceTitle": "What is an Antibody? Explained in 60 Seconds! 🛡️🧬 #Shorts",
-      "channel": "Engliopedia Education",
-      "topic": "Science",
-      "title": "What is an Antibody? Explained in 60 Seconds",
-      "desc": "Brief explanation of antibodies and their role.",
-      "durationSeconds": 75,
-      "publishedAt": "2026-12-22T05:14:02Z"
-    },
-    {
-      "id": "9uf6xCSfyf4",
-      "sourceTitle": "Master the 13 times table!  Learn the secret! #Maths #Shorts #Multiplication #MathTrick #mathematics",
-      "channel": "Quickmath shorts",
-      "topic": "Math",
-      "title": "Master the 13 Times Table: Learn the Secret",
-      "desc": "Teaches a trick to master the 13 times multiplication table.",
-      "durationSeconds": 24,
-      "publishedAt": "2026-12-18T17:53:46Z"
-    },
-    {
-      "id": "AHmNw_aKjHM",
-      "sourceTitle": "Himalayan Ranges Explained!Shivaliks,Himachal and Himadri all covered!#shorts #gk #india #himalayas",
-      "channel": "Educate Daily",
-      "topic": "Geography",
-      "title": "Himalayan Ranges Explained: Shivaliks, Himachal, Himadri",
-      "desc": "Overview of the main Himalayan mountain ranges.",
-      "durationSeconds": 101,
-      "publishedAt": "2026-12-22T11:20:36Z"
-    },
-    {
-      "id": "qvLO1tiy-BA",
-      "sourceTitle": "🤩 Understand BIG Feelings! 😄 Happy VS Sad 😭 with Blippi! #shorts",
-      "channel": "Blippi - Educational Videos for Kids",
-      "topic": "Psychology",
-      "title": "Understand Big Feelings: Happy vs Sad with Blippi",
-      "desc": "Explores basic emotions of happiness and sadness for kids.",
-      "durationSeconds": 50,
-      "publishedAt": "2025-09-05T11:01:41Z"
-    },
-    {
-      "id": "9dMFxnpEkKc",
-      "sourceTitle": "Newton's Apple - Science Short",
-      "channel": "Sick Science!",
-      "topic": "Science",
-      "title": "Newton's Apple - Science Short",
-      "desc": "A brief video related to Newton's apple and gravity.",
-      "durationSeconds": 11,
-      "publishedAt": "2023-03-15T19:00:05Z"
-    },
-    {
-      "id": "6PaLnLxCAmQ",
-      "sourceTitle": "The Strongest Material in the universe? #sciencefacts #facts #science #shorts",
-      "channel": "Scienceverse",
-      "topic": "Science",
-      "title": "The Strongest Material in the Universe?",
-      "desc": "Discusses a material considered the strongest known.",
-      "durationSeconds": 31,
-      "publishedAt": "2024-10-05T12:02:21Z"
-    },
-    {
-      "id": "HYYQBU6fUR8",
-      "sourceTitle": "The Ice That Grows Underwater 😱  #trending #science #facts #shorts",
-      "channel": "3Apexion",
-      "topic": "Science",
-      "title": "The Ice That Grows Underwater",
-      "desc": "Explains the phenomenon of underwater ice growth.",
-      "durationSeconds": 26,
-      "publishedAt": "2026-12-04T01:52:49Z"
-    },
-    {
-      "id": "EC_wGGqxZCM",
-      "sourceTitle": "The two greatest mysteries in science #michiokaku",
-      "channel": "The Science Fact",
-      "topic": "Science",
-      "title": "The Two Greatest Mysteries in Science",
-      "desc": "Briefly covers two major unsolved scientific mysteries.",
-      "durationSeconds": 38,
-      "publishedAt": "2023-11-16T15:40:02Z"
-    },
-    {
-      "id": "PL2lBwsa2XQ",
-      "sourceTitle": "3 Amazing Facts About Space",
-      "channel": "What We Know",
-      "topic": "Science",
-      "title": "3 Amazing Facts About Space",
-      "desc": "Shares three interesting facts about space.",
-      "durationSeconds": 43,
-      "publishedAt": "2025-03-15T14:29:27Z"
-    },
-    {
-      "id": "cto-q_SwxsQ",
-      "sourceTitle": "Crazy History Facts You Won’t Learn Anywhere Else #shorts #history",
-      "channel": "History Bypass",
-      "topic": "History",
-      "title": "Crazy History Facts You Won’t Learn Anywhere Else",
-      "desc": "Presents unusual historical facts.",
-      "durationSeconds": 54,
-      "publishedAt": "2023-06-30T04:25:04Z"
-    },
-    {
-      "id": "zsdp-D3Xji8",
-      "sourceTitle": "What was Life really like in Nazi-Germany? #explained #geography #history #facts",
-      "channel": "YourLifeIn",
-      "topic": "History",
-      "title": "What Was Life Really Like in Nazi Germany?",
-      "desc": "Explains aspects of daily life in Nazi Germany.",
-      "durationSeconds": 65,
-      "publishedAt": "2026-12-19T18:01:32Z"
-    },
-    {
-      "id": "OuZrXdy5zWI",
-      "sourceTitle": "History Facts They Won’t Teach You In School! #history",
-      "channel": "Jabreel Sagas",
-      "topic": "History",
-      "title": "History Facts They Won’t Teach You In School",
-      "desc": "Shares lesser-known historical facts.",
-      "durationSeconds": 46,
-      "publishedAt": "2023-08-23T21:49:14Z"
-    },
-    {
-      "id": "Xv-_c3WtY8M",
-      "sourceTitle": "Crazy Facts About Queen Cleopatra 🇪🇬 #history #shorts #cleopatra",
-      "channel": "History Hideout",
-      "topic": "History",
-      "title": "Crazy Facts About Queen Cleopatra",
-      "desc": "Presents interesting facts about Cleopatra.",
-      "durationSeconds": 45,
-      "publishedAt": "2023-05-29T15:35:00Z"
-    },
-    {
-      "id": "BmezElWWNU0",
-      "sourceTitle": "Facts That Will Mess With Your Perception Of Time #history #interesting #facts",
-      "channel": "1keaa History",
-      "topic": "History",
-      "title": "Facts That Will Mess With Your Perception Of Time",
-      "desc": "Explores surprising facts about time perception.",
-      "durationSeconds": 55,
-      "publishedAt": "2024-06-25T14:41:58Z"
-    },
-    {
-      "id": "k9ObD8Aogsk",
-      "sourceTitle": "This Capital Used to Be Two Cities 🇭🇺🤯  #facts #history #animation #short  #geography #map #shorts",
-      "channel": "GeoFactGuy",
-      "topic": "Geography",
-      "title": "This Capital Used to Be Two Cities",
-      "desc": "Explains how a capital city was formed from two cities.",
-      "durationSeconds": 82,
-      "publishedAt": "2026-10-10T21:07:26Z"
-    },
-    {
-      "id": "pSH9DVii1iM",
-      "sourceTitle": "Solving for x in x³ - 11 = 53 #Shorts #algebra #math #maths #mathematics #education #learn #learning",
-      "channel": "markiedoesmath",
-      "topic": "Math",
-      "title": "Solving for x in x³ - 11 = 53",
-      "desc": "Demonstrates solving a cubic equation.",
-      "durationSeconds": 16,
-      "publishedAt": "2022-03-25T03:00:30Z"
-    },
-    {
-      "id": "uJ-5PD_su2M",
-      "sourceTitle": "Calculus Explained In 30 Seconds",
-      "channel": "CleereLearn",
-      "topic": "Technology",
-      "title": "Calculus Explained In 30 Seconds",
-      "desc": "A brief explanation of calculus concepts.",
-      "durationSeconds": 45,
-      "publishedAt": "2024-10-29T15:35:28Z"
-    },
-    {
-      "id": "EPSiS9GR2Z0",
-      "sourceTitle": "You Won't Believe How Big These Islands Are #geography #facts #shorts",
-      "channel": "Hidden earth ",
-      "topic": "Geography",
-      "title": "You Won't Believe How Big These Islands Are",
-      "desc": "Shares surprising facts about island sizes.",
-      "durationSeconds": 25,
-      "publishedAt": "2026-12-03T10:33:26Z"
-    },
-    {
-      "id": "nr6aatMxNP0",
-      "sourceTitle": "Why Greenland's Geography is Fascinating",
-      "channel": "Uncovered ",
-      "topic": "Geography",
-      "title": "Why Greenland's Geography is Fascinating",
-      "desc": "Explains interesting geographic features of Greenland.",
-      "durationSeconds": 27,
-      "publishedAt": "2023-07-12T10:30:23Z"
-    },
-    {
-      "id": "dZXJnmhGd2k",
-      "sourceTitle": "Geography They Didn't Teach You In School",
-      "channel": "Vsauce",
-      "topic": "Geography",
-      "title": "Geography They Didn't Teach You In School",
-      "desc": "Shares uncommon geographic facts.",
-      "durationSeconds": 61,
-      "publishedAt": "2024-11-12T02:15:28Z"
-    },
-    {
-      "id": "VslfnYJEwQw",
-      "sourceTitle": "Sigmund Freud Explained: Psychoanalysis Pioneer, Mind Theories & Psychological Impact",
-      "channel": "History Chronicles",
-      "topic": "Psychology",
-      "title": "Sigmund Freud Explained: Psychoanalysis Pioneer",
-      "desc": "Overview of Freud's contributions to psychology.",
-      "durationSeconds": 49,
-      "publishedAt": "2023-12-30T10:00:32Z"
-    },
-    {
-      "id": "ntcLLOy9rqc",
-      "sourceTitle": "Existentialism Explained in Under 60 Seconds 🤔 #philosophy #existentialism #explained",
-      "channel": "Oryn Explained",
-      "topic": "Philosophy",
-      "title": "Existentialism Explained in Under 60 Seconds",
-      "desc": "Brief explanation of existentialist philosophy.",
-      "durationSeconds": 56,
-      "publishedAt": "2026-10-22T23:04:03Z"
     }
   ]
 }
