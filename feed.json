@@ -1,6 +1,246 @@
 {
-  "updatedAt": "2026-12-24T13:53:35.337320+00:00",
+  "updatedAt": "2026-12-24T22:54:35.808124+00:00",
   "videos": [
+    {
+      "id": "MxgtdKfzaGA",
+      "sourceTitle": "Your Battery Is Calculus 🔋 #shorts #science #education #chatgpt #physics",
+      "channel": "Science Decoded",
+      "topic": "Science",
+      "title": "Your Battery Is Calculus",
+      "desc": "Explains the science behind batteries with a focus on calculus concepts.",
+      "durationSeconds": 35,
+      "publishedAt": "2026-12-24T16:42:32Z"
+    },
+    {
+      "id": "wF5QJN86Aj0",
+      "sourceTitle": "1 + 2 + ... + 100 in 2 Seconds?",
+      "channel": "I Love Science 🥼🧪",
+      "topic": "Math",
+      "title": "Sum 1 to 100 in 2 Seconds",
+      "desc": "Demonstrates a quick method to sum numbers from 1 to 100.",
+      "durationSeconds": 89,
+      "publishedAt": "2026-12-24T21:51:13Z"
+    },
+    {
+      "id": "8Ckd5YMTaTI",
+      "sourceTitle": "YouTube Method for Fast Multiplication!  35 × 75 Trick #shorts #maths #mathstricks #education",
+      "channel": "Al Barkat Learning Hub ",
+      "topic": "Math",
+      "title": "Fast Multiplication Trick for 35 × 75",
+      "desc": "Shows a quick multiplication trick for specific numbers.",
+      "durationSeconds": 16,
+      "publishedAt": "2026-10-13T16:00:21Z"
+    },
+    {
+      "id": "5H4dmv8FkJk",
+      "sourceTitle": "IQ Test 🔥 #maths #education #puzzle #riddles #shorts",
+      "channel": "Math with Rekha",
+      "topic": "Math",
+      "title": "IQ Test Puzzle",
+      "desc": "Presents a short IQ test puzzle for educational purposes.",
+      "durationSeconds": 11,
+      "publishedAt": "2026-12-24T08:51:53Z"
+    },
+    {
+      "id": "jf1jWdGuK_I",
+      "sourceTitle": "Why US has the BEST Geography???🇺🇲",
+      "channel": "Map Lad",
+      "topic": "Geography",
+      "title": "Why US Has the Best Geography",
+      "desc": "Explores reasons why the US has notable geographical features.",
+      "durationSeconds": 25,
+      "publishedAt": "2023-07-30T16:17:32Z"
+    },
+    {
+      "id": "Px169l_th14",
+      "sourceTitle": "🤯 Geography Facts That Sound Fake But Are 100% Real! #shorts #bigfacts #factfinder #maps",
+      "channel": "GeoGlobeFiles",
+      "topic": "Geography",
+      "title": "Geography Facts That Sound Fake But Are Real",
+      "desc": "Presents surprising but true geography facts.",
+      "durationSeconds": 58,
+      "publishedAt": "2026-10-29T18:24:22Z"
+    },
+    {
+      "id": "qXnE3XS-6RM",
+      "sourceTitle": "Country in Two Continents😮",
+      "channel": "Glore",
+      "topic": "Geography",
+      "title": "Country in Two Continents",
+      "desc": "Explains a country that spans two continents.",
+      "durationSeconds": 45,
+      "publishedAt": "2025-08-18T20:48:21Z"
+    },
+    {
+      "id": "unE1Yn9_ViM",
+      "sourceTitle": "Geography Facts You Need to Know✨ #countryballs",
+      "channel": "Mr Giggle",
+      "topic": "Geography",
+      "title": "Geography Facts You Need to Know",
+      "desc": "Shares important geography facts in an engaging format.",
+      "durationSeconds": 47,
+      "publishedAt": "2026-06-21T12:00:18Z"
+    },
+    {
+      "id": "0wegV24-aUg",
+      "sourceTitle": "10 Things That You Didn't Know About the United States #geography #usa",
+      "channel": "Mr. Lee",
+      "topic": "Math",
+      "title": "Basic Math Animation",
+      "desc": "An animated short illustrating basic math concepts.",
+      "durationSeconds": 60,
+      "publishedAt": "2024-04-04T00:51:24Z"
+    },
+    {
+      "id": "iQ_JT_ahPUo",
+      "sourceTitle": "Babe Ruth’s Dozing Defense #history #historyfacts #baseball #baseballhistory #shorts",
+      "channel": "The Hero Files",
+      "topic": "Baseball",
+      "title": "Babe Ruth’s Dozing Defense",
+      "desc": "Shares a historical baseball fact about Babe Ruth's defense.",
+      "durationSeconds": 46,
+      "publishedAt": "2025-04-05T12:01:05Z"
+    },
+    {
+      "id": "FtsHNe-ZGh8",
+      "sourceTitle": "Why Japan Trained for Baseball Like It Was Samurai Warfare",
+      "channel": "History Sounds Fake",
+      "topic": "Baseball",
+      "title": "Why Japan Trained for Baseball Like Samurai Warfare",
+      "desc": "Explores the unique training methods of Japanese baseball players.",
+      "durationSeconds": 75,
+      "publishedAt": "2026-12-24T13:07:32Z"
+    },
+    {
+      "id": "fd9plA7o6fo",
+      "sourceTitle": "The Greatest Catch in Baseball History",
+      "channel": "Daily Dose Of History Facts",
+      "topic": "Baseball",
+      "title": "The Greatest Catch in Baseball History",
+      "desc": "Highlights a notable catch in baseball history.",
+      "durationSeconds": 10,
+      "publishedAt": "2026-11-14T09:00:34Z"
+    },
+    {
+      "id": "RPrfR5w5l0A",
+      "sourceTitle": "⚾ Baseball’s Origin Story Is NOT What You Think🤯#shorts #baseball #usa #canada #youtubeshorts",
+      "channel": "What If think",
+      "topic": "Baseball",
+      "title": "Baseball’s Origin Story Is NOT What You Think",
+      "desc": "Challenges common beliefs about the origins of baseball.",
+      "durationSeconds": 57,
+      "publishedAt": "2026-10-29T22:00:32Z"
+    },
+    {
+      "id": "-XN6nqqlDvI",
+      "sourceTitle": "This Day in Baseball History ⚾️ May 16, 1954 #shorts #baseball #history #historyfacts #viral",
+      "channel": "Baseball Mafia",
+      "topic": "Baseball",
+      "title": "This Day in Baseball History: May 16, 1954",
+      "desc": "Recalls a significant event in baseball history on May 16, 1954.",
+      "durationSeconds": 16,
+      "publishedAt": "2023-05-16T12:00:00Z"
+    },
+    {
+      "id": "Cu3OzYbRJgY",
+      "sourceTitle": "The LONGEST Game in Baseball History #shorts #shortsvideo #facts #history #trivia #mlbb #baseball",
+      "channel": "Cody Tucker",
+      "topic": "Baseball",
+      "title": "The Longest Game in Baseball History",
+      "desc": "Describes the longest recorded game in baseball history.",
+      "durationSeconds": 77,
+      "publishedAt": "2026-02-10T00:00:15Z"
+    },
+    {
+      "id": "vxF_hF2ZwvY",
+      "sourceTitle": "The Entire History of Baseball",
+      "channel": "Mr Global Rankss",
+      "topic": "Baseball",
+      "title": "The Entire History of Baseball",
+      "desc": "Summarizes the history of baseball in a brief video.",
+      "durationSeconds": 45,
+      "publishedAt": "2026-10-24T22:52:53Z"
+    },
+    {
+      "id": "iTR4OBr13bY",
+      "sourceTitle": "EASY Chess Opening",
+      "channel": "GothamChess",
+      "topic": "Chess",
+      "title": "Easy Chess Opening",
+      "desc": "Introduces a simple chess opening strategy.",
+      "durationSeconds": 22,
+      "publishedAt": "2022-12-23T14:25:00Z"
+    },
+    {
+      "id": "_KAc128DlMY",
+      "sourceTitle": "The Secret To Chess...",
+      "channel": "GothamChess",
+      "topic": "Chess",
+      "title": "The Secret To Chess",
+      "desc": "Shares insights about chess strategy.",
+      "durationSeconds": 31,
+      "publishedAt": "2023-06-20T15:05:00Z"
+    },
+    {
+      "id": "Um4s2urqVJY",
+      "sourceTitle": "Checkmate in 3 Moves | Easy Chess Trick to Win Fast | Fool’s Mate for Beginners",
+      "channel": "AT_CHESS",
+      "topic": "Chess",
+      "title": "Checkmate in 3 Moves: Fool’s Mate for Beginners",
+      "desc": "Demonstrates a quick checkmate technique for beginners.",
+      "durationSeconds": 9,
+      "publishedAt": "2025-10-15T10:24:46Z"
+    },
+    {
+      "id": "Lt9fZnRoi5E",
+      "sourceTitle": "How To Checkmate Beginners In Just 4 Moves 😱 | Scholar's Mate",
+      "channel": "ChessAtlas | Chess Openings",
+      "topic": "Chess",
+      "title": "How To Checkmate Beginners In 4 Moves: Scholar's Mate",
+      "desc": "Explains the Scholar's Mate checkmate in four moves.",
+      "durationSeconds": 28,
+      "publishedAt": "2026-12-19T05:30:51Z"
+    },
+    {
+      "id": "AXRLarjbSgM",
+      "sourceTitle": "Learn This EASY Chess Trap #chess #chesstraps #chessopening #chesstutorial #chesstricks",
+      "channel": "The Chess Guy",
+      "topic": "Chess",
+      "title": "Learn This Easy Chess Trap",
+      "desc": "Teaches a simple chess trap to improve gameplay.",
+      "durationSeconds": 29,
+      "publishedAt": "2025-10-20T20:46:35Z"
+    },
+    {
+      "id": "mbZIjNKlxuY",
+      "sourceTitle": "EASIEST CHESS OPENING",
+      "channel": "Anna Cramling",
+      "topic": "Chess",
+      "title": "Easiest Chess Opening",
+      "desc": "Presents the easiest opening moves in chess.",
+      "durationSeconds": 50,
+      "publishedAt": "2025-03-24T16:04:31Z"
+    },
+    {
+      "id": "Wf74TmXlq4g",
+      "sourceTitle": "Look at People’s Patterns of Behavior I Robert Greene",
+      "channel": "Robert Greene ",
+      "topic": "Psychology",
+      "title": "Look at People’s Patterns of Behavior",
+      "desc": "Discusses observing behavioral patterns in people.",
+      "durationSeconds": 23,
+      "publishedAt": "2024-03-15T16:00:25Z"
+    },
+    {
+      "id": "VslfnYJEwQw",
+      "sourceTitle": "Sigmund Freud Explained: Psychoanalysis Pioneer, Mind Theories & Psychological Impact",
+      "channel": "History Chronicles",
+      "topic": "Psychology",
+      "title": "Sigmund Freud Explained: Psychoanalysis Pioneer",
+      "desc": "Summarizes Freud's contributions to psychology and psychoanalysis.",
+      "durationSeconds": 49,
+      "publishedAt": "2023-12-30T10:00:32Z"
+    },
     {
       "id": "lTEUoFdlam4",
       "sourceTitle": "How Is a Rainbow Formed? 🌈 | Science Behind 7 Colours #Shorts",
@@ -760,246 +1000,6 @@
       "desc": "An 8-year-old demonstrates solving a math question in a short educational video.",
       "durationSeconds": 24,
       "publishedAt": "2023-04-09T02:00:22Z"
-    },
-    {
-      "id": "ORxKf1FN3ro",
-      "sourceTitle": "The real science of black holes",
-      "channel": "Veritasium",
-      "topic": "Science",
-      "title": "The Real Science of Black Holes",
-      "desc": "A short video explaining scientific facts about black holes.",
-      "durationSeconds": 58,
-      "publishedAt": "2024-10-16T15:05:39Z"
-    },
-    {
-      "id": "05ezamE692A",
-      "sourceTitle": "Human Body Facts That Humans Don't Know",
-      "channel": "Facts' Mine",
-      "topic": "Science",
-      "title": "Human Body Facts You Might Not Know",
-      "desc": "A brief educational video sharing lesser-known facts about the human body.",
-      "durationSeconds": 52,
-      "publishedAt": "2023-04-07T15:45:42Z"
-    },
-    {
-      "id": "chOZYtmloI4",
-      "sourceTitle": "Craziest Facts About Ancient Egypt #shorts #factsmine",
-      "channel": "Facts' Mine",
-      "topic": "History",
-      "title": "Interesting Facts About Ancient Egypt",
-      "desc": "A short video presenting intriguing facts about Ancient Egypt.",
-      "durationSeconds": 54,
-      "publishedAt": "2023-02-19T16:52:19Z"
-    },
-    {
-      "id": "yVGdahfagPU",
-      "sourceTitle": "The weirdest deaths in history (Part 1)",
-      "channel": "Absolute History",
-      "topic": "History",
-      "title": "The Weirdest Deaths in History (Part 1)",
-      "desc": "A short educational video covering unusual historical deaths.",
-      "durationSeconds": 75,
-      "publishedAt": "2025-07-01T21:01:10Z"
-    },
-    {
-      "id": "e95gViWLoNc",
-      "sourceTitle": "Why does India have 3 names? #history #facts",
-      "channel": "Remember This",
-      "topic": "History",
-      "title": "Why Does India Have Three Names?",
-      "desc": "A short video exploring the historical reasons behind India's multiple names.",
-      "durationSeconds": 76,
-      "publishedAt": "2026-10-23T14:00:02Z"
-    },
-    {
-      "id": "iF8LEcaaFEA",
-      "sourceTitle": "How did the orange get its name? #short #facts #history #orange",
-      "channel": "Remember This",
-      "topic": "History",
-      "title": "How Did the Orange Get Its Name?",
-      "desc": "A brief educational video about the origin of the name 'orange'.",
-      "durationSeconds": 79,
-      "publishedAt": "2026-08-14T13:30:27Z"
-    },
-    {
-      "id": "faaZ6cv6AD8",
-      "sourceTitle": "Why Were We Never Taught This History In School",
-      "channel": "Facts' Mine",
-      "topic": "History",
-      "title": "History Not Taught in School",
-      "desc": "A short video discussing historical facts often omitted from school curricula.",
-      "durationSeconds": 48,
-      "publishedAt": "2024-05-28T16:40:42Z"
-    },
-    {
-      "id": "xH8QdOlyd1E",
-      "sourceTitle": "Who is the MOST EVIL Person in History? #history #animation",
-      "channel": "Historically",
-      "topic": "History",
-      "title": "Who Is the Most Evil Person in History?",
-      "desc": "An animated short exploring historical figures considered evil.",
-      "durationSeconds": 52,
-      "publishedAt": "2024-03-25T12:32:31Z"
-    },
-    {
-      "id": "3EQM3dF2nS8",
-      "sourceTitle": "10 Weird Facts About Cleopatra...",
-      "channel": "Hoodie Guy",
-      "topic": "History",
-      "title": "10 Weird Facts About Cleopatra",
-      "desc": "A short video sharing unusual facts about Cleopatra.",
-      "durationSeconds": 74,
-      "publishedAt": "2026-03-07T18:48:12Z"
-    },
-    {
-      "id": "fSPywoLsJrk",
-      "sourceTitle": "Prehistoric Facts That Change How you See Earth 🌍🔥 #prehistoric #dinosaurs #unbelievable",
-      "channel": "Fossil Facts",
-      "topic": "History",
-      "title": "Prehistoric Facts That Change Your View of Earth",
-      "desc": "A brief educational video about prehistoric Earth and dinosaurs.",
-      "durationSeconds": 34,
-      "publishedAt": "2025-06-11T14:30:26Z"
-    },
-    {
-      "id": "HmDF7hyHV2Y",
-      "sourceTitle": "How did FRANCE keep their MASSIVE secret?? #shorts #4k #history #extra",
-      "channel": "Historically",
-      "topic": "History",
-      "title": "How France Kept Their Massive Secret",
-      "desc": "A short video discussing a historical secret related to France.",
-      "durationSeconds": 71,
-      "publishedAt": "2025-10-29T10:48:07Z"
-    },
-    {
-      "id": "-QzjlrSwnt8",
-      "sourceTitle": "Top HistOry Facts That School Never Taught You",
-      "channel": "Facts' Mine",
-      "topic": "History",
-      "title": "Top History Facts Schools Never Taught You",
-      "desc": "A short video presenting lesser-known historical facts.",
-      "durationSeconds": 46,
-      "publishedAt": "2026-01-29T03:31:00Z"
-    },
-    {
-      "id": "_DPW_4mtgxk",
-      "sourceTitle": "Historical Facts That Will Distort Your Perception Of Time🤯 #history #historical #historyfacts",
-      "channel": "curiousitygeek",
-      "topic": "History",
-      "title": "Historical Facts That Distort Your Perception of Time",
-      "desc": "A brief video sharing surprising historical facts about time.",
-      "durationSeconds": 52,
-      "publishedAt": "2024-06-26T09:12:39Z"
-    },
-    {
-      "id": "qJHUh9h-Q84",
-      "sourceTitle": "The Best Chess Opening For Beginners?",
-      "channel": "Chess.com",
-      "topic": "Chess",
-      "title": "The Best Chess Opening for Beginners",
-      "desc": "A short video recommending a chess opening suitable for beginners.",
-      "durationSeconds": 60,
-      "publishedAt": "2023-01-18T19:07:19Z"
-    },
-    {
-      "id": "Kor7ai1q6Vk",
-      "sourceTitle": "4 MOVE CHECKMATE: Best Chess Trap for Beginners (Wayward Queen)",
-      "channel": "Bobby BoJanglles",
-      "topic": "Chess",
-      "title": "4 Move Checkmate: Best Chess Trap for Beginners",
-      "desc": "A short tutorial on a quick chess checkmate trap for beginners.",
-      "durationSeconds": 30,
-      "publishedAt": "2022-03-06T20:51:32Z"
-    },
-    {
-      "id": "p0iwRDssQhI",
-      "sourceTitle": "Win in 5 moves! Queen Sacrifice in the Opening! #chess #chessgame #biyaherongcoach #chesscom",
-      "channel": "Biyaherong Chess Coach",
-      "topic": "Chess",
-      "title": "Win in 5 Moves! Queen Sacrifice Opening",
-      "desc": "A short video demonstrating a queen sacrifice strategy to win quickly.",
-      "durationSeconds": 68,
-      "publishedAt": "2025-08-08T10:01:34Z"
-    },
-    {
-      "id": "QQ69f80QxHA",
-      "sourceTitle": "IMPORTANT Chess Tip",
-      "channel": "GothamChess",
-      "topic": "Chess",
-      "title": "Important Chess Tip",
-      "desc": "A brief video sharing a useful tip for chess players.",
-      "durationSeconds": 41,
-      "publishedAt": "2022-12-22T23:30:04Z"
-    },
-    {
-      "id": "XwUJ973CJQ4",
-      "sourceTitle": "Learn Chess on Duolingo",
-      "channel": "Duolingo",
-      "topic": "Chess",
-      "title": "Learn Chess on Duolingo",
-      "desc": "A short video introducing chess lessons available on Duolingo.",
-      "durationSeconds": 25,
-      "publishedAt": "2025-09-22T19:00:29Z"
-    },
-    {
-      "id": "8Vuwv-aEEXQ",
-      "sourceTitle": "Checkmate in 6 Moves | Chess Openings and Tricks",
-      "channel": "Infinityche$$",
-      "topic": "Chess",
-      "title": "Checkmate in 6 Moves: Chess Openings and Tricks",
-      "desc": "A brief video showing a checkmate sequence in six moves.",
-      "durationSeconds": 16,
-      "publishedAt": "2023-05-10T03:05:09Z"
-    },
-    {
-      "id": "l1wHvPibOUo",
-      "sourceTitle": "Philosophy is better than self-help",
-      "channel": "Big Think",
-      "topic": "Philosophy",
-      "title": "Philosophy Is Better Than Self-Help",
-      "desc": "A short video discussing the benefits of philosophy over self-help.",
-      "durationSeconds": 60,
-      "publishedAt": "2024-12-16T17:46:31Z"
-    },
-    {
-      "id": "cLD9Ld97AlY",
-      "sourceTitle": "What is Philosophy?",
-      "channel": "THE WHAT IS PROJECT",
-      "topic": "Philosophy",
-      "title": "What Is Philosophy?",
-      "desc": "A brief educational video defining philosophy.",
-      "durationSeconds": 58,
-      "publishedAt": "2023-04-09T09:24:14Z"
-    },
-    {
-      "id": "asery3UeBj4",
-      "sourceTitle": "Ayn Rand - Her Philosophy in Two Minutes",
-      "channel": "Ayn Rand Institute",
-      "topic": "Philosophy",
-      "title": "Ayn Rand: Her Philosophy in Two Minutes",
-      "desc": "A short video summarizing Ayn Rand's philosophy.",
-      "durationSeconds": 117,
-      "publishedAt": "2015-09-21T19:51:22Z"
-    },
-    {
-      "id": "Dfqyj6HmZNM",
-      "sourceTitle": "What Is Stoicism? The Ancient Philosophy for Modern Life",
-      "channel": "Odd Frame",
-      "topic": "Philosophy",
-      "title": "What Is Stoicism? Ancient Philosophy for Modern Life",
-      "desc": "A short video explaining the basics of Stoicism.",
-      "durationSeconds": 48,
-      "publishedAt": "2026-10-26T17:57:46Z"
-    },
-    {
-      "id": "seHP1Bz6NPk",
-      "sourceTitle": "Athena 101 🛡️ | Greeking Out: Minute Myths | Nat Geo Kids",
-      "channel": "Nat Geo Kids",
-      "topic": "Mythology",
-      "title": "Athena 101 | Greeking Out: Minute Myths",
-      "desc": "A short educational video about the Greek goddess Athena.",
-      "durationSeconds": 81,
-      "publishedAt": "2025-10-03T13:01:49Z"
     }
   ]
 }
