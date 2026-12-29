@@ -1,6 +1,256 @@
 {
-  "updatedAt": "2026-12-29T07:07:00.586544+00:00",
+  "updatedAt": "2026-12-29T19:57:55.036216+00:00",
   "videos": [
+    {
+      "id": "etDWus_7CbQ",
+      "sourceTitle": "What Is Education? #motivation #education #shorts #viralvideo",
+      "channel": "English Quotes ",
+      "topic": "Other",
+      "title": "What Is Education?",
+      "desc": "A very short video discussing the concept of education.",
+      "durationSeconds": 5,
+      "publishedAt": "2025-05-22T03:00:42Z"
+    },
+    {
+      "id": "iIJC_3goY5E",
+      "sourceTitle": "Top 10 Antibiotic Drugs & Their Uses 💊 | Common Antibiotics Explained | Pharmacology #Shorts",
+      "channel": "Med SimPLE",
+      "topic": "Other",
+      "title": "Top 10 Antibiotic Drugs & Their Uses",
+      "desc": "A brief overview of common antibiotics and their uses.",
+      "durationSeconds": 8,
+      "publishedAt": "2026-12-29T07:12:38Z"
+    },
+    {
+      "id": "bYKTyvPbxcw",
+      "sourceTitle": "The Water Cycle for Kids 💦☀️🌧️ | Fun Educational Animation #Shorts",
+      "channel": "Kids Paradise",
+      "topic": "Other",
+      "title": "The Water Cycle for Kids",
+      "desc": "An animated explanation of the water cycle aimed at children.",
+      "durationSeconds": 11,
+      "publishedAt": "2026-09-26T05:45:02Z"
+    },
+    {
+      "id": "in3-XI9Zxf0",
+      "sourceTitle": "Tricky Square Roots Explained Visually! 🧠 Mental Math Shortcuts #maths",
+      "channel": "Inzi Maths",
+      "topic": "Other",
+      "title": "Tricky Square Roots Explained Visually",
+      "desc": "A visual explanation of mental math shortcuts for square roots.",
+      "durationSeconds": 29,
+      "publishedAt": "2026-12-29T14:35:57Z"
+    },
+    {
+      "id": "yVva17tkmG4",
+      "sourceTitle": "Learn Easy English Grammar For Kids Er Est 📘✨ | Cartoon Animation Lesson",
+      "channel": "Anokha",
+      "topic": "Other",
+      "title": "Learn Easy English Grammar For Kids",
+      "desc": "A cartoon animation lesson teaching basic English grammar to kids.",
+      "durationSeconds": 21,
+      "publishedAt": "2026-03-06T08:30:35Z"
+    },
+    {
+      "id": "-LtaMnEEqG0",
+      "sourceTitle": "Top 5 Best Educational Apps #educational #toolapps #apps #ar_tnm #tach #shorts #topbest #app",
+      "channel": "Azhar Tech",
+      "topic": "Other",
+      "title": "Top 5 Best Educational Apps",
+      "desc": "A short video listing five useful educational apps.",
+      "durationSeconds": 13,
+      "publishedAt": "2024-06-21T11:57:52Z"
+    },
+    {
+      "id": "ctePwzSkmvA",
+      "sourceTitle": "DID YOU KNOW?🤔  #shorts #military  #explainervideo #words #trending #education",
+      "channel": "HISTICKMANEXPLAINER",
+      "topic": "Other",
+      "title": "Did You Know? Military Explainer",
+      "desc": "A brief educational video with military-related facts.",
+      "durationSeconds": 20,
+      "publishedAt": "2026-12-29T12:44:11Z"
+    },
+    {
+      "id": "mh63Sz8dVmc",
+      "sourceTitle": "How Does Induction Heating Work? 😱🔥 | Amazing Science Facts #shorts #shortvideo",
+      "channel": "adhikaryinfoverse",
+      "topic": "Other",
+      "title": "How Does Induction Heating Work?",
+      "desc": "An explanation of the science behind induction heating.",
+      "durationSeconds": 10,
+      "publishedAt": "2026-12-10T11:16:39Z"
+    },
+    {
+      "id": "4yG26kbOcQI",
+      "sourceTitle": "Scientific Fact No. - 60 #shorts #ai #science #knowledge #facts",
+      "channel": "Al Hadi Basics ",
+      "topic": "Other",
+      "title": "Scientific Fact No. - 60",
+      "desc": "A short video sharing a scientific fact.",
+      "durationSeconds": 22,
+      "publishedAt": "2026-11-14T13:44:16Z"
+    },
+    {
+      "id": "NcfLvRra1j0",
+      "sourceTitle": "#physics #physicsconcept #physicsfacts #shorts #physicsfun #shorts #viral #trending #viralshorts",
+      "channel": "VYAS EDIFICATION",
+      "topic": "Other",
+      "title": "Why Greenland's Geography is Fascinating",
+      "desc": "A brief video exploring interesting aspects of Greenland's geography.",
+      "durationSeconds": 13,
+      "publishedAt": "2023-10-13T14:25:00Z"
+    },
+    {
+      "id": "qXnE3XS-6RM",
+      "sourceTitle": "Country in Two Continents😮",
+      "channel": "Glore",
+      "topic": "Other",
+      "title": "Country in Two Continents",
+      "desc": "A short educational video about a country spanning two continents.",
+      "durationSeconds": 45,
+      "publishedAt": "2025-08-18T20:48:21Z"
+    },
+    {
+      "id": "Yo90I5pLnmk",
+      "sourceTitle": "5 Geography Facts That Sound FAKE (But Are True) 🌍🤯",
+      "channel": "world beyond maps ",
+      "topic": "Other",
+      "title": "5 Geography Facts That Sound Fake But Are True",
+      "desc": "A video presenting surprising but true geography facts.",
+      "durationSeconds": 42,
+      "publishedAt": "2026-12-10T16:21:16Z"
+    },
+    {
+      "id": "BQKSiefBaBE",
+      "sourceTitle": "Everyone Thinks These Are Countries But They're Wrong! 🤯🤯😱#Fakecountries #geography #facts",
+      "channel": "World Ji Ke",
+      "topic": "Other",
+      "title": "Everyone Thinks These Are Countries But They're Wrong!",
+      "desc": "A video explaining common misconceptions about countries.",
+      "durationSeconds": 43,
+      "publishedAt": "2026-07-20T14:22:31Z"
+    },
+    {
+      "id": "NnW1eFfx2is",
+      "sourceTitle": "🌍 5 Countries With FACTS That Sound Impossible! 😱🔥#shorts",
+      "channel": "Atlas Reveal",
+      "topic": "Other",
+      "title": "5 Countries With Facts That Sound Impossible",
+      "desc": "A short video sharing unusual facts about five countries.",
+      "durationSeconds": 11,
+      "publishedAt": "2026-09-25T20:24:13Z"
+    },
+    {
+      "id": "Al7kh-XpP_Q",
+      "sourceTitle": "How Does Google Maps Know There's Traffic Ahead? 🤯🗺️ The Secret Explained! #Shorts #viral",
+      "channel": "TECHNICAL WALL",
+      "topic": "Other",
+      "title": "How Does Google Maps Know There's Traffic Ahead?",
+      "desc": "An explanation of how Google Maps detects traffic conditions.",
+      "durationSeconds": 46,
+      "publishedAt": "2026-12-29T11:40:09Z"
+    },
+    {
+      "id": "Cp1vckGejIE",
+      "sourceTitle": "How Does Wi-Fi Work The Invisible Technology Explained #short             #WiFi #Technology",
+      "channel": "Tech Nex Lab ",
+      "topic": "Other",
+      "title": "How Does Wi-Fi Work? The Invisible Technology Explained",
+      "desc": "A short video explaining the technology behind Wi-Fi.",
+      "durationSeconds": 47,
+      "publishedAt": "2026-11-20T23:00:24Z"
+    },
+    {
+      "id": "NSb8sZNZYXs",
+      "sourceTitle": "How Does Bluetooth Connect Devices? 📱🎧 | Explained! #shorts #trending #relatable #reels #fyp #viral",
+      "channel": "How Things Work",
+      "topic": "Other",
+      "title": "How Does Bluetooth Connect Devices?",
+      "desc": "A brief explanation of Bluetooth technology and device connection.",
+      "durationSeconds": 42,
+      "publishedAt": "2026-12-29T10:21:42Z"
+    },
+    {
+      "id": "fYMemaKbGB0",
+      "sourceTitle": "How Does a Power Bank Store Electricity? Battery Technology Explained #short #shorts",
+      "channel": "THINKVERZ",
+      "topic": "Other",
+      "title": "How Does a Power Bank Store Electricity? Battery Technology Explained",
+      "desc": "A short video explaining the technology behind power banks.",
+      "durationSeconds": 47,
+      "publishedAt": "2026-11-16T13:30:05Z"
+    },
+    {
+      "id": "DOgT8yzX9uk",
+      "sourceTitle": "What is 5G Technology ? Short Definition of 5G Technology with Example #5gtechnology #shorts",
+      "channel": "DigiHelp IT Services LLP",
+      "topic": "Other",
+      "title": "What is 5G Technology? Short Definition with Example",
+      "desc": "A concise explanation of 5G technology.",
+      "durationSeconds": 21,
+      "publishedAt": "2025-09-09T06:52:37Z"
+    },
+    {
+      "id": "MDtAgWRbj58",
+      "sourceTitle": "How VTEC Works (In 60 Seconds)",
+      "channel": "Engineering Explained",
+      "topic": "Other",
+      "title": "How VTEC Works (In 60 Seconds)",
+      "desc": "A brief explanation of VTEC engine technology.",
+      "durationSeconds": 57,
+      "publishedAt": "2022-10-21T14:00:09Z"
+    },
+    {
+      "id": "rWbZwFnI7dQ",
+      "sourceTitle": "Monkey Economics How Bank Work",
+      "channel": "Monkey Economics",
+      "topic": "Other",
+      "title": "Monkey Economics: How Banks Work",
+      "desc": "A short educational video explaining banking concepts.",
+      "durationSeconds": 49,
+      "publishedAt": "2025-04-28T15:12:38Z"
+    },
+    {
+      "id": "GLH0GOUk8-o",
+      "sourceTitle": "The Scary Solution to the Chinese Debt Crisis #Shorts | Economics Explained",
+      "channel": "Economics Explained",
+      "topic": "Other",
+      "title": "The Scary Solution to the Chinese Debt Crisis",
+      "desc": "A brief explanation of economic issues related to China's debt crisis.",
+      "durationSeconds": 60,
+      "publishedAt": "2021-06-23T20:16:22Z"
+    },
+    {
+      "id": "jjU6ZJS-qh0",
+      "sourceTitle": "What is Economics | Branches of Economics | Microeconomics | Macroeconomics | Economics Definitions",
+      "channel": "Naukri Wali Sarkar",
+      "topic": "Other",
+      "title": "What is Economics? Branches and Definitions",
+      "desc": "An overview of economics and its branches.",
+      "durationSeconds": 71,
+      "publishedAt": "2023-09-24T13:00:35Z"
+    },
+    {
+      "id": "HQ-Kg_xgdhE",
+      "sourceTitle": "What is inflation? Economics explained",
+      "channel": "The Guardian",
+      "topic": "Other",
+      "title": "What is inflation? Economics explained",
+      "desc": "A short video explaining the concept of inflation.",
+      "durationSeconds": 112,
+      "publishedAt": "2015-12-15T11:02:36Z"
+    },
+    {
+      "id": "VbGkiw59M-8",
+      "sourceTitle": "Top 3 Socrates Quotes That Will Change Your Worldview 🤯",
+      "channel": "Betterment Bazaar",
+      "topic": "Other",
+      "title": "Top 3 Socrates Quotes That Will Change Your Worldview",
+      "desc": "A video sharing influential quotes from Socrates.",
+      "durationSeconds": 23,
+      "publishedAt": "2023-07-21T06:04:22Z"
+    },
     {
       "id": "PmVA43pwMBI",
       "sourceTitle": "The Medical Routine of a WWII Leader #shorts",
@@ -750,256 +1000,6 @@
       "desc": "A short video sharing interesting geography facts.",
       "durationSeconds": 48,
       "publishedAt": "2024-04-26T12:30:06Z"
-    },
-    {
-      "id": "bXK1usikFac",
-      "sourceTitle": "🇬🇧 Big, Small, Tall, Short : Learn English opposites #kids #beginner #easy #vocabulary #fun",
-      "channel": "Kidi Fun",
-      "topic": "Other",
-      "title": "Learn English Opposites: Big, Small, Tall, Short",
-      "desc": "A short educational video teaching English opposite words for beginners.",
-      "durationSeconds": 20,
-      "publishedAt": "2026-11-23T15:00:58Z"
-    },
-    {
-      "id": "V0ALvVPHz-8",
-      "sourceTitle": "5 Foods for Your Arteries — Meet the Tiny Cleanup Crew 🛠️ #Shorts #HeartHealth #Artery #Cholesterol",
-      "channel": "BeHealthy",
-      "topic": "Other",
-      "title": "5 Foods for Your Arteries: Meet the Tiny Cleanup Crew",
-      "desc": "A brief video about foods beneficial for artery health.",
-      "durationSeconds": 31,
-      "publishedAt": "2026-10-10T08:30:13Z"
-    },
-    {
-      "id": "OoNYAwzgUcI",
-      "sourceTitle": "15 Common Road Signs 🚦 Sign Meaning Cl_361 #Esl #Lesson #Short #Viral",
-      "channel": "TwinTalk English",
-      "topic": "Other",
-      "title": "15 Common Road Signs and Their Meanings",
-      "desc": "A short video explaining common road signs for ESL learners.",
-      "durationSeconds": 18,
-      "publishedAt": "2026-12-27T14:29:33Z"
-    },
-    {
-      "id": "s6LltWE8fd8",
-      "sourceTitle": "Divisible by 9 in 2 Seconds?",
-      "channel": "I Love Science 🥼🧪",
-      "topic": "Other",
-      "title": "Divisibility by 9 in 2 Seconds",
-      "desc": "A quick math trick video demonstrating how to check divisibility by 9.",
-      "durationSeconds": 89,
-      "publishedAt": "2026-12-27T21:35:00Z"
-    },
-    {
-      "id": "4wt6FreX-jo",
-      "sourceTitle": "What is an Allegory? Explained in 60 Seconds! 📖✨ #Shorts",
-      "channel": "Engliopedia Education",
-      "topic": "Other",
-      "title": "What is an Allegory? Explained in 60 Seconds",
-      "desc": "A concise explanation of the literary concept of allegory.",
-      "durationSeconds": 77,
-      "publishedAt": "2026-12-26T04:51:45Z"
-    },
-    {
-      "id": "AnMuBpaMtms",
-      "sourceTitle": "Why Tardigrades Are Awesome",
-      "channel": "Cleo Abram",
-      "topic": "Other",
-      "title": "Why Tardigrades Are Awesome",
-      "desc": "A short video highlighting interesting facts about tardigrades.",
-      "durationSeconds": 55,
-      "publishedAt": "2024-08-28T13:30:53Z"
-    },
-    {
-      "id": "N3W3n3eIHBU",
-      "sourceTitle": "The Schrödinger's Cat  🤯        #physics #science #quantum #cat #facts #3d #animation #shorts #atom",
-      "channel": "Terra Mystica",
-      "topic": "Other",
-      "title": "The Schrödinger's Cat Explained",
-      "desc": "A brief explanation of the Schrödinger's Cat thought experiment in quantum physics.",
-      "durationSeconds": 31,
-      "publishedAt": "2025-03-15T13:42:09Z"
-    },
-    {
-      "id": "PL2lBwsa2XQ",
-      "sourceTitle": "3 Amazing Facts About Space",
-      "channel": "What We Know",
-      "topic": "Other",
-      "title": "3 Amazing Facts About Space",
-      "desc": "A short video presenting three interesting facts about space.",
-      "durationSeconds": 43,
-      "publishedAt": "2025-03-15T14:29:27Z"
-    },
-    {
-      "id": "cto-q_SwxsQ",
-      "sourceTitle": "Crazy History Facts You Won’t Learn Anywhere Else #shorts #history",
-      "channel": "History Bypass",
-      "topic": "Other",
-      "title": "Crazy History Facts You Won’t Learn Anywhere Else",
-      "desc": "A brief video sharing unusual historical facts.",
-      "durationSeconds": 54,
-      "publishedAt": "2023-06-30T04:25:04Z"
-    },
-    {
-      "id": "xBViKO4dz28",
-      "sourceTitle": "History Lies Everyone Believes",
-      "channel": "Turtle History",
-      "topic": "Other",
-      "title": "History Lies Everyone Believes",
-      "desc": "A short video discussing common misconceptions in history.",
-      "durationSeconds": 31,
-      "publishedAt": "2026-12-22T18:00:20Z"
-    },
-    {
-      "id": "Xv-_c3WtY8M",
-      "sourceTitle": "Crazy Facts About Queen Cleopatra 🇪🇬 #history #shorts #cleopatra",
-      "channel": "History Hideout",
-      "topic": "Other",
-      "title": "Crazy Facts About Queen Cleopatra",
-      "desc": "A brief video sharing interesting facts about Queen Cleopatra.",
-      "durationSeconds": 45,
-      "publishedAt": "2023-05-29T15:35:00Z"
-    },
-    {
-      "id": "OuZrXdy5zWI",
-      "sourceTitle": "History Facts They Won’t Teach You In School! #history",
-      "channel": "Jabreel Sagas",
-      "topic": "Other",
-      "title": "History Facts They Won’t Teach You In School",
-      "desc": "A short video revealing lesser-known historical facts.",
-      "durationSeconds": 46,
-      "publishedAt": "2023-08-23T21:49:14Z"
-    },
-    {
-      "id": "fcNziOxaboM",
-      "sourceTitle": "Hidden secrets about the Revolutionary War. #ninjasarebutterflies #podcast #history",
-      "channel": "Ninjas Are Butterflies ",
-      "topic": "Other",
-      "title": "Hidden Secrets About the Revolutionary War",
-      "desc": "A brief video discussing lesser-known aspects of the Revolutionary War.",
-      "durationSeconds": 59,
-      "publishedAt": "2024-07-26T00:05:07Z"
-    },
-    {
-      "id": "k9ObD8Aogsk",
-      "sourceTitle": "This Capital Used to Be Two Cities 🇭🇺🤯  #facts #history #animation #short  #geography #map #shorts",
-      "channel": "GeoFactGuy",
-      "topic": "Other",
-      "title": "This Capital Used to Be Two Cities",
-      "desc": "A short video explaining a capital city formed from two cities.",
-      "durationSeconds": 82,
-      "publishedAt": "2026-10-10T21:07:26Z"
-    },
-    {
-      "id": "C7DRPv6eFa4",
-      "sourceTitle": "What are the Six Math Essentials #mathematics #maths",
-      "channel": "Math Scribbles",
-      "topic": "Other",
-      "title": "What are the Six Math Essentials",
-      "desc": "A brief video outlining six essential concepts in mathematics.",
-      "durationSeconds": 72,
-      "publishedAt": "2026-11-15T23:44:32Z"
-    },
-    {
-      "id": "uJ-5PD_su2M",
-      "sourceTitle": "Calculus Explained In 30 Seconds",
-      "channel": "CleereLearn",
-      "topic": "Other",
-      "title": "Calculus Explained In 30 Seconds",
-      "desc": "A concise explanation of calculus concepts.",
-      "durationSeconds": 45,
-      "publishedAt": "2024-10-29T15:35:28Z"
-    },
-    {
-      "id": "O86CweicQ6k",
-      "sourceTitle": "How to Make Multiplication Easy and Fun 😉 #math #multiplication #mathtrick",
-      "channel": "NikiMath",
-      "topic": "Other",
-      "title": "How to Make Multiplication Easy and Fun",
-      "desc": "A short video demonstrating a trick to simplify multiplication.",
-      "durationSeconds": 14,
-      "publishedAt": "2023-03-17T08:00:17Z"
-    },
-    {
-      "id": "ZdC2vjJnyhM",
-      "sourceTitle": "Top 5 Wild Geography Facts🤯",
-      "channel": "Glore",
-      "topic": "Other",
-      "title": "Top 5 Wild Geography Facts",
-      "desc": "A brief video sharing surprising geography facts.",
-      "durationSeconds": 40,
-      "publishedAt": "2025-01-29T20:26:44Z"
-    },
-    {
-      "id": "pvfzsETlEjM",
-      "sourceTitle": "Earth's Secret 8th Continent 😱 (EXPLAINED)",
-      "channel": "Zack D. Films",
-      "topic": "Other",
-      "title": "Earth's Secret 8th Continent Explained",
-      "desc": "A short video discussing the concept of an eighth continent on Earth.",
-      "durationSeconds": 27,
-      "publishedAt": "2022-10-07T14:30:11Z"
-    },
-    {
-      "id": "Xjq2it8nVa4",
-      "sourceTitle": "Id ego and superego simplified. #psychology #psychologicalfacts",
-      "channel": "Syed Tahir Rufai",
-      "topic": "Other",
-      "title": "Id, Ego and Superego Simplified",
-      "desc": "A brief explanation of the psychological concepts of id, ego, and superego.",
-      "durationSeconds": 15,
-      "publishedAt": "2024-08-10T12:10:44Z"
-    },
-    {
-      "id": "H9fcWUQycm4",
-      "sourceTitle": "10 Astonishing Feats of Modern Technology 😱 #short #shorts #viral #shortvideo #technology",
-      "channel": "Mega Projects Insight",
-      "topic": "Other",
-      "title": "10 Astonishing Feats of Modern Technology",
-      "desc": "A short video showcasing impressive modern technological achievements.",
-      "durationSeconds": 31,
-      "publishedAt": "2023-10-03T18:24:55Z"
-    },
-    {
-      "id": "1HqmaDmZVvE",
-      "sourceTitle": "Liquid Piston Rotary Engine Explained 🚀 | Future of Engine Technology #short",
-      "channel": "Mechanism Hub ⭐",
-      "topic": "Other",
-      "title": "Liquid Piston Rotary Engine Explained",
-      "desc": "A brief explanation of a liquid piston rotary engine and its future potential.",
-      "durationSeconds": 8,
-      "publishedAt": "2026-08-07T18:05:26Z"
-    },
-    {
-      "id": "eRKcI1wiZjo",
-      "sourceTitle": "How Does an MCB Work? | Miniature Circuit Breaker Explained #shorts",
-      "channel": "Delta Gate",
-      "topic": "Other",
-      "title": "How Does a Miniature Circuit Breaker Work?",
-      "desc": "A short video explaining the function of a miniature circuit breaker.",
-      "durationSeconds": 84,
-      "publishedAt": "2026-12-27T15:27:44Z"
-    },
-    {
-      "id": "S5SIcZY26aI",
-      "sourceTitle": "Ejection Seat Engineering Explained!",
-      "channel": "BrainHook ",
-      "topic": "Other",
-      "title": "Ejection Seat Engineering Explained",
-      "desc": "A brief explanation of the engineering behind ejection seats.",
-      "durationSeconds": 18,
-      "publishedAt": "2025-10-17T15:24:02Z"
-    },
-    {
-      "id": "sWQMGlE7lR0",
-      "sourceTitle": "Nanotechnology explained pt1. #science #technology #short",
-      "channel": "Rod Dee",
-      "topic": "Other",
-      "title": "Nanotechnology Explained Part 1",
-      "desc": "An introductory video explaining the basics of nanotechnology.",
-      "durationSeconds": 61,
-      "publishedAt": "2024-06-30T13:53:55Z"
     }
   ]
 }
