@@ -1,6 +1,256 @@
 {
-  "updatedAt": "2026-12-28T22:28:54.875851+00:00",
+  "updatedAt": "2026-12-29T07:07:00.586544+00:00",
   "videos": [
+    {
+      "id": "PmVA43pwMBI",
+      "sourceTitle": "The Medical Routine of a WWII Leader #shorts",
+      "channel": "History Bypass",
+      "topic": "History",
+      "title": "The Medical Routine of a WWII Leader",
+      "desc": "A brief video about the medical routine of a World War II leader.",
+      "durationSeconds": 7,
+      "publishedAt": "2025-10-11T22:14:57Z"
+    },
+    {
+      "id": "2OIn4bKiXts",
+      "sourceTitle": "Three wildly different historical eras that overlapped #history #art",
+      "channel": "History by Mae",
+      "topic": "History",
+      "title": "Three Wildly Different Historical Eras That Overlapped",
+      "desc": "A short video exploring the overlap of three distinct historical eras.",
+      "durationSeconds": 13,
+      "publishedAt": "2025-07-12T12:05:47Z"
+    },
+    {
+      "id": "HVz6luFlsOg",
+      "sourceTitle": "History’s Timeline Doesn’t Make Sense?? #shorts #timeline #weird #history #interesting #ypr",
+      "channel": "Ryan Kelly Comedy",
+      "topic": "History",
+      "title": "History’s Timeline Doesn’t Make Sense?",
+      "desc": "A short video discussing peculiarities in the historical timeline.",
+      "durationSeconds": 46,
+      "publishedAt": "2025-01-28T22:00:18Z"
+    },
+    {
+      "id": "5zxwCGzqg5Y",
+      "sourceTitle": "The Queen Who Was Pregnant 24 Times… #history",
+      "channel": "The History Girl",
+      "topic": "History",
+      "title": "The Queen Who Was Pregnant 24 Times",
+      "desc": "A short video about a historical queen with many pregnancies.",
+      "durationSeconds": 24,
+      "publishedAt": "2026-10-08T21:28:29Z"
+    },
+    {
+      "id": "Ny-Bmx_T5kg",
+      "sourceTitle": "The Oldest Wine In The World Would Groos You Out #shorts #history #facts",
+      "channel": "History Explorer",
+      "topic": "History",
+      "title": "The Oldest Wine In The World Would Gross You Out",
+      "desc": "A brief video about the oldest known wine in history.",
+      "durationSeconds": 8,
+      "publishedAt": "2026-08-30T01:16:19Z"
+    },
+    {
+      "id": "qIWBnFbgN1E",
+      "sourceTitle": "More Interesting History Facts #shorts #shortsvideo #facts #history #trivia #interesting",
+      "channel": "Cody Tucker",
+      "topic": "History",
+      "title": "More Interesting History Facts",
+      "desc": "A short video sharing various interesting historical facts.",
+      "durationSeconds": 48,
+      "publishedAt": "2026-12-17T00:00:24Z"
+    },
+    {
+      "id": "ZbT62jPfmFE",
+      "sourceTitle": "The story of the Danaides #history #art #painting",
+      "channel": "History by Mae",
+      "topic": "Mythology",
+      "title": "The Story of the Danaides",
+      "desc": "A short video about the mythological tale of the Danaides.",
+      "durationSeconds": 17,
+      "publishedAt": "2024-09-08T13:59:49Z"
+    },
+    {
+      "id": "4yLPQI-KZko",
+      "sourceTitle": "WEIRD facts about the TUDOR times..PART 4 #history #historyfactsshorts #tudors #shorts ",
+      "channel": "Hidden Episodes",
+      "topic": "History",
+      "title": "Weird Facts About the Tudor Times, Part 4",
+      "desc": "A short video sharing unusual facts about the Tudor era.",
+      "durationSeconds": 34,
+      "publishedAt": "2025-07-07T13:49:29Z"
+    },
+    {
+      "id": "L7r9US3xN8I",
+      "sourceTitle": "How is it possible? 🤯😱 #temple #ancient #history #historyfacts #yt #shorts",
+      "channel": "Mysterious Shiva",
+      "topic": "History",
+      "title": "How Is It Possible? Ancient Temple History Facts",
+      "desc": "A brief video discussing intriguing facts about an ancient temple.",
+      "durationSeconds": 10,
+      "publishedAt": "2025-09-17T10:21:47Z"
+    },
+    {
+      "id": "rYvzM_tayY4",
+      "sourceTitle": "Economies of Scale in One Minute: Definition/Theory, Explanation and Examples",
+      "channel": "One Minute Economics",
+      "topic": "Other",
+      "title": "Economies of Scale in One Minute: Definition, Theory, and Examples",
+      "desc": "A concise explanation of economies of scale with examples.",
+      "durationSeconds": 104,
+      "publishedAt": "2019-07-18T17:30:01Z"
+    },
+    {
+      "id": "beAvFHP4wDI",
+      "sourceTitle": "Inflation Explained in One Minute",
+      "channel": "One Minute Economics",
+      "topic": "Other",
+      "title": "Inflation Explained in One Minute",
+      "desc": "A brief video explaining the concept of inflation.",
+      "durationSeconds": 70,
+      "publishedAt": "2015-11-08T12:41:40Z"
+    },
+    {
+      "id": "kxQeb2PDz9M",
+      "sourceTitle": "What is Doughnut Economics? - with Kate Raworth",
+      "channel": "Ross Harrison",
+      "topic": "Other",
+      "title": "What is Doughnut Economics? - with Kate Raworth",
+      "desc": "An introduction to Doughnut Economics featuring Kate Raworth.",
+      "durationSeconds": 96,
+      "publishedAt": "2019-01-23T06:48:39Z"
+    },
+    {
+      "id": "asery3UeBj4",
+      "sourceTitle": "Ayn Rand - Her Philosophy in Two Minutes",
+      "channel": "Ayn Rand Institute",
+      "topic": "Philosophy",
+      "title": "Ayn Rand - Her Philosophy in Two Minutes",
+      "desc": "A short video summarizing Ayn Rand's philosophy.",
+      "durationSeconds": 117,
+      "publishedAt": "2015-09-21T19:51:22Z"
+    },
+    {
+      "id": "cLD9Ld97AlY",
+      "sourceTitle": "What is Philosophy?",
+      "channel": "THE WHAT IS PROJECT",
+      "topic": "Philosophy",
+      "title": "What is Philosophy?",
+      "desc": "A brief explanation of the concept of philosophy.",
+      "durationSeconds": 58,
+      "publishedAt": "2023-04-09T09:24:14Z"
+    },
+    {
+      "id": "9TqJrvtt9ws",
+      "sourceTitle": "Moral Philosophy | Ethics Defined",
+      "channel": "McCombs School of Business",
+      "topic": "Philosophy",
+      "title": "Moral Philosophy | Ethics Defined",
+      "desc": "A short video defining ethics within moral philosophy.",
+      "durationSeconds": 103,
+      "publishedAt": "2018-12-18T13:43:46Z"
+    },
+    {
+      "id": "26Po-X6shJg",
+      "sourceTitle": "1 Minute Wisdom - Lao Tzu (Taoist Philosophy)",
+      "channel": "LibraryGalaxy",
+      "topic": "Philosophy",
+      "title": "1 Minute Wisdom - Lao Tzu (Taoist Philosophy)",
+      "desc": "A brief video sharing Taoist philosophy wisdom from Lao Tzu.",
+      "durationSeconds": 61,
+      "publishedAt": "2023-04-18T20:54:57Z"
+    },
+    {
+      "id": "E-wuAWnrVu4",
+      "sourceTitle": "Every Philosopher's Philosophy In One Sentence",
+      "channel": "M3 Digital",
+      "topic": "Philosophy",
+      "title": "Every Philosopher's Philosophy In One Sentence",
+      "desc": "A short video summarizing philosophers' ideas in one sentence.",
+      "durationSeconds": 79,
+      "publishedAt": "2025-02-22T13:34:18Z"
+    },
+    {
+      "id": "sHcjQ7mAi3o",
+      "sourceTitle": "Miscellaneous Myths: Icarus",
+      "channel": "Overly Sarcastic Productions",
+      "topic": "Mythology",
+      "title": "Miscellaneous Myths: Icarus",
+      "desc": "A short video about the myth of Icarus.",
+      "durationSeconds": 100,
+      "publishedAt": "2016-07-02T01:47:03Z"
+    },
+    {
+      "id": "PSGW_zWJkY0",
+      "sourceTitle": "What is a Myth?|  Myths Explained Simply | Low Stimulation Videos for Kids | Genre",
+      "channel": "ReadingPad",
+      "topic": "Mythology",
+      "title": "What is a Myth? Simple and Concise Explanation",
+      "desc": "A brief explanation of myths suitable for kids.",
+      "durationSeconds": 81,
+      "publishedAt": "2024-12-15T00:00:16Z"
+    },
+    {
+      "id": "seHP1Bz6NPk",
+      "sourceTitle": "Athena 101 🛡️ | Greeking Out: Minute Myths | Nat Geo Kids",
+      "channel": "Nat Geo Kids",
+      "topic": "Mythology",
+      "title": "Athena 101 | Greeking Out: Minute Myths",
+      "desc": "A short video about the Greek goddess Athena.",
+      "durationSeconds": 81,
+      "publishedAt": "2025-10-03T13:01:49Z"
+    },
+    {
+      "id": "0bzYwhvx804",
+      "sourceTitle": "Zeus 101 ⚡️ | Greeking Out: Minute Myths | Nat Geo Kids",
+      "channel": "Nat Geo Kids",
+      "topic": "Mythology",
+      "title": "Zeus 101 | Greeking Out: Minute Myths",
+      "desc": "A brief video about the Greek god Zeus.",
+      "durationSeconds": 98,
+      "publishedAt": "2025-09-26T16:13:04Z"
+    },
+    {
+      "id": "MZu5zVv_WyM",
+      "sourceTitle": "Aphrodite 101 ❤️ | Greeking Out: Minute Myths | Nat Geo Kids",
+      "channel": "Nat Geo Kids",
+      "topic": "Mythology",
+      "title": "Aphrodite 101 | Greeking Out: Minute Myths",
+      "desc": "A short video about the Greek goddess Aphrodite.",
+      "durationSeconds": 79,
+      "publishedAt": "2025-11-28T14:00:39Z"
+    },
+    {
+      "id": "BD7rtEG8nYQ",
+      "sourceTitle": "Persephone 101 🌸 | Greeking Out: Minute Myths | Nat Geo Kids",
+      "channel": "Nat Geo Kids",
+      "topic": "Mythology",
+      "title": "Persephone 101 | Greeking Out: Minute Myths",
+      "desc": "A brief video about the Greek goddess Persephone.",
+      "durationSeconds": 91,
+      "publishedAt": "2025-11-07T14:00:30Z"
+    },
+    {
+      "id": "GQlIlJxW538",
+      "sourceTitle": "Odysseus 101 🐴 | Greeking Out: Minute Myths | Nat Geo Kids",
+      "channel": "Nat Geo Kids",
+      "topic": "Mythology",
+      "title": "Odysseus 101 | Greeking Out: Minute Myths",
+      "desc": "A short video about the Greek hero Odysseus.",
+      "durationSeconds": 79,
+      "publishedAt": "2025-11-21T14:00:22Z"
+    },
+    {
+      "id": "VUD3hPimoxg",
+      "sourceTitle": "Heracles 101 💪 | Greeking Out: Minute Myths | Nat Geo Kids",
+      "channel": "Nat Geo Kids",
+      "topic": "Mythology",
+      "title": "Heracles 101 | Greeking Out: Minute Myths",
+      "desc": "A brief video about the Greek hero Heracles.",
+      "durationSeconds": 89,
+      "publishedAt": "2025-10-10T13:01:05Z"
+    },
     {
       "id": "rbIvyTZY6sY",
       "sourceTitle": "All 5 Angle Types Explained With a Laptop! #Shorts",
@@ -750,256 +1000,6 @@
       "desc": "An introductory video explaining the basics of nanotechnology.",
       "durationSeconds": 61,
       "publishedAt": "2024-06-30T13:53:55Z"
-    },
-    {
-      "id": "bYKTyvPbxcw",
-      "sourceTitle": "The Water Cycle for Kids 💦☀️🌧️ | Fun Educational Animation #Shorts",
-      "channel": "Kids Paradise",
-      "topic": "Science",
-      "title": "The Water Cycle for Kids",
-      "desc": "A short educational animation explaining the water cycle.",
-      "durationSeconds": 11,
-      "publishedAt": "2026-09-26T05:45:02Z"
-    },
-    {
-      "id": "64fgTGCC07o",
-      "sourceTitle": "How Do Buildings Protect Themselves From Lightning? ⚡ | Science Explained #Shorts",
-      "channel": "Whyvora",
-      "topic": "Science",
-      "title": "How Buildings Protect Themselves From Lightning",
-      "desc": "A short video explaining how buildings defend against lightning strikes.",
-      "durationSeconds": 68,
-      "publishedAt": "2026-12-27T11:30:31Z"
-    },
-    {
-      "id": "BZbbznBd6FQ",
-      "sourceTitle": "Backpropagation: One Weight Update Explained | RG Education #Shorts",
-      "channel": "RG Edu",
-      "topic": "Science",
-      "title": "Backpropagation: One Weight Update Explained",
-      "desc": "A brief explanation of backpropagation in machine learning.",
-      "durationSeconds": 60,
-      "publishedAt": "2026-12-26T21:50:08Z"
-    },
-    {
-      "id": "lZz6EZKrP5E",
-      "sourceTitle": "Density 🙂 | Dead sea #shorts #science #education #experiment",
-      "channel": "Science Boy ",
-      "topic": "Science",
-      "title": "Density Demonstration at the Dead Sea",
-      "desc": "A short science experiment video about density using the Dead Sea.",
-      "durationSeconds": 60,
-      "publishedAt": "2023-11-11T04:40:38Z"
-    },
-    {
-      "id": "zB5OZjV6r1M",
-      "sourceTitle": "The sky explained! #shorts #educational",
-      "channel": "EverydayJoe Explains",
-      "topic": "Science",
-      "title": "The Sky Explained",
-      "desc": "A concise educational video explaining aspects of the sky.",
-      "durationSeconds": 28,
-      "publishedAt": "2026-12-26T10:26:08Z"
-    },
-    {
-      "id": "8FShD7w-364",
-      "sourceTitle": "Id, Ego & Superego Explained 🧠 | Freud's Theory | NORCET Psychology #Shorts",
-      "channel": "Medical Education",
-      "topic": "Psychology",
-      "title": "Id, Ego & Superego Explained: Freud's Theory",
-      "desc": "A short video explaining Freud's theory of the id, ego, and superego.",
-      "durationSeconds": 76,
-      "publishedAt": "2026-12-27T12:54:57Z"
-    },
-    {
-      "id": "ZY_T3JIhbDA",
-      "sourceTitle": "Brown v. Board of Education Explained #shorts #foxnews",
-      "channel": "FOX News Podcasts",
-      "topic": "Politics · Civics",
-      "title": "Brown v. Board of Education Explained",
-      "desc": "A brief explanation of the Brown v. Board of Education Supreme Court case.",
-      "durationSeconds": 94,
-      "publishedAt": "2026-12-26T13:30:02Z"
-    },
-    {
-      "id": "0764bef9Wfw",
-      "sourceTitle": "15 Geography Facts That Will Blow Your Mind!",
-      "channel": "GeoLoop",
-      "topic": "Geography",
-      "title": "15 Geography Facts That Will Blow Your Mind",
-      "desc": "A short video presenting interesting geography facts.",
-      "durationSeconds": 74,
-      "publishedAt": "2026-11-10T07:17:12Z"
-    },
-    {
-      "id": "k2CVfZePCdI",
-      "sourceTitle": "These Countries Are Separated by Just ONE Other Country! 🌍🤯#geography #map",
-      "channel": "1min Globe",
-      "topic": "Geography",
-      "title": "Countries Separated by Just One Other Country",
-      "desc": "A brief geography video about countries separated by a single other country.",
-      "durationSeconds": 35,
-      "publishedAt": "2026-11-23T13:19:16Z"
-    },
-    {
-      "id": "HV3qN-YHKT8",
-      "sourceTitle": "USA vs America vs NA: What's The Difference?",
-      "channel": "Geo All Day",
-      "topic": "Geography",
-      "title": "USA vs America vs North America: What's The Difference?",
-      "desc": "A short video explaining the differences between USA, America, and North America.",
-      "durationSeconds": 36,
-      "publishedAt": "2024-08-26T19:59:12Z"
-    },
-    {
-      "id": "BQKSiefBaBE",
-      "sourceTitle": "Everyone Thinks These Are Countries But They're Wrong! 🤯🤯😱#Fakecountries #geography #facts",
-      "channel": "World Ji Ke",
-      "topic": "Geography",
-      "title": "Commonly Mistaken Countries Explained",
-      "desc": "A short video clarifying misconceptions about certain countries.",
-      "durationSeconds": 43,
-      "publishedAt": "2026-07-20T14:22:31Z"
-    },
-    {
-      "id": "haAkVnEKfJI",
-      "sourceTitle": "machine learning explanation in short #machinelearning #ai #technology #claude #deeplearning",
-      "channel": "FORGER",
-      "topic": "Technology",
-      "title": "Machine Learning Explanation in Short",
-      "desc": "A brief explanation of machine learning concepts.",
-      "durationSeconds": 41,
-      "publishedAt": "2026-12-23T15:12:39Z"
-    },
-    {
-      "id": "Cp1vckGejIE",
-      "sourceTitle": "How Does Wi-Fi Work The Invisible Technology Explained #short             #WiFi #Technology",
-      "channel": "Tech Nex Lab ",
-      "topic": "Technology",
-      "title": "How Does Wi-Fi Work? The Invisible Technology Explained",
-      "desc": "A short video explaining how Wi-Fi technology functions.",
-      "durationSeconds": 47,
-      "publishedAt": "2026-11-20T23:00:24Z"
-    },
-    {
-      "id": "KdnOs4h9lyA",
-      "sourceTitle": "How Does LiFi Work pureliFi #shorts #short #technology #lifi #lifi_learning #internet",
-      "channel": "Li Fi Tech News",
-      "topic": "Technology",
-      "title": "How Does LiFi Work?",
-      "desc": "A short explanation of LiFi technology and its workings.",
-      "durationSeconds": 60,
-      "publishedAt": "2023-05-25T07:24:34Z"
-    },
-    {
-      "id": "VFhdACHi8kg",
-      "sourceTitle": "Holograms: The Future of Communication | Mind-Blowing Technology Explained! #short",
-      "channel": "Do U Know?",
-      "topic": "Technology",
-      "title": "Holograms: The Future of Communication",
-      "desc": "A brief video about hologram technology and its potential.",
-      "durationSeconds": 72,
-      "publishedAt": "2025-01-12T15:15:04Z"
-    },
-    {
-      "id": "MDtAgWRbj58",
-      "sourceTitle": "How VTEC Works (In 60 Seconds)",
-      "channel": "Engineering Explained",
-      "topic": "Technology",
-      "title": "How VTEC Works in 60 Seconds",
-      "desc": "A short explanation of VTEC engine technology.",
-      "durationSeconds": 57,
-      "publishedAt": "2022-10-21T14:00:09Z"
-    },
-    {
-      "id": "DOgT8yzX9uk",
-      "sourceTitle": "What is 5G Technology ? Short Definition of 5G Technology with Example #5gtechnology #shorts",
-      "channel": "DigiHelp IT Services LLP",
-      "topic": "Technology",
-      "title": "What is 5G Technology? Short Definition with Example",
-      "desc": "A concise video defining 5G technology with examples.",
-      "durationSeconds": 21,
-      "publishedAt": "2025-09-09T06:52:37Z"
-    },
-    {
-      "id": "YIj5KacK1x4",
-      "sourceTitle": "Servers Explained",
-      "channel": "Digital Divide Democratizer",
-      "topic": "Technology",
-      "title": "Servers Explained",
-      "desc": "A short educational video explaining what servers are.",
-      "durationSeconds": 30,
-      "publishedAt": "2026-12-27T00:00:26Z"
-    },
-    {
-      "id": "CYCjKn0wlvU",
-      "sourceTitle": "Cloud Computing Explained",
-      "channel": "Digital Divide Democratizer",
-      "topic": "Technology",
-      "title": "Cloud Computing Explained",
-      "desc": "A brief explanation of cloud computing technology.",
-      "durationSeconds": 31,
-      "publishedAt": "2026-12-26T00:00:39Z"
-    },
-    {
-      "id": "yk6aFCi1efE",
-      "sourceTitle": "Biometric Security 101: Your Body, Your Key #shorts #short #explore #explained #technology #tech",
-      "channel": "DiverseDetail",
-      "topic": "Technology",
-      "title": "Biometric Security 101: Your Body, Your Key",
-      "desc": "A short video explaining biometric security basics.",
-      "durationSeconds": 57,
-      "publishedAt": "2024-02-03T03:00:36Z"
-    },
-    {
-      "id": "GqeRnxSuLFI",
-      "sourceTitle": "Supply and Demand Explained in One Minute",
-      "channel": "One Minute Economics",
-      "topic": "Other",
-      "title": "Supply and Demand Explained in One Minute",
-      "desc": "A brief explanation of supply and demand economics.",
-      "durationSeconds": 54,
-      "publishedAt": "2016-01-23T06:42:26Z"
-    },
-    {
-      "id": "HQ-Kg_xgdhE",
-      "sourceTitle": "What is inflation? Economics explained",
-      "channel": "The Guardian",
-      "topic": "Other",
-      "title": "What is Inflation? Economics Explained",
-      "desc": "A short video explaining the concept of inflation.",
-      "durationSeconds": 112,
-      "publishedAt": "2015-12-15T11:02:36Z"
-    },
-    {
-      "id": "feZSqm7cZtQ",
-      "sourceTitle": "What is Economy for Kids? How Money Works! Economics Made Simple 🌍💰",
-      "channel": "Kids_Finance_English",
-      "topic": "Other",
-      "title": "What is Economy for Kids? How Money Works",
-      "desc": "A simple explanation of economy and money for kids.",
-      "durationSeconds": 117,
-      "publishedAt": "2025-03-19T06:08:46Z"
-    },
-    {
-      "id": "GLH0GOUk8-o",
-      "sourceTitle": "The Scary Solution to the Chinese Debt Crisis #Shorts | Economics Explained",
-      "channel": "Economics Explained",
-      "topic": "Other",
-      "title": "The Scary Solution to the Chinese Debt Crisis",
-      "desc": "A brief video explaining the Chinese debt crisis.",
-      "durationSeconds": 60,
-      "publishedAt": "2021-06-23T20:16:22Z"
-    },
-    {
-      "id": "Xt43K63MI20",
-      "sourceTitle": "Keynesian Economics Explained in 60 Seconds",
-      "channel": "Korczyk's Class",
-      "topic": "Other",
-      "title": "Keynesian Economics Explained in 60 Seconds",
-      "desc": "A short explanation of Keynesian economic theory.",
-      "durationSeconds": 71,
-      "publishedAt": "2021-03-29T12:00:09Z"
     }
   ]
 }
